@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-11-28T17:34:39.879Z",
+  "updatedAt": "2026-11-28T23:42:33.775Z",
   "news": [
+    {
+      "id": "https://www.ewtnnews.com/world/middle-east/new-catholic-podcast-gives-southern-iraq-s-christians-a-voice",
+      "title": "Новый католический подкаст дает голос христианам южного Ирака",
+      "summary": "В Басре запущен подкаст «Hope Cast», который рассказывает истории христиан южного Ирака, давая им возможность делиться своим опытом и верой.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/middle-east/new-catholic-podcast-gives-southern-iraq-s-christians-a-voice",
+      "publishedAt": "2026-11-28T20:53:00.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/pope-leo-xiv-appoints-nigerian-born-priest-as-first-black-latin-rite-bishop-in-england-and-wales",
+      "title": "Папа Лев XIV назначил священника из Нигерии первым чернокожим латинским епископом в Англии и Уэльсе",
+      "summary": "Папа Римский назначил каноника Бенедикта Коледое вспомогательным епископом архиепархии Кардифф-Менева, сообщили в Конференции католических епископов Англии и Уэльса.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/pope-leo-xiv-appoints-nigerian-born-priest-as-first-black-latin-rite-bishop-in-england-and-wales",
+      "publishedAt": "2026-11-28T18:20:56.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
     {
       "id": "https://www.ewtnnews.com/world/us/canadian-bishops-deeply-concerned-after-high-court-rules-in-favor-of-religious-symbol-ban",
       "title": "Канадские епископы выразили глубокую озабоченность после решения суда в пользу запрета религиозных символов",
@@ -5477,28 +5499,6 @@
       "url": "https://www.vaticannews.va/en/africa/news/2026-11/ghana-catholic-bishops-call-for-spiritual-renewal-and-pastoral.html",
       "publishedAt": "2026-11-17T11:20:00.000Z",
       "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/italia/2026/11/17/robert-pattinson-e-il-nuovo-james-bond-che-007-sara-da-connery-a-craig-la-scommessa-di-amazon/",
-      "title": "Роберт Паттинсон станет новым Джеймсом Бондом",
-      "summary": "Роберт Паттинсон выбран исполнителем роли Джеймса Бонда. После долгих слухов и обсуждений он станет седьмым актером, сыгравшим 007, открывая новую главу в истории культового персонажа.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/italia/2026/11/17/robert-pattinson-e-il-nuovo-james-bond-che-007-sara-da-connery-a-craig-la-scommessa-di-amazon/",
-      "publishedAt": "2026-11-17T11:17:18.000Z",
-      "importance": 3,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/europe/geniuses-believe-in-god-is-latest-book-by-ewtn-spain-president",
-      "title": "«Гении верят в Бога» — новая книга президента EWTN Испания",
-      "summary": "В книге собраны свидетельства известных ученых, которые верили в Бога или пережили духовное обращение, подчеркивая гармонию между наукой и верой.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/europe/geniuses-believe-in-god-is-latest-book-by-ewtn-spain-president",
-      "publishedAt": "2026-11-17T11:00:00.000Z",
-      "importance": 4,
       "aiProcessed": true
     }
   ]

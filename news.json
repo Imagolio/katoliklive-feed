@@ -1,6 +1,193 @@
 {
-  "updatedAt": "2026-11-29T07:30:15.036Z",
+  "updatedAt": "2026-11-29T17:53:49.981Z",
   "news": [
+    {
+      "id": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-xiv-rome-parish-visit-saint-charles-sezze.html",
+      "title": "Папа Лев XIV призывает римскую общину бодрствовать, заботясь друг о друге",
+      "summary": "Во время мессы в приходе святого Карла Сецце в первое воскресенье Адвента Папа Лев XIV призвал семьи молиться вместе и поддерживать тех, кто редко приходит в церковь.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-xiv-rome-parish-visit-saint-charles-sezze.html",
+      "publishedAt": "2026-11-29T16:53:20.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://cruxnow.com/church-in-asia/2026/11/archdiocese-of-dhaka-first-in-bangladesh-celebrates-75th-anniversary/",
+      "title": "Архиепархия Дакки в Бангладеш отмечает 75-летие",
+      "summary": "Архиепископ Бежой Д’Круз рассказал, что столичная архиепархия в многонациональной и многоконфессиональной стране внесла значительный вклад и получила множество благословений за 75 лет своего существования.",
+      "category": "Мир",
+      "source": "Crux",
+      "url": "https://cruxnow.com/church-in-asia/2026/11/archdiocese-of-dhaka-first-in-bangladesh-celebrates-75th-anniversary/",
+      "publishedAt": "2026-11-29T15:47:39.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://cruxnow.com/church-in-asia/2026/11/indonesian-catholic-statesman-frans-seda-posthumously-recognized-as-national-hero/",
+      "title": "Индонезийский католический государственный деятель Франс Седа посмертно признан национальным героем",
+      "summary": "Кардинал Игнатий Сухаре из Джакарты отслужил благодарственную Мессу за жизнь Франса Седы и признание его героической службы нации.",
+      "category": "Мир",
+      "source": "Crux",
+      "url": "https://cruxnow.com/church-in-asia/2026/11/indonesian-catholic-statesman-frans-seda-posthumously-recognized-as-national-hero/",
+      "publishedAt": "2026-11-29T15:04:07.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-advent-is-a-time-to-learn-to-hear-god-s-voice",
+      "title": "Папа Лев XIV: Адвент – время учиться слышать голос Бога",
+      "summary": "Понтифик призвал католиков в период Адвента практиковать тишину, молитву и милосердие, а также делать конкретные шаги к миру в зонах военных конфликтов.",
+      "category": "Ватикан",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-advent-is-a-time-to-learn-to-hear-god-s-voice",
+      "publishedAt": "2026-11-29T14:52:43.000Z",
+      "importance": 8,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://sib-catholic.ru/odrstvovat-znachit-nastroit-sluh-serdtsa-na-golos-boga-slovo-papyi-lva-xiv-pered-molitvoy-angelus-29-noyabrya-2026-g-vatikan-ploshhad-sv-petra/",
+      "title": "Папа Лев XIV: «Бодрствовать – значит настроить слух сердца на голос Бога»",
+      "summary": "В первое воскресенье Адвента Папа Лев XIV обратился к верующим на площади Святого Петра, разъясняя евангельский призыв «Бодрствуйте» (Мк 13,33) и отличия подлинного ожидания Христа от суеты современного мира.",
+      "category": "Ватикан",
+      "source": "Сибирская католическая газета",
+      "url": "https://sib-catholic.ru/odrstvovat-znachit-nastroit-sluh-serdtsa-na-golos-boga-slovo-papyi-lva-xiv-pered-molitvoy-angelus-29-noyabrya-2026-g-vatikan-ploshhad-sv-petra/",
+      "publishedAt": "2026-11-29T14:42:17.000Z",
+      "importance": 8,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/11/29/how-to-find-advent-amid-restless-evenings-and-sleepless-nights/",
+      "title": "Как найти Адвент среди беспокойных вечеров и бессонных ночей",
+      "summary": "Папа Лев начал сезон Адвента размышлением о тишине, которая помогает сосредоточиться на главных вопросах и услышать голос Бога, призывая верующих к внутреннему вниманию в это время.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/11/29/how-to-find-advent-amid-restless-evenings-and-sleepless-nights/",
+      "publishedAt": "2026-11-29T13:41:41.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://cruxnow.com/vatican/2026/11/pope-appeals-for-peace-recalls-newly-beatified-martyrs-of-spanish-civil-war/",
+      "title": "Папа призвал к миру и вспомнил недавно беатифицированных мучеников Гражданской войны в Испании",
+      "summary": "После молитвы «Ангел Господень» Папа обратился к паломникам на площади Святого Петра с призывом к миру и напомнил о беатификации мучеников испанского конфликта.",
+      "category": "Ватикан",
+      "source": "Crux",
+      "url": "https://cruxnow.com/vatican/2026/11/pope-appeals-for-peace-recalls-newly-beatified-martyrs-of-spanish-civil-war/",
+      "publishedAt": "2026-11-29T13:29:24.000Z",
+      "importance": 8,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/11/29/what-pope-leo-wants-for-advent/",
+      "title": "Чего Папа Лев желает в Адвент",
+      "summary": "После молитвы Ангелус в первое воскресенье Адвента Папа призвал молиться о мире в зонах войны и о помощи страдающим, прося заступничества Девы Марии в этом важном времени подготовки к Рождеству.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/11/29/what-pope-leo-wants-for-advent/",
+      "publishedAt": "2026-11-29T13:20:45.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/11/29/el-grecos-st-andrew-and-the-words-for-advent/",
+      "title": "Святой Андрей и слова для Адвента в творчестве Эль Греко",
+      "summary": "Праздник святого Андрея 30 ноября символично открывает Адвент. Андрей, первый ученик Христа, приглашает прийти и увидеть, что Христос идет к нам. Его называют Первозванным, хотя имя его греческое, а не еврейское.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/11/29/el-grecos-st-andrew-and-the-words-for-advent/",
+      "publishedAt": "2026-11-29T13:09:24.000Z",
+      "importance": 4,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/11/29/when-i-go-to-the-crib-this-advent-reflections-from-dorothy-day/",
+      "title": "Размышления Дороти Дэй об Адвенте у яслей",
+      "summary": "Папа Франциск высоко оценил веру и социальную активность американской журналистки Дороти Дэй, соосновательницы движения Catholic Worker. В своих адвентных размышлениях 1966 года она рассуждала о Пресвятой Деве и верности традициям.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/11/29/when-i-go-to-the-crib-this-advent-reflections-from-dorothy-day/",
+      "publishedAt": "2026-11-29T12:24:01.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/11/29/remembering-the-dead-through-their-lives/",
+      "title": "Священник рассказывает истории своих братьев по вере из могил",
+      "summary": "Отец Эдвард Луни с детства посещал кладбища с бабушкой и теперь собирает и делится историями священников из епархии Грин-Бей, Висконсин. Его миссия — сохранять память о духовных отцах через рассказы и уход за могилами.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/11/29/remembering-the-dead-through-their-lives/",
+      "publishedAt": "2026-11-29T12:06:27.000Z",
+      "importance": 4,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/11/29/today-immaculate-conception-novena-perfect-for-the-season-of-waiting/",
+      "title": "Сегодня начинается новенна Непорочного Зачатия: время ожидания",
+      "summary": "С 29 ноября католики по всему миру молятся новенну Непорочного Зачатия в подготовке к празднику 8 декабря. В разных странах, от США до Мальты, верующие готовятся к молитвам и торжествам в честь Небесной покровительницы.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/11/29/today-immaculate-conception-novena-perfect-for-the-season-of-waiting/",
+      "publishedAt": "2026-11-29T11:54:10.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/11/29/its-c-s-lewis-reading-day/",
+      "title": "День чтения произведений К.С. Льюиса",
+      "summary": "Профессор Эндрю Суффорд отмечает, что произведения К.С. Льюиса, от «Хроник Нарнии» до «Просто христианства», остаются актуальными при многократном прочтении. В 2027 году выйдет новый фильм и графический роман по его книгам.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/11/29/its-c-s-lewis-reading-day/",
+      "publishedAt": "2026-11-29T11:26:16.000Z",
+      "importance": 4,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/11/29/this-ancient-advent-hymn-sounds-like-a-lullaby/",
+      "title": "Древний гимн Адвента звучит как колыбельная",
+      "summary": "Адвент — особый период католического литургического года, посвященный подготовке к Рождеству. В отличие от популярных рождественских песен, для Адвента характерна своя музыка, часто представленная григорианским песнопением, отражающим дух ожидания.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/11/29/this-ancient-advent-hymn-sounds-like-a-lullaby/",
+      "publishedAt": "2026-11-29T11:21:56.000Z",
+      "importance": 4,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-xiv-angelus-first-sunday-advent.html",
+      "title": "Папа на молитве Ангелус: Адвент призывает слушать голос Бога в тишине",
+      "summary": "В воскресной молитве Ангелус Папа Лев XIV размышляет о первом воскресенье Адвента и призывает христиан учиться слышать голос Господа, принимать Его присутствие и приносить мир в места, раздираемые войной.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-xiv-angelus-first-sunday-advent.html",
+      "publishedAt": "2026-11-29T11:09:00.000Z",
+      "importance": 8,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/europe/cardinal-rouco-the-sacrament-of-holy-orders-leaves-an-indelible-mark-for-eternity",
+      "title": "Кардинал Руко: «Таинство священства оставляет неизгладимый след на всю вечность»",
+      "summary": "90-летний кардинал Антонио Мария Руко размышляет о своем призвании и служении Церкви, подчеркивая важность молитвы, верности и правильного отношения к смерти.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/europe/cardinal-rouco-the-sacrament-of-holy-orders-leaves-an-indelible-mark-for-eternity",
+      "publishedAt": "2026-11-29T11:00:00.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/us/ewtn-news-explains-what-is-advent-anyway",
+      "title": "EWTN News объясняет: что такое Адвент?",
+      "summary": "Краткое напоминание о смысле Адвента и советы, как прожить этот период подготовки к Рождеству в этом году.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/us/ewtn-news-explains-what-is-advent-anyway",
+      "publishedAt": "2026-11-29T09:00:00.000Z",
+      "importance": 3,
+      "aiProcessed": true
+    },
     {
       "id": "https://cruxnow.com/news-analysis/2026/11/fernandezs-diary-book-a-new-chapter-in-an-old-story-not-the-one-you-think/",
       "title": "Книга «Дневник» Фернандеса — новая глава в старой истории (не той, что вы думаете)",
@@ -63,6 +250,17 @@
       "category": "Мир",
       "source": "Catholic News Agency",
       "url": "https://www.ewtnnews.com/world/us/canadian-bishops-deeply-concerned-after-high-court-rules-in-favor-of-religious-symbol-ban",
+      "publishedAt": "2026-11-28T14:00:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/americas/canadian-bishops-deeply-concerned-after-high-court-rules-in-favor-of-religious-symbol-ban",
+      "title": "Канадские епископы выражают глубокую озабоченность после решения суда о запрете религиозных символов",
+      "summary": "Епископы заявили, что никто не должен выбирать между верным выражением своих религиозных убеждений и возможностью служить обществу после решения Верховного суда в пользу запрета религиозных символов.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/americas/canadian-bishops-deeply-concerned-after-high-court-rules-in-favor-of-religious-symbol-ban",
       "publishedAt": "2026-11-28T14:00:00.000Z",
       "importance": 7,
       "aiProcessed": true
@@ -2452,6 +2650,17 @@
       "url": "https://www.ewtnnews.com/world/us/new-york-archdiocese-mortgages-church-properties-to-fund-usd800-million-sex-abuse-settlement",
       "publishedAt": "2026-11-23T21:01:26.000Z",
       "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://cathmos.ru/v-sankt-peterburge-proshyol-vi-muzykalnyj-festival-svyatoj-czeczilii/",
+      "title": "В Санкт-Петербурге прошел VI музыкальный фестиваль святой Цецилии",
+      "summary": "В Санкт-Петербурге состоялся шестой музыкальный фестиваль святой Цецилии, посвященный покровительнице музыкантов и церковного пения.",
+      "category": "Россия",
+      "source": "Архиепархия Божией Матери в Москве",
+      "url": "https://cathmos.ru/v-sankt-peterburge-proshyol-vi-muzykalnyj-festival-svyatoj-czeczilii/",
+      "publishedAt": "2026-11-23T20:00:00.000Z",
+      "importance": 5,
       "aiProcessed": true
     },
     {
@@ -5290,215 +5499,6 @@
       "url": "https://www.ewtnnews.com/world/europe/how-christian-art-attracts-first-christian-art-conference-in-london-sells-out",
       "publishedAt": "2026-11-17T16:45:00.000Z",
       "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/us/majority-of-u-s-states-continue-to-fail-on-religious-freedom-says-watchdog-group",
-      "title": "Большинство штатов США продолжают нарушать религиозную свободу, сообщает наблюдательная группа",
-      "summary": "Индекс религиозной свободы 2026 года от Napa Legal Institute показывает, что большинство штатов США не обеспечивают ключевые гарантии религиозных прав.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/us/majority-of-u-s-states-continue-to-fail-on-religious-freedom-says-watchdog-group",
-      "publishedAt": "2026-11-17T16:16:00.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/us/ewtn-news-expands-consolidates-programming",
-      "title": "EWTN News удваивает ежедневный выпуск новостей и закрывает два шоу",
-      "summary": "Программа «EWTN News Nightly» расширится с получаса до часа, испаноязычные выпуски будут вестись из Вашингтона, а шоу «EWTN Pro-Life Weekly» и «EWTN News in Depth» прекратят выход.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/us/ewtn-news-expands-consolidates-programming",
-      "publishedAt": "2026-11-17T16:15:00.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://sib-catholic.ru/vo-vremya-pereleta-iz-peru-v-rim-papa-provel-traditsionnuyu-press-konferentsiyu/",
-      "title": "Папа провел традиционную пресс-конференцию во время перелета из Перу в Рим",
-      "summary": "По окончании 12-дневной апостольской поездки по Латинской Америке Папа ответил на вопросы журналистов на борту самолета. На рейсе было 82 журналиста, около 13 из них смогли задать вопросы Святейшему Отцу.",
-      "category": "Ватикан",
-      "source": "Сибирская католическая газета",
-      "url": "https://sib-catholic.ru/vo-vremya-pereleta-iz-peru-v-rim-papa-provel-traditsionnuyu-press-konferentsiyu/",
-      "publishedAt": "2026-11-17T16:00:06.000Z",
-      "importance": 8,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/world/news/2026-11/ukraine-russia-war-crimea-diplomacy.html",
-      "title": "Украина нанесла удар по Крымскому мосту после российских атак на Киев",
-      "summary": "Украинские силы второй день подряд нанесли удар по мосту, соединяющему оккупированный Россией Крым с материковой Россией. Атака последовала за российскими ударами по Киеву и другим регионам Украины на фоне переговоров о прекращении войны.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/world/news/2026-11/ukraine-russia-war-crimea-diplomacy.html",
-      "publishedAt": "2026-11-17T15:59:00.000Z",
-      "importance": 8,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/italia/2026/11/17/chi-vive-davvero-in-clausura/",
-      "title": "Кто действительно живет в клуатре?",
-      "summary": "Автор представляет комнату без окон, часов и решеток, где четыре человека, не зная историй друг друга, несут свои невидимые тюрьмы. Один из них потерял годы жизни из-за ошибки правосудия и говорит: «Мне вернули свободу».",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/italia/2026/11/17/chi-vive-davvero-in-clausura/",
-      "publishedAt": "2026-11-17T15:58:11.000Z",
-      "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://cruxnow.com/bioethics/2026/11/assisted-suicides-surge-270-in-austria-bishops-warn-of-pressure-on-elderly/",
-      "title": "В Австрии число случаев эвтаназии выросло на 270%, епископы предупреждают о давлении на пожилых",
-      "summary": "Отчет австрийского правительства показывает рост числа случаев эвтаназии почти на 270% с 2022 года. Почти треть смертей женщин от самоубийств связана с помощью в уходе из жизни, что вызывает обеспокоенность епископов.",
-      "category": "Мир",
-      "source": "Crux",
-      "url": "https://cruxnow.com/bioethics/2026/11/assisted-suicides-surge-270-in-austria-bishops-warn-of-pressure-on-elderly/",
-      "publishedAt": "2026-11-17T15:35:28.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://cruxnow.com/2026_pope_in_south_america/2026/11/pope-leo-spoke-about-lungs-on-plane/",
-      "title": "Папа Лев XIV заявил, что операция на легких не изменила его планы и приоритеты",
-      "summary": "Папа Лев XIV сообщил, что после операции по поводу рака легких его программа и взгляды не изменились. Он намерен продолжать понтификат, сосредоточенный на единстве и исцелении Церкви.",
-      "category": "Мир",
-      "source": "Crux",
-      "url": "https://cruxnow.com/2026_pope_in_south_america/2026/11/pope-leo-spoke-about-lungs-on-plane/",
-      "publishedAt": "2026-11-17T13:57:15.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://cruxnow.com/church-in-the-usa/2026/11/us-bishops-conference-meets/",
-      "title": "Католические епископы США проводят осеннюю встречу после успехов демократов в вопросах миграции и абортов",
-      "summary": "Католические епископы США собрались на ежегодную осеннюю встречу в Балтиморе, чтобы обсудить изменения в дебатах по миграции и абортам после значительных побед Демократической партии.",
-      "category": "Мир",
-      "source": "Crux",
-      "url": "https://cruxnow.com/church-in-the-usa/2026/11/us-bishops-conference-meets/",
-      "publishedAt": "2026-11-17T13:43:57.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://cruxnow.com/2026_pope_in_south_america/2026/11/pope-in-peru/",
-      "title": "Папа Лев XIV простил человека, который бросил в него розарий и попал в глаз в Перу",
-      "summary": "Папа Лев XIV простил человека, который перед его последней мессой в Перу бросил в него розарий и попал в глаз, назвав этот поступок проявлением глубокой веры.",
-      "category": "Мир",
-      "source": "Crux",
-      "url": "https://cruxnow.com/2026_pope_in_south_america/2026/11/pope-in-peru/",
-      "publishedAt": "2026-11-17T13:34:25.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://cruxnow.com/church-in-asia/2026/11/catholic-church-in-malaysia/",
-      "title": "Католическая служба поддерживает людей разных вероисповеданий в мусульманской Малайзии",
-      "summary": "Архиерейский офис по развитию человека в Куала-Лумпуре курирует 10 программ помощи уязвимым группам, включая женщин, заключенных, мигрантов и детей с особыми потребностями.",
-      "category": "Мир",
-      "source": "Crux",
-      "url": "https://cruxnow.com/church-in-asia/2026/11/catholic-church-in-malaysia/",
-      "publishedAt": "2026-11-17T13:23:19.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/vatican-city/news/2026-11/cardinal-pietro-parolin-holy-see-cop31-antalya-turkiye.html",
-      "title": "Кардинал Паролин призвал на COP31 ставить человеческое достоинство в центр климатических действий",
-      "summary": "На конференции ООН по климату в Анталии кардинал-государственный секретарь Пьетро Паролин подчеркнул важность солидарности между странами и образования, способного обеспечить устойчивые изменения.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-11/cardinal-pietro-parolin-holy-see-cop31-antalya-turkiye.html",
-      "publishedAt": "2026-11-17T13:13:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/11/17/a-tiny-christmas-tree-with-a-big-surprise-for-pope-leo/",
-      "title": "Миниатюрная рождественская елка с большим сюрпризом для Папы Льва",
-      "summary": "Женщина преподнесла Папе Льву миниатюрную рождественскую елку, украшенную фотографиями его семьи. Этот личный подарок стал неожиданным и трогательным знаком внимания для понтифика.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/11/17/a-tiny-christmas-tree-with-a-big-surprise-for-pope-leo/",
-      "publishedAt": "2026-11-17T13:11:59.000Z",
-      "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/11/17/the-princess-of-wales-reveals-her-unexpected-sanctuary/",
-      "title": "Принцесса Уэльская рассказала о своем неожиданном убежище",
-      "summary": "В интервью писателю Роберту Макфарлейну Принцесса Уэльская поделилась, как серьезная болезнь изменила ее жизнь и заставила искать личное пространство вне плотного графика королевских обязанностей.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/11/17/the-princess-of-wales-reveals-her-unexpected-sanctuary/",
-      "publishedAt": "2026-11-17T13:10:06.000Z",
-      "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/world/news/2026-11/gaza-humanitarian-emergency-flooding-winter-families-health.html",
-      "title": "Газа: перемещенные семьи сталкиваются с наводнениями и очередной зимой в палатках",
-      "summary": "Сильные дожди повредили десятки тысяч укрытий в секторе Газа, сообщает ООН. Работница помощи Нада Хашан из Аль-Маваси описывает трудности, с которыми сталкиваются перемещенные семьи и проблемы с обеспечением базовой медицинской помощи.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/world/news/2026-11/gaza-humanitarian-emergency-flooding-winter-families-health.html",
-      "publishedAt": "2026-11-17T13:06:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/11/17/check-ups-new-cardinals-10-more-thoughts-from-popes-q-and-a/",
-      "title": "Папа ответил на вопросы: размышления о новых кардиналах и личных моментах",
-      "summary": "Во время пресс-конференции в самолете Папа Лев рассказал о причинах отсутствия визита Папы Франциска в Аргентину и поделился мыслями о тайне вечной жизни и работе с предыдущим понтификом.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/11/17/check-ups-new-cardinals-10-more-thoughts-from-popes-q-and-a/",
-      "publishedAt": "2026-11-17T13:05:31.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/world/news/2026-11/iran-war-bahrain-strikes-tensions-united-states-gulf.html",
-      "title": "Иран заявляет о ударе по авиабазе Бахрейна на фоне сохраняющейся напряженности",
-      "summary": "Силы обороны Бахрейна сообщили об отражении и уничтожении нескольких иранских боеприпасов, запущенных в сторону королевства. Это уже третий за неделю зарегистрированный иранский удар по Бахрейну.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/world/news/2026-11/iran-war-bahrain-strikes-tensions-united-states-gulf.html",
-      "publishedAt": "2026-11-17T12:59:00.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://sib-catholic.ru/v-novosibirske-otprazdnovali-35-letie-prisutstviya-dvizheniya-obshhenie-i-osvobozhdenie-v-rossii/",
-      "title": "В Новосибирске отметили 35-летие движения «Общение и освобождение» в России",
-      "summary": "14 ноября 2026 года в Новосибирске прошли торжества, посвященные 35-летию присутствия церковного движения Comunione e Liberazione в России. Мероприятия состоялись в Епархиальном центре и Кафедральном соборе Преображения Господня.",
-      "category": "Россия",
-      "source": "Сибирская католическая газета",
-      "url": "https://sib-catholic.ru/v-novosibirske-otprazdnovali-35-letie-prisutstviya-dvizheniya-obshhenie-i-osvobozhdenie-v-rossii/",
-      "publishedAt": "2026-11-17T12:44:17.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/11/17/monk-mindset-hosts-monk-day-passes-100-million-views/",
-      "title": "Проект Monk Mindset отмечает 100 миллионов просмотров и проводит «День монаха»",
-      "summary": "Медиа-платформа Monk Mindset, вдохновленная монашеской жизнью, набрала популярность благодаря основателю Джону Кэннону, который после духовного опыта покинул монастырь и делится древней мудростью с широкой аудиторией.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/11/17/monk-mindset-hosts-monk-day-passes-100-million-views/",
-      "publishedAt": "2026-11-17T12:20:52.000Z",
-      "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/11/17/the-most-important-4-paragraphs-from-popes-in-flight-press-conference/",
-      "title": "Главные моменты пресс-конференции Папы Льва во время перелета",
-      "summary": "Папа Лев провел пресс-конференцию в самолете после интенсивного 12-дневного путешествия по Южной Америке, отметив усталость журналистов и шутливо прокомментировав свое состояние после операции на легком.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/11/17/the-most-important-4-paragraphs-from-popes-in-flight-press-conference/",
-      "publishedAt": "2026-11-17T12:10:52.000Z",
-      "importance": 5,
       "aiProcessed": true
     }
   ]

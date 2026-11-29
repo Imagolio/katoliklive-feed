@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-11-28T23:42:33.775Z",
+  "updatedAt": "2026-11-29T07:30:15.036Z",
   "news": [
+    {
+      "id": "https://cruxnow.com/news-analysis/2026/11/fernandezs-diary-book-a-new-chapter-in-an-old-story-not-the-one-you-think/",
+      "title": "Книга «Дневник» Фернандеса — новая глава в старой истории (не той, что вы думаете)",
+      "summary": "Известная поговорка гласит, что история не повторяется дословно, но рифмуется. Это выражение подходит к главной новости недели, связанной с выходом книги Фернандеса «Дневник».",
+      "category": "Мир",
+      "source": "Crux",
+      "url": "https://cruxnow.com/news-analysis/2026/11/fernandezs-diary-book-a-new-chapter-in-an-old-story-not-the-one-you-think/",
+      "publishedAt": "2026-11-29T02:43:31.000Z",
+      "importance": 4,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://sib-catholic.ru/katoliki-i-pravoslavnyie-vstupili-v-rozhdestvenskiy-post-i-advent/",
+      "title": "Католики византийского обряда и православные начали Рождественский пост, у католиков латинского обряда — Адвент",
+      "summary": "28 ноября у католиков византийского обряда, православных и других Церквей по Юлианскому календарю начался 40-дневный Рождественский пост до 6 января. Это время подготовки к празднованию Рождества Христова в восточной христианской традиции, в том числе в России.",
+      "category": "Россия",
+      "source": "Сибирская католическая газета",
+      "url": "https://sib-catholic.ru/katoliki-i-pravoslavnyie-vstupili-v-rozhdestvenskiy-post-i-advent/",
+      "publishedAt": "2026-11-29T00:00:37.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://sib-catholic.ru/vremya-ozhidaniya-hrista-advent/",
+      "title": "Время ожидания Христа — Адвент",
+      "summary": "Слово «адвент» происходит от латинского adventus, означающего официальный визит сановника. В религиозном контексте оно связано с ежегодным посещением божеством посвященного ему храма и символизирует время ожидания пришествия Христа.",
+      "category": "Россия",
+      "source": "Сибирская католическая газета",
+      "url": "https://sib-catholic.ru/vremya-ozhidaniya-hrista-advent/",
+      "publishedAt": "2026-11-28T23:00:35.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
     {
       "id": "https://www.ewtnnews.com/world/middle-east/new-catholic-podcast-gives-southern-iraq-s-christians-a-voice",
       "title": "Новый католический подкаст дает голос христианам южного Ирака",
@@ -5465,39 +5498,6 @@
       "source": "Aleteia",
       "url": "https://aleteia.org/2026/11/17/the-most-important-4-paragraphs-from-popes-in-flight-press-conference/",
       "publishedAt": "2026-11-17T12:10:52.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/11/17/kindness-after-the-horrific-destruction-of-an-image-of-jesus/",
-      "title": "Жестокое разрушение статуи Иисуса в Вильнюсе вызвало шок",
-      "summary": "В Вильнюсе мужчина сломал руку статуе Иисуса, после чего фигура упала и разбилась. Ответственные за это люди смеялись, что вызывает недоумение и боль у верующих и всех, кто уважает религиозные символы.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/11/17/kindness-after-the-horrific-destruction-of-an-image-of-jesus/",
-      "publishedAt": "2026-11-17T11:48:07.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/italia/2026/11/17/disarmiamo-marco-tarquinio-ammonisce-a-non-cedere-alle-lusinghe-della-guerra/",
-      "title": "Марко Таркинио призывает не поддаваться соблазнам войны",
-      "summary": "Журналист Марко Таркинио призывает искать мир с помощью мира, а не оружия, возвращаясь к идеалам Ганди и Мартина Лютера Кинга, чтобы заменить кулак протянутой рукой и построить новый мир.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/italia/2026/11/17/disarmiamo-marco-tarquinio-ammonisce-a-non-cedere-alle-lusinghe-della-guerra/",
-      "publishedAt": "2026-11-17T11:42:48.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/africa/news/2026-11/ghana-catholic-bishops-call-for-spiritual-renewal-and-pastoral.html",
-      "title": "Гана: католические епископы призывают к духовному обновлению и пастырскому пробуждению",
-      "summary": "В преддверии 150-летия католического присутствия в Гане, которое отметят в 2030 году, Конференция католических епископов Ганы призвала к духовному обновлению и пастырскому пробуждению, выражая благодарность Богу за Его верность.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/africa/news/2026-11/ghana-catholic-bishops-call-for-spiritual-renewal-and-pastoral.html",
-      "publishedAt": "2026-11-17T11:20:00.000Z",
       "importance": 5,
       "aiProcessed": true
     }

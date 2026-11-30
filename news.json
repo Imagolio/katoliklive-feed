@@ -1,6 +1,72 @@
 {
-  "updatedAt": "2026-11-29T17:53:49.981Z",
+  "updatedAt": "2026-11-30T00:20:15.576Z",
   "news": [
+    {
+      "id": "https://cruxnow.com/vatican/2026/11/pope-leo-on-social-media/",
+      "title": "Папа Лев XIV: чат-боты не могут быть настоящими друзьями",
+      "summary": "Папа Лев XIV в Риме обратился к молодежи, подчеркнув, что чат-боты не способны заменить настоящую дружбу между людьми.",
+      "category": "Ватикан",
+      "source": "Crux",
+      "url": "https://cruxnow.com/vatican/2026/11/pope-leo-on-social-media/",
+      "publishedAt": "2026-11-29T21:35:19.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://e-church.ru/news/7282/",
+      "title": "Рождественский благотворительный сбор «Адвент — для чуда!»",
+      "summary": "Запущен благотворительный сбор «Адвент — для чуда!» с целью помочь нуждающимся в рождественский период.",
+      "category": "Россия",
+      "source": "Электронная Церковь",
+      "url": "https://e-church.ru/news/7282/",
+      "publishedAt": "2026-11-29T19:32:41.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://cathmos.ru/voskresnaya-propoved-v-pushkine-200/",
+      "title": "Проповедь епископа Николая Дубинина на Мессе в честь 200-летия освящения храма св. Иоанна Крестителя в Пушкине",
+      "summary": "В первое воскресенье Адвента епископ Николай Дубинин возглавил Мессу в Пушкине, посвященную 200-летию освящения храма св. Иоанна Крестителя и началу нового литургического года.",
+      "category": "Россия",
+      "source": "Архиепархия Божией Матери в Москве",
+      "url": "https://cathmos.ru/voskresnaya-propoved-v-pushkine-200/",
+      "publishedAt": "2026-11-29T19:32:31.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://cruxnow.com/vatican/2026/11/pope-leo-xiv-celebrates-mass-at-roman-parish-dedicated-to-franciscan-saint/",
+      "title": "Папа Лев XIV возглавил Мессу в римской приходской церкви, посвященной францисканскому святому",
+      "summary": "В первое воскресенье Адвента Папа Лев XIV отслужил Мессу в приходе св. Карло в Риме, проповедуя о молитвенной надежде и искреннем покаянии по словам пророка Исаии.",
+      "category": "Ватикан",
+      "source": "Crux",
+      "url": "https://cruxnow.com/vatican/2026/11/pope-leo-xiv-celebrates-mass-at-roman-parish-dedicated-to-franciscan-saint/",
+      "publishedAt": "2026-11-29T18:02:43.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-in-a-community-that-prays-the-lord-changes-hearts",
+      "title": "Папа Лев XIV: «В молитвенном сообществе Господь меняет сердца»",
+      "summary": "Папа призвал католиков к молитве, бдительности, заботе о нуждающихся и созданию в Церкви гостеприимной атмосферы для молодежи.",
+      "category": "Ватикан",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-in-a-community-that-prays-the-lord-changes-hearts",
+      "publishedAt": "2026-11-29T17:45:43.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-xiv-rome-charles-sezze-young-people-parish.html",
+      "title": "Папа Лев призывает молодежь помочь Церкви распознать новые формы одиночества",
+      "summary": "Папа Лев XIV, обращаясь к молодежи прихода Святого Карла Сецце в Риме, вспоминает, как дети возвращали родителей в приход, и призывает молодых участвовать в миссии, которую Иисус доверил всем крещеным.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-xiv-rome-charles-sezze-young-people-parish.html",
+      "publishedAt": "2026-11-29T17:44:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
     {
       "id": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-xiv-rome-parish-visit-saint-charles-sezze.html",
       "title": "Папа Лев XIV призывает римскую общину бодрствовать, заботясь друг о друге",
@@ -5433,72 +5499,6 @@
       "url": "https://www.ewtnnews.com/world/us/apostolic-nuncio-invokes-blessed-fulton-sheen-in-speech-to-u-s-bishops",
       "publishedAt": "2026-11-17T21:33:16.000Z",
       "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/us/bishop-rhoades-elected-to-remain-usccb-secretary-committee-leaders-chosen",
-      "title": "Епископ Роудс переизбран секретарем Епископской конференции США, выбраны руководители комитетов",
-      "summary": "Епископ Роудс останется секретарем USCCB. Также были назначены руководители комитетов по доктрине, образованию, коммуникациям, защите жизни, разнообразию в Церкви и сбору пожертвований.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/us/bishop-rhoades-elected-to-remain-usccb-secretary-committee-leaders-chosen",
-      "publishedAt": "2026-11-17T20:05:59.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/americas/90-000-faithful-in-brazil-participate-in-procession-in-honor-of-our-lady-of-el-rocio",
-      "title": "В Бразилии 90 000 верующих приняли участие в процессии в честь Девы Марии Эль-Росио",
-      "summary": "Верующие прошли около 3 километров под дождем в процессии в честь покровительницы штата Парана в Бразилии — Девы Марии Эль-Росио.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/americas/90-000-faithful-in-brazil-participate-in-procession-in-honor-of-our-lady-of-el-rocio",
-      "publishedAt": "2026-11-17T19:35:07.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/us/archbishop-coakley-says-church-must-focus-on-mission-not-political-divisions",
-      "title": "Президент Епископской конференции США призвал Церковь сосредоточиться на миссии, а не на политических разногласиях",
-      "summary": "Архиепископ Пол Кокли выделил четыре приоритета для Церкви: укрепление брака и семейной жизни, богослужение, диалог и гражданскую активность.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/us/archbishop-coakley-says-church-must-focus-on-mission-not-political-divisions",
-      "publishedAt": "2026-11-17T18:04:53.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://cruxnow.com/news-analysis/2026/11/pope-leo-on-the-plane/",
-      "title": "Папа Лев на борту самолета из Перу подчеркнул важность единства в Церкви",
-      "summary": "Во время полета Папа Лев отметил значимость своей позиции по личной жизни Католической Церкви: «Продвигать единство и общение».",
-      "category": "Мир",
-      "source": "Crux",
-      "url": "https://cruxnow.com/news-analysis/2026/11/pope-leo-on-the-plane/",
-      "publishedAt": "2026-11-17T16:45:23.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/americas/the-impact-of-pope-leo-xiv-s-first-latin-american-trip",
-      "title": "Влияние первого визита Папы Льва XIV в Латинскую Америку",
-      "summary": "Потребуется несколько недель, чтобы оценить влияние визита Святейшего Отца, однако уже очевидно, что его послание оставило глубокий след в стране.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/americas/the-impact-of-pope-leo-xiv-s-first-latin-american-trip",
-      "publishedAt": "2026-11-17T16:45:00.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/europe/how-christian-art-attracts-first-christian-art-conference-in-london-sells-out",
-      "title": "Как христианское искусство привлекает: первая конференция Christian Art в Лондоне прошла с аншлагом",
-      "summary": "Первая конференция Christian Art, организованная бывшим директором Sotheby's, ныне священником, полностью заполнила зал Queen Elizabeth II Centre в Лондоне 14 ноября.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/europe/how-christian-art-attracts-first-christian-art-conference-in-london-sells-out",
-      "publishedAt": "2026-11-17T16:45:00.000Z",
-      "importance": 4,
       "aiProcessed": true
     }
   ]

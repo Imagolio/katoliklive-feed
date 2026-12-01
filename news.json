@@ -1,6 +1,215 @@
 {
-  "updatedAt": "2026-11-30T13:44:45.522Z",
+  "updatedAt": "2026-12-01T05:48:37.585Z",
   "news": [
+    {
+      "id": "https://www.ewtnnews.com/world/asia-pacific/police-hunt-cyclist-after-elderly-jesuit-is-stomped-in-sydney-park",
+      "title": "Полиция разыскивает велосипедиста после нападения на пожилого иезуита в парке Сиднея",
+      "summary": "В западном районе Сиднея полиция ищет велосипедиста, который сбил с ног пожилого иезуита и наступил на него. Священник находится в тяжелом состоянии, сообщили в епархии.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/asia-pacific/police-hunt-cyclist-after-elderly-jesuit-is-stomped-in-sydney-park",
+      "publishedAt": "2026-12-01T00:08:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://cruxnow.com/church-in-europe/2026/11/spains-bishops-congratulate-countrys-new-conservative-leader/",
+      "title": "Епископы Испании поздравили нового консервативного лидера страны",
+      "summary": "Генеральный секретарь конференции испанских епископов поздравил победителя выборов, Альберто Нуньеса Фейхоо из Народной партии.",
+      "category": "Мир",
+      "source": "Crux",
+      "url": "https://cruxnow.com/church-in-europe/2026/11/spains-bishops-congratulate-countrys-new-conservative-leader/",
+      "publishedAt": "2026-11-30T23:41:00.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/europe/polish-president-vetoes-abortion-bills",
+      "title": "Президент Польши наложил вето на законопроекты об облегчении абортов",
+      "summary": "Президент Польши заблокировал два законопроекта, которые смягчали бы абортное законодательство, ссылаясь на конституционное право на жизнь и защиту от дискриминации людей с инвалидностью.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/europe/polish-president-vetoes-abortion-bills",
+      "publishedAt": "2026-11-30T23:28:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/europe/bishops-congratulate-spain-s-new-prime-minister-call-for-government-to-serve-the-common-good",
+      "title": "Епископы поздравили нового премьер-министра Испании и призвали к служению общему благу",
+      "summary": "Пресс-секретарь испанских епископов епископ Франсиско Гарсия поздравил победителя выборов Альберто Нуньеса Фейхоо и призвал к честному и эффективному управлению во благо общества.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/europe/bishops-congratulate-spain-s-new-prime-minister-call-for-government-to-serve-the-common-good",
+      "publishedAt": "2026-11-30T22:48:22.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/africa/polish-priest-known-for-humanitarian-work-in-africa-and-middle-east-found-dead-in-cameroon",
+      "title": "Польский священник, известный гуманитарной деятельностью в Африке и на Ближнем Востоке, найден мертвым в Камеруне",
+      "summary": "Митрополичья курия архиепархии Лодзи сообщила о внезапной и трагической смерти отца Пшемыслава Марека Шевчика.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/africa/polish-priest-known-for-humanitarian-work-in-africa-and-middle-east-found-dead-in-cameroon",
+      "publishedAt": "2026-11-30T19:42:00.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/vatican/leo-xiv-to-patriarch-bartholomew-we-must-study-our-differences-not-compromise-on-them",
+      "title": "Папа Лев XIV призвал патриарха Варфоломея изучать различия, а не идти на компромиссы",
+      "summary": "В послании к Вселенскому патриарху Константинополя по случаю праздника святого Андрея Папа Лев XIV подчеркнул важность изучения различий между Церквями без компромиссов по вероучению.",
+      "category": "Ватикан",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/vatican/leo-xiv-to-patriarch-bartholomew-we-must-study-our-differences-not-compromise-on-them",
+      "publishedAt": "2026-11-30T19:02:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/vatican/pope-leo-highlights-importance-of-eucharistic-adoration-and-corpus-christi-processions",
+      "title": "Папа Лев отметил важность евхаристического почитания и процессий в праздник Тела Христова",
+      "summary": "Понтифик встретился с членами Папского комитета по международным евхаристическим конгрессам, который готовит следующий конгресс в Австралии в 2028 году, подчеркнув значение поклонения Евхаристии.",
+      "category": "Ватикан",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/vatican/pope-leo-highlights-importance-of-eucharistic-adoration-and-corpus-christi-processions",
+      "publishedAt": "2026-11-30T18:22:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/middle-east/latin-patriarchate-renews-partnership-with-jordanian-medical-services-to-support-gaza-patients",
+      "title": "Латинский патриархат возобновил сотрудничество с медицинскими службами Иордании для поддержки пациентов из Газы",
+      "summary": "Церковь продолжает партнерство с Иорданией для оказания помощи больным и раненым в Газе.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/middle-east/latin-patriarchate-renews-partnership-with-jordanian-medical-services-to-support-gaza-patients",
+      "publishedAt": "2026-11-30T17:42:00.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/africa/news/2026-11/priests-of-the-sacred-heart-commemorate-congregation-milestones.html",
+      "title": "Священники Сердца Иисуса отметили юбилеи конгрегации в условиях пандемии и нестабильности в Конго",
+      "summary": "Конгрегация священников Сердца Иисуса (деониан) отпраздновала 150-летие основания и 100-летие со дня смерти основателя, а также вспомнила первые миссии в Африке, несмотря на сложную ситуацию в Демократической Республике Конго.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/africa/news/2026-11/priests-of-the-sacred-heart-commemorate-congregation-milestones.html",
+      "publishedAt": "2026-11-30T17:14:00.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/europe/taize-names-brother-expelled-over-abuse-allegations",
+      "title": "Таизе назвал брата, изгнанного из-за обвинений в насилии",
+      "summary": "Более шести лет Таизе не раскрывал имя брата, покинувшего общину в 2020 году из-за обвинений в сексуальном насилии над несовершеннолетними. Им оказался Даниэль де Монтмоллен, умерший 23 ноября в возрасте 105 лет.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/europe/taize-names-brother-expelled-over-abuse-allegations",
+      "publishedAt": "2026-11-30T17:02:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://sib-catholic.ru/belyiy-dom-v-vashingtone-rastsvel-k-rozhdestvu-foto/",
+      "title": "Белый дом в Вашингтоне украсили к Рождеству в стиле «Америка в цвету»",
+      "summary": "Первая леди США Мелания Трамп представила рождественское убранство Белого дома с темой «Америка в цвету». В резиденции установили 56 елок и 12 топиариев, каждая комната оформлена в духе определенной традиции.",
+      "category": "Россия",
+      "source": "Сибирская католическая газета",
+      "url": "https://sib-catholic.ru/belyiy-dom-v-vashingtone-rastsvel-k-rozhdestvu-foto/",
+      "publishedAt": "2026-11-30T16:39:34.000Z",
+      "importance": 3,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/asia-pacific/40-years-after-st-john-paul-ii-s-australia-speech-bishop-says-much-more-needed",
+      "title": "Через 40 лет после речи Иоанна Павла II в Австралии епископ призывает к дальнейшим действиям",
+      "summary": "Спустя 40 лет после выступления святого Иоанна Павла II в Элис-Спрингс австралийский епископ заявил, что необходимо сделать гораздо больше для реализации надежд папы в отношении аборигенов и жителей островов Торресова пролива.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/asia-pacific/40-years-after-st-john-paul-ii-s-australia-speech-bishop-says-much-more-needed",
+      "publishedAt": "2026-11-30T16:22:00.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/vatican/pope-st-peter-s-basilica-shows-that-everyone-has-a-home-in-the-church",
+      "title": "Папа: Базилика Святого Петра символизирует, что в Церкви есть дом для каждого",
+      "summary": "Во встрече с ответственными за базилику в день 400-летия ее освящения Папа подчеркнул, что собор показывает, что каждый человек может найти свое место в Церкви.",
+      "category": "Ватикан",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/vatican/pope-st-peter-s-basilica-shows-that-everyone-has-a-home-in-the-church",
+      "publishedAt": "2026-11-30T15:42:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-encourages-efforts-to-restore-natural-fertility-through-napro-technology",
+      "title": "Папа Лев XIV призывает восстанавливать естественную фертильность с помощью технологии NaPro",
+      "summary": "Папа подчеркнул важность оценки медицинских практик и технологий с учетом целостного антропологического подхода Церкви, поддерживая восстановление естественной фертильности через NaPro Technology.",
+      "category": "Ватикан",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-encourages-efforts-to-restore-natural-fertility-through-napro-technology",
+      "publishedAt": "2026-11-30T15:02:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/mondo/2026/11/30/terra-santa-al-via-lavvento-a-betlemme-cristiani-e-musulmani-preparano-insieme-il-natale-nelle-scuole-della-custodia/",
+      "title": "В Святой Земле начался Адвент: христиане и мусульмане вместе готовят Рождество в школах",
+      "summary": "29 ноября в Вифлееме с торжественным входом Хранителя Святой Земли начался Адвент. По традиции, установленной Статус-кво, местная христианская община собралась у места рождения Христа, готовясь к празднику вместе с мусульманскими учениками.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/mondo/2026/11/30/terra-santa-al-via-lavvento-a-betlemme-cristiani-e-musulmani-preparano-insieme-il-natale-nelle-scuole-della-custodia/",
+      "publishedAt": "2026-11-30T14:56:52.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/vatican/pentecostal-leaders-meet-pope-leo-xiv-ahead-of-christian-jubilee-of-2033",
+      "title": "Папа Лев XIV встретился с лидерами пятидесятников перед Христианским юбилеем 2033 года",
+      "summary": "28 ноября Папа провел встречу с руководством Всемирного пятидесятнического братства, обсудив подготовку к предстоящему юбилею 2033 года.",
+      "category": "Ватикан",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/vatican/pentecostal-leaders-meet-pope-leo-xiv-ahead-of-christian-jubilee-of-2033",
+      "publishedAt": "2026-11-30T14:22:04.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/chiesa/2026/11/30/poverta-nel-lazio-chi-lavora-ma-non-arriva-a-fine-mese-e-chi-riparte-grazie-alla-caritas/",
+      "title": "Бедность в Лацио: работающие, не дотягивающие до конца месяца, и те, кто восстанавливается с помощью Каритас",
+      "summary": "В Лацио есть люди, которые работают, но не могут наполнить холодильник, те, кто после долгих лет труда остался без ничего, и те, кто ежедневно борется с временной работой и надеждой на жилье, поддерживаемые Каритас.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/chiesa/2026/11/30/poverta-nel-lazio-chi-lavora-ma-non-arriva-a-fine-mese-e-chi-riparte-grazie-alla-caritas/",
+      "publishedAt": "2026-11-30T14:19:33.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/11/30/261130f.html",
+      "title": "Аудитория Папы Льва XIV с участниками Пленарного заседания Папского комитета по международным евхаристическим конгрессам",
+      "summary": "Папа принял участников Пленарного заседания Папского комитета, проходящего в Риме с 29 ноября по 3 декабря 2026 года, и обратился к ним с приветственным словом.",
+      "category": "Ватикан",
+      "source": "Пресс-служба Святого Престола",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/11/30/261130f.html",
+      "publishedAt": "2026-11-30T14:08:42.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/church/news/2026-11/cardinal-krajewski-peace-pope-poland.html",
+      "title": "Кардинал Крайевски приглашает молодежь на встречу в Тезе для провозглашения мира",
+      "summary": "Перед Европейской молодежной встречей в Тезе в польском городе Лодзь кардинал Конрад Крайевски призывает молодых людей заявить о своем стремлении к миру в мире.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/church/news/2026-11/cardinal-krajewski-peace-pope-poland.html",
+      "publishedAt": "2026-11-30T13:15:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
     {
       "id": "https://www.vaticannews.va/en/vatican-city/news/2026-11/editorial-tornielli-five-hidden-gems-pope-francis-diary.html",
       "title": "Пять скрытых жемчужин в личном дневнике Папы Франциска",
@@ -10,6 +219,39 @@
       "url": "https://www.vaticannews.va/en/vatican-city/news/2026-11/editorial-tornielli-five-hidden-gems-pope-francis-diary.html",
       "publishedAt": "2026-11-30T13:00:00.000Z",
       "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/11/30/leo-xiv-looks-to-augustine-for-interreligious-dialogue/",
+      "title": "Папа Лев XIV обращается к Августину в вопросах межрелигиозного диалога",
+      "summary": "28 ноября Папа Лев XIV принял участников семинара об Августине и межрелигиозном диалоге в Клементианском зале Ватикана. Он говорил как бывший приор ордена святого Августина, подчеркивая важность традиции и личного опыта в обсуждении темы.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/11/30/leo-xiv-looks-to-augustine-for-interreligious-dialogue/",
+      "publishedAt": "2026-11-30T12:58:20.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/11/30/6-places-plus-one-to-visit-blessed-seelos/",
+      "title": "Шесть мест (и одно дополнительное) для паломничества к блаженному Сеелосу",
+      "summary": "Блаженный Франц Ксаверий Сеелос (1819–1867) — немецкий редемпторист, известный своей добротой и служением бедным в США. Родился в Баварии, прибыл в Америку в 1843 году и работал среди немецкоязычных иммигрантов, служил вместе со святым Иоанном Нойманом.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/11/30/6-places-plus-one-to-visit-blessed-seelos/",
+      "publishedAt": "2026-11-30T12:54:43.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/11/30/the-perfect-secret-santa-gift-and-tradition-for-catholics/",
+      "title": "Идеальный подарок Тайного Санты для католиков",
+      "summary": "Группа друзей придумала необычную традицию на Рождество — вместо обычных подарков они дарят друг другу святых. Эта идея получила положительный отклик в интернете и помогает сделать праздник более духовным и значимым.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/11/30/the-perfect-secret-santa-gift-and-tradition-for-catholics/",
+      "publishedAt": "2026-11-30T12:45:41.000Z",
+      "importance": 3,
       "aiProcessed": true
     },
     {
@@ -618,6 +860,17 @@
       "aiProcessed": true
     },
     {
+      "id": "https://www.ewtnnews.com/world/europe/pope-leo-xiv-appoints-nigerian-born-priest-as-first-black-latin-rite-bishop-in-england-and-wales",
+      "title": "Папа Лев XIV назначил нигерийского священника первым чернокожим латинским епископом в Англии и Уэльсе",
+      "summary": "Папа Римский назначил каноника Бенедикта Коледое вспомогательным епископом архиепархии Кардифф-Меневия, сообщили в Конференции католических епископов Англии и Уэльса.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/europe/pope-leo-xiv-appoints-nigerian-born-priest-as-first-black-latin-rite-bishop-in-england-and-wales",
+      "publishedAt": "2026-11-28T18:20:56.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
       "id": "https://www.ewtnnews.com/world/us/canadian-bishops-deeply-concerned-after-high-court-rules-in-favor-of-religious-symbol-ban",
       "title": "Канадские епископы выразили глубокую озабоченность после решения суда в пользу запрета религиозных символов",
       "summary": "Епископы заявили, что никто не должен выбирать между верным выражением своих религиозных убеждений и возможностью служить обществу после решения Верховного суда Канады о запрете религиозных символов.",
@@ -1031,6 +1284,17 @@
       "category": "Мир",
       "source": "Catholic News Agency",
       "url": "https://www.ewtnnews.com/world/catholic-alliance-criticizes-breakdown-of-cop31-climate-talks",
+      "publishedAt": "2026-11-27T17:00:00.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/middle-east/catholic-alliance-criticizes-breakdown-of-cop31-climate-talks",
+      "title": "Католический альянс критикует срыв переговоров по климату на COP31",
+      "summary": "Развал саммита COP31 назван «шагом назад» по мнению CIDSE. В новости также о католической компании, управляющей 14 частными больницами в Австралии, и награде корреспонденту EWTN в Индии.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/middle-east/catholic-alliance-criticizes-breakdown-of-cop31-climate-talks",
       "publishedAt": "2026-11-27T17:00:00.000Z",
       "importance": 6,
       "aiProcessed": true
@@ -5235,270 +5499,6 @@
       "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-celebrates-mass-on-400th-anniversary-of-st-peter-s-basilica.html",
       "publishedAt": "2026-11-18T16:55:00.000Z",
       "importance": 8,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/11/18/the-day-pope-julius-ii-laid-st-peters-first-stone/",
-      "title": "День, когда папа Юлий II заложил первый камень собора Святого Петра",
-      "summary": "18 апреля 1506 года папа Юлий II заложил первый камень нового собора Святого Петра в Риме, начав строительство, которое изменит облик христианства на века.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/11/18/the-day-pope-julius-ii-laid-st-peters-first-stone/",
-      "publishedAt": "2026-11-18T16:53:08.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/10th-chinese-bishop-under-pope-leo-xiv-consecrated-under-vatican-china-deal",
-      "title": "10-й китайский епископ рукоположен по соглашению Ватикана и Китая при понтификате Папы Льва XIV",
-      "summary": "Отец Джузеппе Лю Хэнпин был рукоположен епископом Сямэня 18 ноября в рамках соглашения между Ватиканом и Китаем.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/10th-chinese-bishop-under-pope-leo-xiv-consecrated-under-vatican-china-deal",
-      "publishedAt": "2026-11-18T16:30:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/us/catholic-revival-goes-transatlantic-as-germans-and-americans-exchange-lessons",
-      "title": "Католическое возрождение: обмен опытом между Германией и США",
-      "summary": "16 ноября в пригородах Вашингтона немецкие и американские католические мыслители и миссионеры обсудили, чему могут научиться друг у друга для укрепления веры.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/us/catholic-revival-goes-transatlantic-as-germans-and-americans-exchange-lessons",
-      "publishedAt": "2026-11-18T16:14:00.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://cruxnow.com/church-in-asia-oceania/2026/11/filipino-church-leaders-condemn-arrest-of-anti-trump-protesters-in-manila/",
-      "title": "Филиппинские церковные лидеры осудили арест протестующих против Трампа в Маниле",
-      "summary": "Протестующие выступали против визита Трампа и планов США создать в Филиппинах центр искусственного интеллекта на 4000 акров, что вызвало критику со стороны Церкви.",
-      "category": "Мир",
-      "source": "Crux",
-      "url": "https://cruxnow.com/church-in-asia-oceania/2026/11/filipino-church-leaders-condemn-arrest-of-anti-trump-protesters-in-manila/",
-      "publishedAt": "2026-11-18T15:58:15.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://cruxnow.com/news-analysis/2026/11/pope-leo-on-clerical-abuse/",
-      "title": "Папа Лев упомянул о злоупотреблениях на общей аудиенции: сможет ли он решить кризис?",
-      "summary": "Папа Лев XIV дважды затронул тему злоупотреблений в Католической Церкви, пытаясь справиться с кризисом, который омрачает Церковь уже десятилетия.",
-      "category": "Мир",
-      "source": "Crux",
-      "url": "https://cruxnow.com/news-analysis/2026/11/pope-leo-on-clerical-abuse/",
-      "publishedAt": "2026-11-18T15:41:54.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/christmas-tree-lighting-at-vatican-to-honor-800th-anniversary-of-st-francis-of-assisi",
-      "title": "Ватикан зажжет рождественскую елку в честь 800-летия святого Франциска Ассизского",
-      "summary": "7 декабря дети с онкологическими заболеваниями зажгут рождественскую елку в Ватикане одновременно с елкой в Губбио, Италия, в честь 800-летия святого Франциска Ассизского.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/christmas-tree-lighting-at-vatican-to-honor-800th-anniversary-of-st-francis-of-assisi",
-      "publishedAt": "2026-11-18T15:00:00.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-xiv-to-meet-seminarians-in-february.html",
-      "title": "Папа Лев XIV встретится с римскими семинаристами в начале февраля",
-      "summary": "6 февраля 2027 года, в праздник Божией Матери Доверия, Папа Лев XIV проведет встречу с семинаристами епархии Рима.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-xiv-to-meet-seminarians-in-february.html",
-      "publishedAt": "2026-11-18T14:41:00.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/vatican-city/news/2026-11/saint-peters-basilica-four-hundredth-anniversary.html",
-      "title": "Святой Петр: четыре столетия искусства и истории",
-      "summary": "18 ноября Церковь отмечает посвящение базилик святых Петра и Павла, напоминая об апостольских корнях веры и значении святого места для молитвы. В этом году праздник особенно важен — 400-летие освящения нынешнего здания Ватиканской базилики.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-11/saint-peters-basilica-four-hundredth-anniversary.html",
-      "publishedAt": "2026-11-18T14:39:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/europe/15-000-march-in-silence-in-the-hague-as-pro-life-concerns-mount-in-the-netherlands",
-      "title": "Тысячи людей прошли молчаливым маршем в Гааге на фоне роста протестов за жизнь в Нидерландах",
-      "summary": "Лидеры движения за жизнь выражают обеспокоенность первыми случаями эвтаназии детей младше 12 лет и почти 40 тысячами абортов в год в стране.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/europe/15-000-march-in-silence-in-the-hague-as-pro-life-concerns-mount-in-the-netherlands",
-      "publishedAt": "2026-11-18T13:50:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://cruxnow.com/church-in-europe/2026/11/krakow-basilica-holds-mass-for-man-who-committed-deadly-terror-attack/",
-      "title": "В базилике Кракова отслужили мессу за мужчину, совершившего смертельный теракт",
-      "summary": "В понедельник в одной из знаковых базилик Кракова была отслужена месса за упокой души мужчины, который ранее в этом месяце убил шестерых человек в городе.",
-      "category": "Мир",
-      "source": "Crux",
-      "url": "https://cruxnow.com/church-in-europe/2026/11/krakow-basilica-holds-mass-for-man-who-committed-deadly-terror-attack/",
-      "publishedAt": "2026-11-18T13:45:32.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://cruxnow.com/church-in-the-middle-east/2026/11/pope-leo-sends-cardinal-to-holy-land/",
-      "title": "Посланник Папы Льва передал послание утешения и единства христианам Святой Земли",
-      "summary": "Кардинал Ватикана, ответственный за заботу о католиках Святой Земли, посетил Иерусалим, чтобы передать присутствие Папы Льва XIV в трудные времена для христиан региона.",
-      "category": "Мир",
-      "source": "Crux",
-      "url": "https://cruxnow.com/church-in-the-middle-east/2026/11/pope-leo-sends-cardinal-to-holy-land/",
-      "publishedAt": "2026-11-18T13:42:18.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://cruxnow.com/church-in-the-americas/2026/11/old-church-in-bolivia/",
-      "title": "«Андинская Сикстинская капелла» в Боливии получает новую жизнь после реставрации древней церкви",
-      "summary": "418-летняя церковь, построенная и расписанная коренными жителями, реставрируется в высокогорной пустыне Боливии. Ее яркие фрески рассказывают о встрече испанского католицизма и древних андских верований.",
-      "category": "Мир",
-      "source": "Crux",
-      "url": "https://cruxnow.com/church-in-the-americas/2026/11/old-church-in-bolivia/",
-      "publishedAt": "2026-11-18T13:33:20.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://sib-catholic.ru/papa-rimskiy-podelilsya-vpechatleniyami-ot-poezdki-v-yuzhnuyu-ameriku/",
-      "title": "Папа Римский рассказал о поездке в Уругвай, Аргентину и Перу",
-      "summary": "На аудиенции 18 ноября Папа Лев XIV поделился впечатлениями от апостольской поездки по Южной Америке, отметив символичность маршрута: Уругвай с католическим меньшинством, родина Папы Франциска в Аргентине и Перу, где он служил миссионером и епископом.",
-      "category": "Россия",
-      "source": "Сибирская католическая газета",
-      "url": "https://sib-catholic.ru/papa-rimskiy-podelilsya-vpechatleniyami-ot-poezdki-v-yuzhnuyu-ameriku/",
-      "publishedAt": "2026-11-18T13:31:54.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/vatican-city/news/2026-11/vatican-christmas-tree-gubbio-st-francis-children-nativity-scene.html",
-      "title": "Елка на площади Святого Петра будет зажжена 7 декабря",
-      "summary": "7 декабря в 17:30 дети, проходящие онкологическое лечение, зажгут рождественскую елку на площади Святого Петра. Одновременно будет зажжена елка в итальянском городе Губбио, связанном со святым Франциском Ассизским.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-11/vatican-christmas-tree-gubbio-st-francis-children-nativity-scene.html",
-      "publishedAt": "2026-11-18T13:12:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-wears-new-pectoral-cross-from-peru-s-bishops-at-general-audience",
-      "title": "Папа Лев носит наперсный крест из Перу на общей аудиенции",
-      "summary": "Крест из серебра и перламутра содержит реликвии пяти святых, тесно связанных с историей Церкви в Перу, и был надет Папой Львом на общей аудиенции.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-wears-new-pectoral-cross-from-peru-s-bishops-at-general-audience",
-      "publishedAt": "2026-11-18T13:10:36.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/vatican-city/news/2026-11/cardinal-gugerotti-church-gaza-is-tabernacle-of-christianity.html",
-      "title": "Кардинал Гугеротти: Церковь в Газе — табернакль христианства",
-      "summary": "В первый день пастырского визита в Святую Землю кардинал Гугеротти по видеосвязи общался с настоятелем прихода Святого Семейства в Газе и охарактеризовал церковь как «уголок рая, окруженный адом» и живой табернакль, где Христос проявляется через милосердие к бедным.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-11/cardinal-gugerotti-church-gaza-is-tabernacle-of-christianity.html",
-      "publishedAt": "2026-11-18T13:05:00.000Z",
-      "importance": 8,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/11/18/can-beauty-become-your-guide-this-advent-and-christmas/",
-      "title": "Может ли красота стать вашим путеводителем в Адвент и Рождество?",
-      "summary": "Папа Павел VI в послании художникам говорил о важности красоты для человеческого сердца. Время Адвента и Рождества пробуждает в нас особую потребность в красоте, музыке и искусстве, которые приносят радость и объединяют поколения.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/11/18/can-beauty-become-your-guide-this-advent-and-christmas/",
-      "publishedAt": "2026-11-18T13:01:17.000Z",
-      "importance": 3,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/11/18/vaticans-christmas-tree-arrives-tomorrow-with-a-st-francis-twist/",
-      "title": "Рождественская елка Ватикана прибудет завтра с особым акцентом на святого Франциска",
-      "summary": "Ватикан объявил, что рождественская елка для площади Святого Петра прибудет 19 ноября. В этом году зажжение елки и вертепа 7 декабря пройдет одновременно с городом Губбио в Умбрии, связанным со святым Франциском Ассизским.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/11/18/vaticans-christmas-tree-arrives-tomorrow-with-a-st-francis-twist/",
-      "publishedAt": "2026-11-18T12:56:59.000Z",
-      "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/11/18/where-will-the-next-national-eucharistic-congress-be/",
-      "title": "Где пройдет следующий Национальный Евхаристический конгресс?",
-      "summary": "В июле 2024 года около 60 000 католиков США собрались на Национальном Евхаристическом конгрессе. Следующий конгресс состоится в июле 2029 года также в Индианаполисе — удобном месте с необходимой инфраструктурой для масштабного мероприятия.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/11/18/where-will-the-next-national-eucharistic-congress-be/",
-      "publishedAt": "2026-11-18T12:44:18.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/11/18/400-years-of-st-peters-basilica/",
-      "title": "400 лет базилике Святого Петра!",
-      "summary": "18 ноября отмечается праздник посвящения базилик Святого Петра и Святого Павла, история которых начинается с императора Константина. В 2026 году исполняется 400 лет с посвящения нынешней базилики Святого Петра, построенной на месте мученичества апостола Петра.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/11/18/400-years-of-st-peters-basilica/",
-      "publishedAt": "2026-11-18T12:38:00.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/church/news/2026-11/peruvian-church-called-communion-and-fraternity-popes-visit.html",
-      "title": "Перуанская Церковь призвана к общению и братству после визита Папы",
-      "summary": "В интервью после апостольского путешествия Папы Льва XIV президент Конференции епископов Перу размышляет о его учениях и задачах для Церкви в стране, а также о плодах, которых надеются достичь епископы.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/church/news/2026-11/peruvian-church-called-communion-and-fraternity-popes-visit.html",
-      "publishedAt": "2026-11-18T12:20:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/11/18/married-priests-and-women-priests-the-same-debate/",
-      "title": "Женатые священники и женщины-священники: один и тот же спор?",
-      "summary": "В США и других западных странах обсуждают две разные идеи решения нехватки священников: разрешение женатых священников и рукоположение женщин. Несмотря на общую тему, эти предложения существенно различаются по сути и последствиям.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/11/18/married-priests-and-women-priests-the-same-debate/",
-      "publishedAt": "2026-11-18T12:04:14.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-i-have-a-special-debt-of-gratitude-to-the-faithful-of-peru",
-      "title": "Папа Лев XIV: У меня «особая благодарность» верным Перу",
-      "summary": "Понтифик провел общую аудиенцию на площади Святого Петра на следующий день после возвращения из Латинской Америки, выразив особую благодарность верующим Перу.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-i-have-a-special-debt-of-gratitude-to-the-faithful-of-peru",
-      "publishedAt": "2026-11-18T12:00:57.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/11/18/what-leo-gifted-and-received-in-south-america/",
-      "title": "Что Папа Лев подарил и получил в Южной Америке",
-      "summary": "Во время 12-дневного визита в Уругвай, Аргентину и Перу Папа Лев XIV обменивался подарками, отражающими суть его путешествия. 8 ноября он преподнес Золотую розу образу Девы Тридцати трех, покровительницы Уругвая.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/11/18/what-leo-gifted-and-received-in-south-america/",
-      "publishedAt": "2026-11-18T11:58:20.000Z",
-      "importance": 5,
       "aiProcessed": true
     }
   ]

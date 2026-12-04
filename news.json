@@ -1,6 +1,347 @@
 {
-  "updatedAt": "2026-12-04T04:20:24.047Z",
+  "updatedAt": "2026-12-04T14:54:07.347Z",
   "news": [
+    {
+      "id": "https://www.vaticannews.va/en/world/news/2026-12/bishops-demands-end-to-killing-in-cabo-delgado.html",
+      "title": "Архиепископ требует прекратить убийства в Кабо-Делгаду",
+      "summary": "Архиепископ Нампулы в Мозамбике, Инасиу Сауре, призывает гражданские власти положить конец убийствам мирных жителей после возобновления атак в провинции Кабо-Делгаду.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/world/news/2026-12/bishops-demands-end-to-killing-in-cabo-delgado.html",
+      "publishedAt": "2026-12-04T14:10:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/italia/2026/12/04/sacerdoti-don-gianluca-e-quegli-otto-giorni-a-piedi-sulla-via-di-san-francesco-per-imparare-a-fidarsi/",
+      "title": "Священник Джанлука и восемь дней пешком по пути святого Франциска, чтобы научиться доверять",
+      "summary": "Отец Джанлука каждое утро начинает путь в тишине, размышляя у источников Франциска Ассизского, чтобы в течение дня укреплять доверие и делиться опытом с спутником по дороге.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/italia/2026/12/04/sacerdoti-don-gianluca-e-quegli-otto-giorni-a-piedi-sulla-via-di-san-francesco-per-imparare-a-fidarsi/",
+      "publishedAt": "2026-12-04T14:00:24.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/europe/mexican-priest-launches-book-looking-at-star-wars-from-a-faith-perspective",
+      "title": "Мексиканский священник выпустил книгу о «Звездных войнах» с точки зрения веры",
+      "summary": "Книга «Огонь и свет» рассматривает сагу «Звездные войны» через призму духовности святого Игнатия Лойолы.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/europe/mexican-priest-launches-book-looking-at-star-wars-from-a-faith-perspective",
+      "publishedAt": "2026-12-04T14:00:00.000Z",
+      "importance": 4,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/vatican/pope-leo-accepts-removal-of-syriac-and-armenian-catholic-patriarchs",
+      "title": "Папа Лев XIV принял отставки сиро- и армянокатолических патриархов",
+      "summary": "Решения об отставке лидеров Восточных католических церквей были приняты в соответствии с процедурами, установленными Папой Львом XIV в августе текущего года.",
+      "category": "Ватикан",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/vatican/pope-leo-accepts-removal-of-syriac-and-armenian-catholic-patriarchs",
+      "publishedAt": "2026-12-04T13:51:44.000Z",
+      "importance": 8,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/asia-pacific/new-zealand-bishops-set-out-church-teaching-on-sex-and-gender-in-new-guidance-for-schools",
+      "title": "Епископы Новой Зеландии представили новое руководство по учению Церкви о поле и сексуальности для школ",
+      "summary": "Католическая Церковь Новой Зеландии обновила школьные рекомендации, выпустив документ с учением Церкви и практическими советами для руководителей учебных заведений.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/asia-pacific/new-zealand-bishops-set-out-church-teaching-on-sex-and-gender-in-new-guidance-for-schools",
+      "publishedAt": "2026-12-04T13:15:00.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/vatican-city/news/2026-12/synod-synodality-ecclesial-assembly-january-february-2029.html",
+      "title": "Синодальная церковная ассамблея перенесена на начало 2029 года",
+      "summary": "Генеральный секретариат Синода епископов объявил о переносе церковной ассамблеи на период с 24 января по 4 февраля 2029 года. Ассамблея рассмотрит итоги Синода по синодальности последних лет.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/synod-synodality-ecclesial-assembly-january-february-2029.html",
+      "publishedAt": "2026-12-04T13:14:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/04/261204e.html",
+      "title": "Пресс-конференция по поводу седьмого концерта с бедными в Ватикане",
+      "summary": "В пресс-центре Святого Престола прошла пресс-конференция, посвященная седьмому концерту с бедными, который состоится 5 декабря в зале Павла VI при участии Папы Льва XIV. В мероприятии примут участие представители курии и художественный руководитель концерта.",
+      "category": "Ватикан",
+      "source": "Пресс-служба Святого Престола",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/04/261204e.html",
+      "publishedAt": "2026-12-04T13:01:51.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/12/04/st-john-damascene-explains-beautifully-why-icons-are-not-idolatry/",
+      "title": "Святой Иоанн Дамаскин объясняет, почему иконы не являются идолопоклонством",
+      "summary": "Христианство уникально тем, что допускает изображение Бога в видимой форме. Святой Иоанн Дамаскин в своей жизни выступал за использование икон, опровергая аргументы противников икон в христианском богослужении.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/12/04/st-john-damascene-explains-beautifully-why-icons-are-not-idolatry/",
+      "publishedAt": "2026-12-04T12:32:29.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/europe/the-church-in-the-attic-amsterdam-s-well-kept-secret-and-a-refuge-for-persecuted-catholics",
+      "title": "Церковь на чердаке: историческое убежище преследуемых католиков в Амстердаме",
+      "summary": "В центре Амстердама находится уникальный исторический памятник — «Церковь на чердаке», сохранившая одну из самых необычных историй католицизма в Европе, служившая убежищем для преследуемых верующих.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/europe/the-church-in-the-attic-amsterdam-s-well-kept-secret-and-a-refuge-for-persecuted-catholics",
+      "publishedAt": "2026-12-04T12:31:00.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/mondo/2026/12/04/cisgiordania-icc-haifa-denuncia-la-violenza-dei-coloni-mette-a-rischio-anche-il-futuro-dei-cristiani-palestinesi/",
+      "title": "Западный берег: ИКЦ (Хайфа) заявляет, что насилие поселенцев угрожает будущему палестинских христиан",
+      "summary": "Недавние поджоги церкви в Тайбе, автомобиля католического священника в Абуде и русского православного монастыря у Иерихона обострили внимание к растущему насилию со стороны экстремистских поселенцев на Западном берегу.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/mondo/2026/12/04/cisgiordania-icc-haifa-denuncia-la-violenza-dei-coloni-mette-a-rischio-anche-il-futuro-dei-cristiani-palestinesi/",
+      "publishedAt": "2026-12-04T12:23:29.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/mondo/2026/12/04/striscia-di-gaza-disabilita-pcbs-oltre-43mila-persone-con-lesioni-permanenti-nessun-centro-di-riabilitazione-opera-a-pieno-regime/",
+      "title": "Сектор Газа: более 43 тысяч человек с постоянными травмами, реабилитация не работает в полном объеме",
+      "summary": "В 20-ю годовщину Конвенции ООН о правах инвалидов Палестинское статистическое бюро сообщает о тысячах пострадавших в секторе Газа, где отсутствуют полноценные реабилитационные центры для инвалидов вследствие войны.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/mondo/2026/12/04/striscia-di-gaza-disabilita-pcbs-oltre-43mila-persone-con-lesioni-permanenti-nessun-centro-di-riabilitazione-opera-a-pieno-regime/",
+      "publishedAt": "2026-12-04T12:20:59.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/us/pro-abortion-shield-laws-violate-federal-constitution-pro-life-members-of-congress-say",
+      "title": "Члены Конгресса США, выступающие за жизнь, заявляют, что законы о «защите» абортов нарушают конституцию",
+      "summary": "В Верховный суд США подан амicus brief с призывом рассмотреть дело против законов штатов, поддерживающих аборты, которые, по мнению противников, нарушают федеральную конституцию.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/us/pro-abortion-shield-laws-violate-federal-constitution-pro-life-members-of-congress-say",
+      "publishedAt": "2026-12-04T12:19:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/12/04/pope-give-catholic-teachers-support-and-encouragement/",
+      "title": "Папа Римский призвал поддерживать католических учителей",
+      "summary": "Папа Лев XIV на Генеральной Ассамблее Всемирного союза католических учителей подчеркнул важность взаимной поддержки в апостольской миссии и поблагодарил участников за их служение и приверженность ценностям Евангелия и учению Церкви.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/12/04/pope-give-catholic-teachers-support-and-encouragement/",
+      "publishedAt": "2026-12-04T12:13:47.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/12/04/journeying-through-advent-with-5-december-saints/",
+      "title": "Путешествие по Адвенту с пятью святыми декабря",
+      "summary": "Адвент — время размышлений и подготовки к Рождеству. Вдохновляясь советами пяти святых, чьи праздники приходятся на декабрь, верующие могут глубже пережить ожидание и радость пришествия Христа.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/12/04/journeying-through-advent-with-5-december-saints/",
+      "publishedAt": "2026-12-04T12:00:27.000Z",
+      "importance": 4,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/04/261204d.html",
+      "title": "Общая Ассамблея для оценки реализации Итогового документа Синода назначена на январь–февраль 2029 года",
+      "summary": "С 24 января по 4 февраля 2029 года пройдет Церковная Ассамблея для оценки процесса восприятия и реализации Итогового документа Синода «К синодальной Церкви: общение, участие, миссия». Это возможность подвести итоги и отметить достигнутое.",
+      "category": "Ватикан",
+      "source": "Пресс-служба Святого Престола",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/04/261204d.html",
+      "publishedAt": "2026-12-04T11:49:21.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/12/04/why-a-bishop-prefers-bad-poems-to-perfect-grammar/",
+      "title": "Почему епископ предпочитает плохие стихи идеальной грамматике",
+      "summary": "Епископ Даниэль Флорес из Техаса предпочитает писать даже плохие стихи самостоятельно, чем позволять компьютеру создавать идеальные, но бездушные произведения. Это часть обсуждения реакции Церкви на распространение искусственного интеллекта.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/12/04/why-a-bishop-prefers-bad-poems-to-perfect-grammar/",
+      "publishedAt": "2026-12-04T11:46:16.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/04/261204c.html",
+      "title": "Отставки и назначения: освобождение от должности патриархов Антиохии сирийского и Киликийского армянского патриархатов",
+      "summary": "Синод епископов Церкви Антиохии сирийских по канону 126 §4 CCEO отстранил Его Блаженство Игнатия Юссифа III Юнана от патриаршего престола с уведомлением Святого Отца. Также назначен апостольский нунций в Йемене и делегат на Аравийском полуострове.",
+      "category": "Ватикан",
+      "source": "Пресс-служба Святого Престола",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/04/261204c.html",
+      "publishedAt": "2026-12-04T11:45:28.000Z",
+      "importance": 8,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/12/04/a-franciscan-christmas-in-malta-the-crib-the-child-and-the-table/",
+      "title": "Францисканское Рождество на Мальте: ясли, младенец и праздничный стол",
+      "summary": "Рождество — праздник простоты и смирения, что особенно ярко проявляется в традициях Мальты. В 2026 году праздник совпадает с Юбилеем святого Франциска Ассизского, отмечающим 800-летие его смерти.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/12/04/a-franciscan-christmas-in-malta-the-crib-the-child-and-the-table/",
+      "publishedAt": "2026-12-04T11:43:28.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/12/04/pope-leo-shawn-mendes-and-two-mysterious-rings/",
+      "title": "Папа Лев, Шон Мендес и две загадочные кольца",
+      "summary": "Канадский певец Шон Мендес и его девушка, бразильская актриса Бруна Маркезине, встретились с Папой Львом XIV в Ватикане. Визит вызвал интерес поклонников, особенно из-за двух золотых колец, которые они привезли с собой.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/12/04/pope-leo-shawn-mendes-and-two-mysterious-rings/",
+      "publishedAt": "2026-12-04T11:40:45.000Z",
+      "importance": 4,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/us/rachel-campos-duffy-to-her-kids-my-job-isn-t-to-get-you-into-harvard-it-s-to-get-you-into-heaven",
+      "title": "Рэйчел Кампос-Даффи о детях: «Моя задача — не устроить вас в Гарвард, а привести в рай»",
+      "summary": "В эксклюзивном интервью ведущая Fox News и мать девяти детей рассказывает о семейной жизни и том, как она и ее муж, министр транспорта США Шон Даффи, живут своей католической верой.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/us/rachel-campos-duffy-to-her-kids-my-job-isn-t-to-get-you-into-harvard-it-s-to-get-you-into-heaven",
+      "publishedAt": "2026-12-04T11:30:00.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/04/261204b.html",
+      "title": "Папа Римский принял архиепископа и епископов на аудиенциях",
+      "summary": "Сегодня утром Папа Римский принял архиепископа Рубена Дарио Руиса Майнарди, апостольского нунция в Бенине и Того, епископов Гватемалы в ходе их визита ad limina, а также кардинала Марио Греча, секретаря Генерального секретариата Синода.",
+      "category": "Ватикан",
+      "source": "Пресс-служба Святого Престола",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/04/261204b.html",
+      "publishedAt": "2026-12-04T11:26:31.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/04/261204a.html",
+      "title": "Первое адвентское проповедь в зале Павла VI с участием Папы",
+      "summary": "Сегодня в 9:00 в зале Павла VI проповедник Папского двора отец Роберто Пасолини, OFM Cap., произнес первую адвентскую проповедь на тему «О, дочь, ты благословенна» (Иудифь 13:18) в присутствии Святейшего Отца.",
+      "category": "Ватикан",
+      "source": "Пресс-служба Святого Престола",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/04/261204a.html",
+      "publishedAt": "2026-12-04T11:21:26.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/12/04/move-over-pantone-heres-our-catholic-color-for-2027/",
+      "title": "Католический цвет 2027 года: альтернатива Pantone",
+      "summary": "Каждый год Pantone объявляет цвет года, и в 2027-м это Aqua Splash. Но кто сказал, что только Pantone может задавать цвета? Вдохновляясь красотой творения Бога, католический ресурс предлагает свой цвет для 2027 года в духе здоровой конкуренции.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/12/04/move-over-pantone-heres-our-catholic-color-for-2027/",
+      "publishedAt": "2026-12-04T11:21:00.000Z",
+      "importance": 3,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-affirms-removal-patriarchs-antioch-armenians.html",
+      "title": "Синоды отстранили патриархов Антиохии сирийского и Киликийского армянского патриархатов с одобрения Папы Льва XIV",
+      "summary": "Папа Лев XIV утвердил решения соответствующих синодов епископов, принятые в соответствии с мотю проприо Mutua concordia, направленные на исцеление церковного единства и восстановление общины.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-affirms-removal-patriarchs-antioch-armenians.html",
+      "publishedAt": "2026-12-04T11:02:32.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://cathmos.ru/8-dekabrya-prestolnyi-prazdnik-arhieparhii/",
+      "title": "8 декабря – престольный праздник Архиепархии Божией Матери в Москве",
+      "summary": "8 декабря 2026 года Апостольский администратор Архиепархии епископ Николай Дубинин отслужит благодарственную Святую Мессу в московском Кафедральном соборе в честь престольного праздника архиепархии. Мероприятие предваряет юбилейное торжество.",
+      "category": "Россия",
+      "source": "Архиепархия Божией Матери в Москве",
+      "url": "https://cathmos.ru/8-dekabrya-prestolnyi-prazdnik-arhieparhii/",
+      "publishedAt": "2026-12-04T10:18:20.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/africa/news/2026-12/kenyan-bishops-remind-priests-to-protect-churches-from-2027-poli.html",
+      "title": "Епископы Кении призывают священников защищать церкви от политических кампаний 2027 года",
+      "summary": "Конференция католических епископов Кении рекомендовала священникам ограничить политические выступления во время литургий, чтобы защитить церкви от влияния предвыборных кампаний перед выборами 2027 года.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/africa/news/2026-12/kenyan-bishops-remind-priests-to-protect-churches-from-2027-poli.html",
+      "publishedAt": "2026-12-04T09:46:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/italia/2026/12/04/investimenti-ecclesiali-ia-sgrulletti-diocesi-congregazioni/",
+      "title": "Инвестиции и искусственный интеллект: епархии и конгрегации должны контролировать алгоритмы управляющих — Сгрулетти",
+      "summary": "Дарио Сгрулетти предупреждает, что церковные структуры должны внимательно следить за инвестициями и алгоритмами управляющих фондами, чтобы не поддерживать компании, связанные с военной промышленностью, даже если это неочевидно изначально.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/italia/2026/12/04/investimenti-ecclesiali-ia-sgrulletti-diocesi-congregazioni/",
+      "publishedAt": "2026-12-04T09:42:11.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/vatican-city/news/2026-12/fr-pasolini-embracing-unexpected-plans-opens-way.html",
+      "title": "Отец Пасолини: принятие неожиданных планов открывает путь к непредсказуемым плодам",
+      "summary": "Проповедник Папского двора начал цикл из трех адвентных размышлений, посвященных библейской Руфи, которая, подобно Деве Марии, верно отдается любви, не зная будущего.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/fr-pasolini-embracing-unexpected-plans-opens-way.html",
+      "publishedAt": "2026-12-04T09:08:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/italia/2026/12/04/ritorno-ai-sentimenti-orgoglio-e-pregiudizio-su-netflix-e-succedera-questa-notte-di-moretti/",
+      "title": "Возвращение чувств: «Гордость и предубеждение» на Netflix и фильм Морретти «Это случится этой ночью»",
+      "summary": "В условиях нестабильности и шума две новинки — минисериал Netflix «Гордость и предубеждение» и фильм Нани Морретти — подчеркивают важность нежности и возвращения к человеческим чувствам.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/italia/2026/12/04/ritorno-ai-sentimenti-orgoglio-e-pregiudizio-su-netflix-e-succedera-questa-notte-di-moretti/",
+      "publishedAt": "2026-12-04T09:01:36.000Z",
+      "importance": 3,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/europa/2026/12/04/dalleuropa-allitalia-84-procedure-aperte-dal-2012-pagati-12-miliardi-di-sanzioni/",
+      "title": "От Европы до Италии: 84 открытых процедуры и 1,2 миллиарда евро штрафов с 2012 года",
+      "summary": "Европейский союз подводит итоги года, отмечая 84 открытых процедуры и штрафы на сумму 1,2 миллиарда евро с 2012 года, затрагивающие энергетику, защиту потребителей, пенсионное законодательство и безопасность транспорта.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/europa/2026/12/04/dalleuropa-allitalia-84-procedure-aperte-dal-2012-pagati-12-miliardi-di-sanzioni/",
+      "publishedAt": "2026-12-04T08:59:16.000Z",
+      "importance": 4,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/europa/2026/12/04/lorenzo-dalla-pastorale-universitaria-al-parlamento-europeo-dialogo-e-fraternita-i-miei-valori/",
+      "title": "Лоренцо: от университетской пасторали к Европейскому парламенту — «Диалог и братство — мои ценности»",
+      "summary": "Лоренцо Сантагата, 23 года, из Базиликаты, начал службу в проекте «Молодые лидеры» в университетской пасторали Верчелли, занимаясь культурной анимацией и духовным воспитанием молодежи. В октябре он участвовал в организации «Праздника народов».",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/europa/2026/12/04/lorenzo-dalla-pastorale-universitaria-al-parlamento-europeo-dialogo-e-fraternita-i-miei-valori/",
+      "publishedAt": "2026-12-04T08:59:10.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
     {
       "id": "https://sib-catholic.ru/vremya-byit-hramom-o-prazdnike-kotoryiy-provozhaet-nas-k-rozhdestvu/",
       "title": "Праздник Введения во Храм Пресвятой Богородицы: духовный путь к Рождеству",
@@ -432,21 +773,25 @@
     },
     {
       "id": "https://aleteia.org/2026/12/03/why-pope-leos-december-prayer-intention-is-perfectly-timed/",
-      "title": "Why Pope Leo’s December prayer intention is perfectly timed",
-      "summary": "Few things can make a parent’s heart sing quite like watching their children on Christmas morning. The shrieks of delight, the frantic tearing of wrapping paper, the excitement over a present they’ve been dreaming about for weeks … or months … or what might feel like their whole lives! For a single parent, witnessing these moments can be especially precious, not least because they know exactly what it took to make them happen. Yet even as their children’s happiness fills the room, a little sadne",
+      "title": "Почему декабрьское молитвенное намерение Папы Льва особенно своевременно",
+      "summary": "Радость родителей на Рождество, особенно одиноких, когда дети получают долгожданные подарки, наполнена особой теплотой и благодарностью. Молитвенное намерение Папы Льва отражает эту трогательную сторону семейных праздников.",
       "category": "Мир",
       "source": "Aleteia",
       "url": "https://aleteia.org/2026/12/03/why-pope-leos-december-prayer-intention-is-perfectly-timed/",
-      "publishedAt": "2026-12-03T11:46:42.000Z"
+      "publishedAt": "2026-12-03T11:46:42.000Z",
+      "importance": 4,
+      "aiProcessed": true
     },
     {
       "id": "https://www.ewtnnews.com/world/us/california-friars-reach-usd68-million-settlement-in-sexual-abuse-bankruptcy-proceedings",
-      "title": "California friars reach $68 million settlement in sexual abuse bankruptcy proceedings",
-      "summary": "A settlement trust will be paid out to around 100 abuse victims, according to a federal court agreement.",
+      "title": "Францисканцы Калифорнии выплатят 68 миллионов долларов жертвам сексуального насилия",
+      "summary": "Согласно соглашению федерального суда, фонд компенсаций выплатит около 100 жертвам сексуального насилия, связанным с делом о банкротстве религиозного ордена во Франции.",
       "category": "Мир",
       "source": "Catholic News Agency",
       "url": "https://www.ewtnnews.com/world/us/california-friars-reach-usd68-million-settlement-in-sexual-abuse-bankruptcy-proceedings",
-      "publishedAt": "2026-12-03T11:30:00.000Z"
+      "publishedAt": "2026-12-03T11:30:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
     },
     {
       "id": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/03/261203d.html",
@@ -483,12 +828,14 @@
     },
     {
       "id": "https://aleteia.org/2026/12/03/advent-invites-us-to-prioritize-silence-in-our-spiritual-life/",
-      "title": "Advent invites us to prioritize silence in our spiritual life",
-      "summary": "We live in a noisy world. This not only refers to audible sounds that bombard our ears, but also the immense amount of visual “noise” that is constantly trying to get our attention. One of the main side effects of this constant barrage of noise is a decreased ability to listen — we struggle to listen to our own hearts, to those around us, and especially, we struggle to listen to God. While God can certainly pierce through noise to speak to us, historically speaking his typical mode of operation ",
+      "title": "Адвент призывает уделять приоритетное внимание тишине в духовной жизни",
+      "summary": "В современном шумном мире сложно услышать себя и Бога. Адвент предлагает сосредоточиться на тишине, чтобы лучше слушать свое сердце, окружающих и Бога, что способствует духовному росту.",
       "category": "Мир",
       "source": "Aleteia",
       "url": "https://aleteia.org/2026/12/03/advent-invites-us-to-prioritize-silence-in-our-spiritual-life/",
-      "publishedAt": "2026-12-03T11:15:20.000Z"
+      "publishedAt": "2026-12-03T11:15:20.000Z",
+      "importance": 4,
+      "aiProcessed": true
     },
     {
       "id": "https://www.vaticannews.va/en/vatican-city/news/2026-12/commission-protection-minors-third-church-safeguarding-report.html",
@@ -514,48 +861,58 @@
     },
     {
       "id": "https://www.agensir.it/chiesa/2026/12/03/vatican-report-on-abuse-bishops-must-answer-for-cover-ups-secrecy-and-consecrated-life-under-scrutiny/",
-      "title": "Vatican report on abuse: bishops must answer for cover-ups. Secrecy and consecrated life under scrutiny",
-      "summary": "The third Vatican report on child protection calls for a Magisterial document, clear competences in the Curia and answers on bishops’ accountability. It criticises the secrecy of canonical trials and opens the chapter on consecrated life, from Opus Dei to the Missionaries of Charity. Victims describe delays, silence and pressure The post Vatican report on abuse: bishops must answer for cover-ups. Secrecy and consecrated life under scrutiny first appeared on AgenSIR .",
+      "title": "Ватиканский доклад о злоупотреблениях: епископы должны отвечать за сокрытия, под пристальным вниманием — тайна и посвященная жизнь",
+      "summary": "Третий доклад Ватикана по защите детей призывает к магистериальному документу, ясным полномочиям в Курии и ответственности епископов. Критике подвергается тайна канонических процессов и рассматривается жизнь посвященных, включая Опус Деи и Миссионеров Милосердия.",
       "category": "Мир",
       "source": "Agenzia SIR",
       "url": "https://www.agensir.it/chiesa/2026/12/03/vatican-report-on-abuse-bishops-must-answer-for-cover-ups-secrecy-and-consecrated-life-under-scrutiny/",
-      "publishedAt": "2026-12-03T11:00:00.000Z"
+      "publishedAt": "2026-12-03T11:00:00.000Z",
+      "importance": 8,
+      "aiProcessed": true
     },
     {
       "id": "https://www.agensir.it/chiesa/2026/12/03/rapporto-del-vaticano-sugli-abusi-i-vescovi-rispondano-delle-coperture-sotto-esame-segretezza-e-vita-consacrata/",
-      "title": "Rapporto del Vaticano sugli abusi: i vescovi rispondano delle coperture. Sotto esame segretezza e vita consacrata",
-      "summary": "Il terzo Rapporto vaticano sulla tutela dei minori chiede un documento del Magistero, competenze chiare in Curia e risposte sulle responsabilità dei vescovi. Critica la segretezza dei processi canonici e apre il capitolo della vita consacrata, dall'Opus Dei alle Missionarie della Carità. Le vittime raccontano attese, silenzi e pressioni subite The post Rapporto del Vaticano sugli abusi: i vescovi rispondano delle coperture. Sotto esame segretezza e vita consacrata first appeared on AgenSIR .",
+      "title": "Ватиканский доклад об абюзах: епископы должны отвечать за сокрытия. Под вопросом тайна и жизнь в посвящении",
+      "summary": "Третий ватиканский доклад по защите несовершеннолетних требует документа Магистериума, ясных полномочий в Курии и ответов по ответственности епископов. Критика касается тайны канонических процессов и жизни посвященных, от Опус Деи до Миссионерок Милосердия.",
       "category": "Мир",
       "source": "Agenzia SIR",
       "url": "https://www.agensir.it/chiesa/2026/12/03/rapporto-del-vaticano-sugli-abusi-i-vescovi-rispondano-delle-coperture-sotto-esame-segretezza-e-vita-consacrata/",
-      "publishedAt": "2026-12-03T11:00:00.000Z"
+      "publishedAt": "2026-12-03T11:00:00.000Z",
+      "importance": 8,
+      "aiProcessed": true
     },
     {
       "id": "https://cruxnow.com/tech/2026/12/catholic-ai-the-future-of-evangelization-or-a-deal-with-the-devil/",
-      "title": "Catholic AI: The future of evangelization or a deal with the devil?",
-      "summary": "Pope Leo XIV's steering of the Church through the AI revolution will be one of the most defining features of his pontificate -- by design.",
+      "title": "Католический ИИ: будущее евангелизации или сделка с дьяволом?",
+      "summary": "Понтифик Лев XIV намерен вести Церковь через революцию искусственного интеллекта, что станет одной из ключевых черт его понтификата.",
       "category": "Мир",
       "source": "Crux",
       "url": "https://cruxnow.com/tech/2026/12/catholic-ai-the-future-of-evangelization-or-a-deal-with-the-devil/",
-      "publishedAt": "2026-12-03T10:55:05.000Z"
+      "publishedAt": "2026-12-03T10:55:05.000Z",
+      "importance": 7,
+      "aiProcessed": true
     },
     {
       "id": "https://www.agensir.it/chiesa/2026/12/03/don-peppe-diana-don-carpi-volevano-far-tacere-un-prete-la-sua-voce-e-arrivata-ovunque/",
-      "title": "Don Peppe Diana. Don Carpi: “Volevano far tacere un prete, la sua voce è arrivata ovunque”",
-      "summary": "“Seme Terra Frutto. La vita di don Peppe Diana dal – al +” (Edizioni San Paolo). A parlare questa volta del sacerdote di Casal di Principe ucciso il 19 marzo 1994 dalla camorra è un suo confratello, don Vittorio Carpi, sacerdote della diocesi di Aversa e parroco della chiesa Santa Maria dell’Arco a Frignano. Il […] The post Don Peppe Diana. Don Carpi: “Volevano far tacere un prete, la sua voce è arrivata ovunque” first appeared on AgenSIR .",
+      "title": "Отец Пеппе Диана. Отец Карпи: «Хотели заставить священника замолчать, но его голос услышали повсюду»",
+      "summary": "В книге «Семя Земля Плод» рассказывается о жизни отца Пеппе Дианы, убитого мафией в 1994 году. Его соратник, отец Витторио Карпи, делится воспоминаниями о борьбе и наследии священника из Касаль-ди-Принчипе.",
       "category": "Мир",
       "source": "Agenzia SIR",
       "url": "https://www.agensir.it/chiesa/2026/12/03/don-peppe-diana-don-carpi-volevano-far-tacere-un-prete-la-sua-voce-e-arrivata-ovunque/",
-      "publishedAt": "2026-12-03T10:48:28.000Z"
+      "publishedAt": "2026-12-03T10:48:28.000Z",
+      "importance": 7,
+      "aiProcessed": true
     },
     {
       "id": "https://www.agensir.it/italia/2026/12/03/disabilita-filippo-bompani-giornalismo-non-vedente/",
-      "title": "Disabilità. Filippo Bompani: “Le difficoltà non devono impedire di inseguire i propri obiettivi”",
-      "summary": "“Direi di essere sempre positivi e di non abbattersi mai. Le difficoltà esistono, ma non devono impedire di inseguire i propri obiettivi”. Filippo Bompani lo dice con la serenità di chi le difficoltà le ha incontrate presto e ha imparato a guardarle anche con ironia. Studia Storia e culture contemporanee all’Università di Modena e Reggio […] The post Disabilità. Filippo Bompani: “Le difficoltà non devono impedire di inseguire i propri obiettivi” first appeared on AgenSIR .",
+      "title": "Инвалидность. Филиппо Бомпани: «Трудности не должны мешать достигать целей»",
+      "summary": "Филиппо Бомпани призывает сохранять позитив и не сдаваться перед трудностями. Он изучает историю и современные культуры, делясь опытом преодоления препятствий с юмором и спокойствием.",
       "category": "Мир",
       "source": "Agenzia SIR",
       "url": "https://www.agensir.it/italia/2026/12/03/disabilita-filippo-bompani-giornalismo-non-vedente/",
-      "publishedAt": "2026-12-03T10:44:34.000Z"
+      "publishedAt": "2026-12-03T10:44:34.000Z",
+      "importance": 5,
+      "aiProcessed": true
     },
     {
       "id": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/03/261203a.html",
@@ -570,39 +927,47 @@
     },
     {
       "id": "https://www.agensir.it/europa/2026/12/03/russian-strikes-kyiv-father-cattelan-orionine-missionary/",
-      "title": "Russian strikes on Kyiv. Father Cattelan: “A missile fell about 200 metres from us, a day of terror”",
-      "summary": "Russian attacks on Kyiv continued again this morning. Among the buildings hit were the National Opera, where the veteran musician Oleksandr Melnyk was among those killed, and the German embassy, where windows were shattered but no one was hurt. There were dead and wounded in Kharkiv, where the main bus station was targeted, as well […] The post Russian strikes on Kyiv. Father Cattelan: “A missile fell about 200 metres from us, a day of terror” first appeared on AgenSIR .",
+      "title": "Российские удары по Киеву. Отец Каттелан: «Ракета упала примерно в 200 метрах от нас, день террора»",
+      "summary": "Российские атаки на Киев продолжаются. Пострадали Национальная опера и посольство Германии. В Харькове были жертвы и раненые после удара по главному автовокзалу. Священник описывает атмосферу страха и разрушений.",
       "category": "Мир",
       "source": "Agenzia SIR",
       "url": "https://www.agensir.it/europa/2026/12/03/russian-strikes-kyiv-father-cattelan-orionine-missionary/",
-      "publishedAt": "2026-12-03T10:08:59.000Z"
+      "publishedAt": "2026-12-03T10:08:59.000Z",
+      "importance": 8,
+      "aiProcessed": true
     },
     {
       "id": "https://www.agensir.it/europa/2026/12/03/attacchi-russi-kyiv-don-cattelan-missionario-orionino/",
-      "title": "Attacchi russi su Kyiv. Don Cattelan: “Un missile a circa 200 metri da noi, giornata di terrore”",
-      "summary": "Gli attacchi russi su Kyiv continuano anche questa mattina. Sono stati colpiti il Teatro dell’Opera nazionale, dove ha perso la vita anche il musicista emerito Oleksandr Melnyk, e l’ambasciata tedesca, con finestre rotte ma nessun ferito. Si contano invece morti e feriti a Kharkiv, dove è stata attaccata la principale stazione degli autobus, e a […] The post Attacchi russi su Kyiv. Don Cattelan: “Un missile a circa 200 metri da noi, giornata di terrore” first appeared on AgenSIR .",
+      "title": "Российские атаки на Киев: дон Каттелан — «Ракета в 200 метрах от нас, день ужаса»",
+      "summary": "Российские обстрелы Киева продолжаются. Пострадали Национальный театр оперы, где погиб музыкант Александр Мельник, и немецкое посольство. В Харькове атакована главная автостанция, есть жертвы и раненые.",
       "category": "Мир",
       "source": "Agenzia SIR",
       "url": "https://www.agensir.it/europa/2026/12/03/attacchi-russi-kyiv-don-cattelan-missionario-orionino/",
-      "publishedAt": "2026-12-03T10:08:59.000Z"
+      "publishedAt": "2026-12-03T10:08:59.000Z",
+      "importance": 8,
+      "aiProcessed": true
     },
     {
       "id": "https://www.ewtnnews.com/world/photos-the-arm-of-st-francis-xavier-at-church-of-the-gesu-in-rome",
-      "title": "PHOTOS: The arm of St. Francis Xavier at the Church of the Gesù in Rome",
-      "summary": "The saint’s right arm — associated in Catholic tradition with his missionary baptisms — was sent to Rome in 1614.",
+      "title": "Правая рука святого Франциска Ксаверия в церкви Джезу в Риме",
+      "summary": "Правая рука святого Франциска Ксаверия, связанная с его миссионерскими крещениями, была отправлена в Рим в 1614 году и хранится в церкви Джезу.",
       "category": "Мир",
       "source": "Catholic News Agency",
       "url": "https://www.ewtnnews.com/world/photos-the-arm-of-st-francis-xavier-at-church-of-the-gesu-in-rome",
-      "publishedAt": "2026-12-03T10:00:00.000Z"
+      "publishedAt": "2026-12-03T10:00:00.000Z",
+      "importance": 4,
+      "aiProcessed": true
     },
     {
       "id": "https://www.agensir.it/chiesa/2026/12/03/teologia-della-liberazione-da-gutierrez-a-leone-xiv-la-chiesa-di-lima-riparte-dagli-ultimi/",
-      "title": "Teologia della liberazione, da Gutiérrez a Leone XIV: la Chiesa di Lima riparte dagli ultimi",
-      "summary": "Febbraio 1984. Un giovane diacono peruviano, ordinato da pochi mesi a Pisa, entra nel Palazzo del Sant’Uffizio con un plico sottobraccio e chiede di consegnarlo di persona al prefetto. Dentro ci sono le risposte di Gustavo Gutiérrez alle richieste di chiarimento della Congregazione per la dottrina della fede sulla teologia della liberazione. Quando vede i […] The post Teologia della liberazione, da Gutiérrez a Leone XIV: la Chiesa di Lima riparte dagli ultimi first appeared on AgenSIR .",
+      "title": "Теология освобождения: от Гутьерреса до Льва XIV — церковь Лимы возвращается к служению бедным",
+      "summary": "В 1984 году перуанский диакон передал в Конгрегацию доктрины веры ответы Густаво Гутьерреса по теологии освобождения. Сегодня церковь Лимы вновь сосредотачивается на служении самым нуждающимся.",
       "category": "Мир",
       "source": "Agenzia SIR",
       "url": "https://www.agensir.it/chiesa/2026/12/03/teologia-della-liberazione-da-gutierrez-a-leone-xiv-la-chiesa-di-lima-riparte-dagli-ultimi/",
-      "publishedAt": "2026-12-03T09:25:20.000Z"
+      "publishedAt": "2026-12-03T09:25:20.000Z",
+      "importance": 7,
+      "aiProcessed": true
     },
     {
       "id": "https://sib-catholic.ru/v-kafedralnom-sobore-novosibirska-osvyatili-hramovyiy-obraz-svyatoy-tsetsilii-foto/",
@@ -661,21 +1026,25 @@
     },
     {
       "id": "https://cruxnow.com/church-in-asia/2026/12/filipino-priests-welcome-icc-trial-of-former-president/",
-      "title": "Filipino priests welcome ICC trial of former president",
-      "summary": "The Catholic Church in the Philippines is one of the staunchest critics of Duterte’s drug war.",
+      "title": "Филиппинские священники приветствуют судебный процесс над бывшим президентом в МУС",
+      "summary": "Католическая церковь на Филиппинах выступает одним из главных критиков «войны с наркотиками» бывшего президента Дутерте и поддерживает судебное разбирательство в Международном уголовном суде.",
       "category": "Мир",
       "source": "Crux",
       "url": "https://cruxnow.com/church-in-asia/2026/12/filipino-priests-welcome-icc-trial-of-former-president/",
-      "publishedAt": "2026-12-03T03:08:10.000Z"
+      "publishedAt": "2026-12-03T03:08:10.000Z",
+      "importance": 7,
+      "aiProcessed": true
     },
     {
       "id": "https://cruxnow.com/church-in-africa/2026/12/nigerians-mourn-catholic-film-star-who-championed-cause-of-bl-cyprian-iwene-tansi/",
-      "title": "Nigerians mourn Catholic film star who championed cause of Bl. Cyprian Iwene Tansi",
-      "summary": "Edochie was an icon of Nigerian cinema and a staunch Catholic who championed the cause for the canonization of Blessed Cyprian Iwene Tansi.",
+      "title": "Нигерийцы скорбят по католическому актеру, защитнику блаженного Киприана Ивене Танси",
+      "summary": "Эдочи был иконой нигерийского кино и убежденным католиком, активно продвигавшим канонизацию блаженного Киприана Ивене Танси.",
       "category": "Мир",
       "source": "Crux",
       "url": "https://cruxnow.com/church-in-africa/2026/12/nigerians-mourn-catholic-film-star-who-championed-cause-of-bl-cyprian-iwene-tansi/",
-      "publishedAt": "2026-12-03T02:43:02.000Z"
+      "publishedAt": "2026-12-03T02:43:02.000Z",
+      "importance": 6,
+      "aiProcessed": true
     },
     {
       "id": "https://sib-catholic.ru/3-dekabrya-svyatoy-frantsisk-ksaveriy-svyashhennik-pamyat/",
@@ -1680,12 +2049,14 @@
     },
     {
       "id": "https://www.ewtnnews.com/world/us/minecraft-priest-evangelizes-by-living-canon-law-in-virtual-world",
-      "title": "‘Minecraft priest’ evangelizes by living canon law in virtual world",
-      "summary": "A Catholic priest from Indiana hopped into the open-world game of Minecraft to challenge himself to live out Church teaching in the virtual world — and to share the faith in the process.",
+      "title": "Католический священник из Индианы проповедует, живя по каноническому праву в виртуальном мире Minecraft",
+      "summary": "Священник из Индианы вошел в игру Minecraft, чтобы испытать себя в жизни по учению Церкви в виртуальном пространстве и делиться верой с другими игроками.",
       "category": "Мир",
       "source": "Catholic News Agency",
       "url": "https://www.ewtnnews.com/world/us/minecraft-priest-evangelizes-by-living-canon-law-in-virtual-world",
-      "publishedAt": "2026-12-01T11:00:00.000Z"
+      "publishedAt": "2026-12-01T11:00:00.000Z",
+      "importance": 5,
+      "aiProcessed": true
     },
     {
       "id": "https://www.vaticannews.va/en/vatican-city/news/2026-12/dicastery-doctrine-faith-priestly-fraternity-st-pius-x-bishops.html",
@@ -1755,30 +2126,36 @@
     },
     {
       "id": "https://www.agensir.it/mondo/2026/12/01/al-via-a-roma-il-world-summit-dei-premi-nobel-lisa-clark-al-centro-di-una-tempesta-perfetta-occorre-salvare-lumano/",
-      "title": "Al via a Roma il World Summit dei Premi Nobel. Lisa Clark, “al centro di una tempesta perfetta occorre salvare l’umano”",
-      "summary": "“Credo sia importantissimo che questo Summit abbia messo insieme tante persone, provenienti da mondi diversi, a pensare e riflettere sul tema: come mantenere la persona umana al centro delle scelte che daranno forma al nostro futuro…”. E’ Lisa Pelletti Clark, vice presidente di “Beati i costruttori di Pace” a presentare in questa intervista al Sir […] The post Al via a Roma il World Summit dei Premi Nobel. Lisa Clark, “al centro di una tempesta perfetta occorre salvare l’umano” first appeared on",
+      "title": "В Риме стартовал Всемирный саммит лауреатов Нобелевской премии. Лиза Кларк: «В центре идеального шторма нужно спасать человека»",
+      "summary": "Лиза Пеллетти Кларк, вице-президент организации «Блаженны миротворцы», подчеркнула важность объединения разных людей для обсуждения сохранения человеческого достоинства в формировании будущего.",
       "category": "Мир",
       "source": "Agenzia SIR",
       "url": "https://www.agensir.it/mondo/2026/12/01/al-via-a-roma-il-world-summit-dei-premi-nobel-lisa-clark-al-centro-di-una-tempesta-perfetta-occorre-salvare-lumano/",
-      "publishedAt": "2026-12-01T09:11:29.000Z"
+      "publishedAt": "2026-12-01T09:11:29.000Z",
+      "importance": 6,
+      "aiProcessed": true
     },
     {
       "id": "https://www.agensir.it/mondo/2026/12/01/giappone-il-volto-sfigurato-della-maria-bombardata-di-nagasaki-a-new-york-per-il-disarmo-nucleare/",
-      "title": "Giappone. Il volto sfigurato della “Maria bombardata” di Nagasaki a New York per il disarmo nucleare",
-      "summary": "Torna negli Stati Uniti, sedici anni dopo lo storico pellegrinaggio del 2010, la testa sfigurata della statua lignea della “Hibaku Maria” (Maria bombardata) di Nagasaki, unica parte miracolosamente sopravvissuta all’esplosione atomica che il 9 agosto 1945 distrusse la cattedrale di Urakami, distante soli 500 metri dall’ipocentro. Dal 26 novembre al 10 dicembre la reliquia accompagnerà […] The post Giappone. Il volto sfigurato della “Maria bombardata” di Nagasaki a New York per il disarmo nuclear",
+      "title": "Япония. Изуродованное лицо «бомбардированной Марии» из Нагасаки привезли в Нью-Йорк в поддержку ядерного разоружения",
+      "summary": "Голова деревянной статуи «Хибаку Марии», единственная часть, уцелевшая после атомной бомбардировки Нагасаки в 1945 году, вновь выставлена в США с 26 ноября по 10 декабря в рамках кампании за ядерное разоружение.",
       "category": "Мир",
       "source": "Agenzia SIR",
       "url": "https://www.agensir.it/mondo/2026/12/01/giappone-il-volto-sfigurato-della-maria-bombardata-di-nagasaki-a-new-york-per-il-disarmo-nucleare/",
-      "publishedAt": "2026-12-01T09:10:51.000Z"
+      "publishedAt": "2026-12-01T09:10:51.000Z",
+      "importance": 7,
+      "aiProcessed": true
     },
     {
       "id": "https://www.agensir.it/mondo/2026/12/01/cisgiordania-attacchi-dei-coloni-a-taybeh-e-aboud-profanazioni-roghi-e-scritte-dodio-contro-le-comunita-cristiane/",
-      "title": "Cisgiordania: attacchi dei coloni a Taybeh e Aboud, profanazioni, roghi e scritte d’odio contro le comunità cristiane",
-      "summary": "Nuova notte di violenza contro le comunità cristiane della Cisgiordania. I villaggi di Taybeh e Aboud, due dei principali centri cristiani palestinesi, sono stati colpiti poco dopo l’una di questa notte da un attacco di coloni israeliani estremisti che ha preso di mira chiese, edifici parrocchiali e beni privati, alimentando ulteriormente il clima di paura […] The post Cisgiordania: attacchi dei coloni a Taybeh e Aboud, profanazioni, roghi e scritte d’odio contro le comunità cristiane first appe",
+      "title": "Западный берег: нападения поселенцев на Тейбе и Абуд, осквернения, поджоги и надписи с ненавистью против христианских общин",
+      "summary": "Ночная волна насилия против христианских общин на Западном берегу: экстремисты-колонисты атаковали церкви, приходские здания и частную собственность в Тейбе и Абуде, усиливая атмосферу страха.",
       "category": "Мир",
       "source": "Agenzia SIR",
       "url": "https://www.agensir.it/mondo/2026/12/01/cisgiordania-attacchi-dei-coloni-a-taybeh-e-aboud-profanazioni-roghi-e-scritte-dodio-contro-le-comunita-cristiane/",
-      "publishedAt": "2026-12-01T09:07:14.000Z"
+      "publishedAt": "2026-12-01T09:07:14.000Z",
+      "importance": 8,
+      "aiProcessed": true
     },
     {
       "id": "https://e-church.ru/news/portal/7289/",
@@ -5122,347 +5499,6 @@
       "url": "https://www.ewtnnews.com/world/americas/mexico-s-bishops-call-for-honoring-cristero-war-martyrs-by-building-peace",
       "publishedAt": "2026-11-23T19:42:16.000Z",
       "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/africa/kenyan-priest-calls-for-greater-recognition-of-young-catholics-role",
-      "title": "Кенийский священник призывает признать важную роль молодых католиков",
-      "summary": "Отец Чарльз Мутхи Киньюа из архиепархии Ньери выступил на Пан-Африканской международной конференции, подчеркнув значимость участия молодежи в жизни Церкви.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/africa/kenyan-priest-calls-for-greater-recognition-of-young-catholics-role",
-      "publishedAt": "2026-11-23T18:28:59.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://cathmos.ru/v-peterburge-prostilis-so-svyashh-alekseem-shahovym/",
-      "title": "В Петербурге простились со священником Алексеем Шаховым",
-      "summary": "В Санкт-Петербурге состоялась церемония прощания со священником Алексеем Шаховым. Подробности не сообщаются.",
-      "category": "Россия",
-      "source": "Архиепархия Божией Матери в Москве",
-      "url": "https://cathmos.ru/v-peterburge-prostilis-so-svyashh-alekseem-shahovym/",
-      "publishedAt": "2026-11-23T18:07:42.000Z",
-      "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/chiesa/2026/11/23/card-zuppi-in-una-societa-polarizzata-chiesa-sia-casa-aperta-attenzione-a-poveri-e-giovani-verita-su-questione-abusi/",
-      "title": "Кардинал Зуппи: «В поляризованном обществе Церковь должна быть открытым домом». Внимание к бедным и молодежи. Правда о проблеме злоупотреблений",
-      "summary": "Кардинал Маттео Зуппи, архиепископ Болоньи и президент Итальянской епископской конференции, призвал Церковь стать открытым домом и местом ответственности в условиях поляризованного общества, уделяя особое внимание бедным и молодежи, а также честно говорить о проблеме злоупотреблений.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/chiesa/2026/11/23/card-zuppi-in-una-societa-polarizzata-chiesa-sia-casa-aperta-attenzione-a-poveri-e-giovani-verita-su-questione-abusi/",
-      "publishedAt": "2026-11-23T17:16:06.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/vatican-city/news/2026-11/united-on-two-wheels-on-bike-there-is-no-difference-youre-one.html",
-      "title": "Объединенные на двух колесах: «На велосипеде нет различий. Мы равны»",
-      "summary": "Ватикан принял бывших и действующих чемпионов по велоспорту, которые встретились с Папой Львом и приняли участие в церемонии передачи велосипедов молодежи из уязвимых групп, символизируя преодоление социальных барьеров.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-11/united-on-two-wheels-on-bike-there-is-no-difference-youre-one.html",
-      "publishedAt": "2026-11-23T16:32:00.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-meets-international-cycling-champions-at-the-vatican",
-      "title": "Папа Лев встретился с международными чемпионами по велоспорту в Ватикане",
-      "summary": "Во время аудиенции Папа напомнил о Деве Марии из Гисалло, покровительнице велосипедистов, подчеркнув важность духовной поддержки спортсменов.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-meets-international-cycling-champions-at-the-vatican",
-      "publishedAt": "2026-11-23T16:16:00.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/world/news/2026-11/cop31-un-climate-summit-antalya-catholic-organizations.html",
-      "title": "Католические наблюдатели на COP31: молчание о ископаемом топливе недопустимо",
-      "summary": "Саммит COP31 по климату завершился без соглашения из-за отсутствия прогресса в отказе от ископаемого топлива. Католические наблюдатели выразили обеспокоенность таким положением дел.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/world/news/2026-11/cop31-un-climate-summit-antalya-catholic-organizations.html",
-      "publishedAt": "2026-11-23T15:48:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/vatican-city/news/2026-11/vatican-pope-leo-xiv-jubilee-photo-book-hope-2025-evangelization.html",
-      "title": "Первый экземпляр фотокниги Юбилея 2025 года передан Папе Льву XIV",
-      "summary": "Архиепископ Рино Фисикелла, префект Дикастерии по евангелизации, вручил Папе первый экземпляр фотокниги Юбилея 2025 года, которая будет доступна в интернете и книжных магазинах с 27 ноября.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-11/vatican-pope-leo-xiv-jubilee-photo-book-hope-2025-evangelization.html",
-      "publishedAt": "2026-11-23T15:40:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/middle-east/peace-is-essential-to-keeping-christians-in-the-holy-land-cardinal-gugerotti-says",
-      "title": "Кардинал Гугеротти: Мир необходим для сохранения христиан на Святой Земле",
-      "summary": "Префект ватиканского Дикастерия по делам Восточных Церквей завершил шестидневный пастырский визит на Святую Землю с посланием близости и солидарности от Папы Льва XIV.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/middle-east/peace-is-essential-to-keeping-christians-in-the-holy-land-cardinal-gugerotti-says",
-      "publishedAt": "2026-11-23T15:36:00.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://sib-catholic.ru/rossiya-i-vatikan-zablokirovali-upominaniya-gendera-na-sammite-oon/",
-      "title": "Россия и Ватикан выступили против упоминания гендера на саммите ООН по климату",
-      "summary": "Россия и Ватикан вместе с Аргентиной и Парагваем добиваются исключения термина «гендер» из итоговых документов климатического саммита COP31 в Турции, что вызвало критику со стороны Евросоюза, сообщает Politico.",
-      "category": "Россия",
-      "source": "Сибирская католическая газета",
-      "url": "https://sib-catholic.ru/rossiya-i-vatikan-zablokirovali-upominaniya-gendera-na-sammite-oon/",
-      "publishedAt": "2026-11-23T15:20:46.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-appoints-new-theologian-of-the-papal-household",
-      "title": "Папа Лев XIV назначил нового теолога Папского двора",
-      "summary": "Ватикан 21 ноября объявил о назначении французского доминиканского теолога и ученого отца Серж-Томаса Бонино новым теологом Папского двора по решению Папы Льва XIV.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-appoints-new-theologian-of-the-papal-household",
-      "publishedAt": "2026-11-23T14:56:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://sib-catholic.ru/vatikan-otsifrovyivaet-istoriyu-hudozhestvennogo-naslediya/",
-      "title": "Ватикан оцифровывает историю художественного наследия базилики Святого Петра",
-      "summary": "В Ватикане представили трехтомное издание о художниках и мозаичистах XVI–XVII веков, работавших над базиликой Святого Петра. Документы легли в основу цифрового архива Living Archive с поиском по авторам и произведениям с помощью искусственного интеллекта.",
-      "category": "Россия",
-      "source": "Сибирская католическая газета",
-      "url": "https://sib-catholic.ru/vatikan-otsifrovyivaet-istoriyu-hudozhestvennogo-naslediya/",
-      "publishedAt": "2026-11-23T14:45:47.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://sib-catholic.ru/lev-xiv-na-obede-s-bednyimi-segodnya-myi-vse-odna-semya/",
-      "title": "Папа Лев XIV пообедал с нуждающимися в Ватикане",
-      "summary": "22 ноября Папа Лев XIV встретился с 1300 бедными, которым помогают римские благотворительные организации. Традиция таких обедов была начата Папой Франциском в 2017 году по случаю Всемирного дня бедных.",
-      "category": "Россия",
-      "source": "Сибирская католическая газета",
-      "url": "https://sib-catholic.ru/lev-xiv-na-obede-s-bednyimi-segodnya-myi-vse-odna-semya/",
-      "publishedAt": "2026-11-23T14:38:38.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-clears-way-for-canonization-of-slovak-nun-jailed-by-communists",
-      "title": "Папа Лев XIV открыл путь к канонизации словацкой монахини, заключенной коммунистами",
-      "summary": "Чудо — исцеление неизлечимо больного американского протестанта в Денвере. Архиепископ Станислав Зволенский сообщил, что канонизация может состояться в конце 2027 года.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-clears-way-for-canonization-of-slovak-nun-jailed-by-communists",
-      "publishedAt": "2026-11-23T14:16:16.000Z",
-      "importance": 8,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/church/news/2026-11/caritas-ukraine-interview-oleshky-evacuation-pope-audience-war.html",
-      "title": "Каритас Украина: Прием эвакуированных из Олешек — глубокий человеческий опыт",
-      "summary": "Президент Каритас Украина рассказала о своих чувствах и надеждах, наблюдая эвакуацию сотен людей из оккупированного Россией города Олешки, а также о подготовке к новым чрезвычайным ситуациям в связи с зимними атаками на энергосистему.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/church/news/2026-11/caritas-ukraine-interview-oleshky-evacuation-pope-audience-war.html",
-      "publishedAt": "2026-11-23T13:41:00.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/italia/2026/11/23/mattarella-inaugura-dopo-di-noi-falcognana-roma-casa-12-persone-disabilita/",
-      "title": "Маттарелла открыл в Риме дом для 12 человек с инвалидностью «После нас»",
-      "summary": "Президент Италии Серджо Маттарелла открыл в Риме дом для 12 человек с физическими и интеллектуальными нарушениями в возрасте от 19 до 60 лет. Дом расположен рядом с санктуарией Божественной Любви и создан на месте заброшенного здания.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/italia/2026/11/23/mattarella-inaugura-dopo-di-noi-falcognana-roma-casa-12-persone-disabilita/",
-      "publishedAt": "2026-11-23T13:37:56.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/11/23/popes-lunch-with-people-experiencing-poverty-goes-global/",
-      "title": "Папа Франциск провел обед с бедными в рамках Всемирного дня бедных",
-      "summary": "В 10-й Всемирный день бедных Папа Франциск провел традиционный обед с нуждающимися. В этом году событие приобрело глобальный характер: римские столовые для бедных организовали совместные трапезы, а доноры из Европы поддержали инициативу.",
-      "category": "Ватикан",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/11/23/popes-lunch-with-people-experiencing-poverty-goes-global/",
-      "publishedAt": "2026-11-23T12:35:44.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/11/23/a-vast-medieval-church-emerges-from-the-sudanese-desert/",
-      "title": "В Судане обнаружена огромная средневековая церковь",
-      "summary": "Суданско-польская археологическая экспедиция достигла пола крупнейшей средневековой христианской церкви в Африке — Великой церкви Иисуса в Олд Донголе, столице христианского королевства Макурия, открыв монументальную лестницу.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/11/23/a-vast-medieval-church-emerges-from-the-sudanese-desert/",
-      "publishedAt": "2026-11-23T12:10:21.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/11/23/kids-already-ask-ai-about-god-here-is-the-question-to-teach-them/",
-      "title": "Дети уже спрашивают ИИ о Боге: как правильно им отвечать",
-      "summary": "Вопросы о Боге теперь дети задают искусственному интеллекту, который отвечает быстро и вежливо. Однако многие католические ответы неэффективны. В статье обсуждается, как лучше обучать детей правильному пониманию веры в эпоху технологий.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/11/23/kids-already-ask-ai-about-god-here-is-the-question-to-teach-them/",
-      "publishedAt": "2026-11-23T12:08:06.000Z",
-      "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/11/23/14-year-old-named-venerable-and-leo-approves-his-1st-canonization/",
-      "title": "14-летний признан досточтимым, Папа Лев XIV утвердил первую канонизацию",
-      "summary": "21 ноября 2026 года Папа Лев XIV одобрил продвижение нескольких дел о святости, включая первую канонизацию, а также признал 14-летнего досточтимым. Среди прочего подтвержден чудесный случай по заступничеству блаженной Зденки Шелинговой.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/11/23/14-year-old-named-venerable-and-leo-approves-his-1st-canonization/",
-      "publishedAt": "2026-11-23T12:02:19.000Z",
-      "importance": 8,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/mondo/2026/11/23/cop31-cauteruccio-non-firmare-la-cover-decision-era-lunica-scelta-responsabile-e-inevitabile/",
-      "title": "COP31: Каутеруччио — отказ от подписания итогового документа был единственно ответственным решением",
-      "summary": "Конференция COP31 в Анталии завершилась с двухдневным опозданием без утверждения итогового документа. ЕС и его государства-члены выступили против текста из-за отсутствия прямого упоминания отказа от ископаемого топлива.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/mondo/2026/11/23/cop31-cauteruccio-non-firmare-la-cover-decision-era-lunica-scelta-responsabile-e-inevitabile/",
-      "publishedAt": "2026-11-23T11:45:44.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/vatican-city/news/2026-11/vatican-dicastery-interreligious-dialogue-education-peace.html",
-      "title": "Дикастерия по межрелигиозному диалогу проведет пленарное собрание",
-      "summary": "Члены и консульторы Дикастерии по межрелигиозному диалогу соберутся в Риме на 15-е пленарное заседание, посвященное вкладу межрелигиозного диалога в воспитание безоружного и разоружающего мира, после чего встретятся с Папой Львом XIV.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-11/vatican-dicastery-interreligious-dialogue-education-peace.html",
-      "publishedAt": "2026-11-23T11:23:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/papal-trips-the-revolution-that-transformed-the-papacy-forever",
-      "title": "Папские поездки: революция, навсегда изменившая папство",
-      "summary": "Визит Павла VI в Святую Землю в 1964 году стал важной вехой его понтификата и примером для последующих пап. Сегодня невозможно представить Папу, который не совершает зарубежных поездок.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/papal-trips-the-revolution-that-transformed-the-papacy-forever",
-      "publishedAt": "2026-11-23T11:00:00.000Z",
-      "importance": 8,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/11/23/way-of-the-star-an-advent-devotional-to-hear-see-and-pray/",
-      "title": "«Путь Звезды»: адвентное духовное чтение для слуха, зрения и молитвы",
-      "summary": "Адвент — время тихого размышления и подготовки к Рождеству. Новый католический адвентный духовник «Путь Звезды» объединяет Писание, музыку и искусство, создавая молитвенное переживание, задействующее чувства и воображение.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/11/23/way-of-the-star-an-advent-devotional-to-hear-see-and-pray/",
-      "publishedAt": "2026-11-23T10:59:58.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-cycling-can-be-a-metaphor-for-abundant-life.html",
-      "title": "Папа Лев: велосипед — метафора жизни в изобилии",
-      "summary": "В обращении к любителям велоспорта Папа Лев XIV отметил, что велосипед можно понимать как метафору «жизни в изобилии», характерной для каждого спортивного опыта.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-cycling-can-be-a-metaphor-for-abundant-life.html",
-      "publishedAt": "2026-11-23T10:45:00.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-xiv-swiss-guards-foundation-23-november-2026.html",
-      "title": "Папа Лев благодарит Фонд за новый казарменный комплекс Швейцарской гвардии",
-      "summary": "Папа Лев XIV выразил благодарность Фонду по ремонту казарм Папской Швейцарской гвардии за щедрость, позволившую начать строительство нового комплекса, отметив, что хотя гвардейцы могут не знать имен благотворителей, Бог знает их.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-xiv-swiss-guards-foundation-23-november-2026.html",
-      "publishedAt": "2026-11-23T10:41:51.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/11/23/university-of-dayton-opens-annual-international-nativity-display/",
-      "title": "Университет Дейтона открыл ежегодную международную выставку рождественских вертепов",
-      "summary": "В Университете Дейтона с 16 ноября открыта ежегодная выставка рождественских вертепов из коллекции Марианской библиотеки. Экспозиция под названием «Для праздника нужна община» продлится до 15 января и доступна для посетителей в праздничный сезон.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/11/23/university-of-dayton-opens-annual-international-nativity-display/",
-      "publishedAt": "2026-11-23T10:22:41.000Z",
-      "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/11/23/did-you-know-our-guardian-angels-will-console-us-in-purgatory/",
-      "title": "Знаете ли вы, что наши ангелы-хранители утешают нас в Чистилище?",
-      "summary": "Католическая Церковь учит, что ангелы — духовные существа, сопровождающие нас всю жизнь. Отец Антонио Мария Карденас объясняет, что ангелы также утешают души в Чистилище, поддерживая их на пути к Богу.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/11/23/did-you-know-our-guardian-angels-will-console-us-in-purgatory/",
-      "publishedAt": "2026-11-23T10:18:53.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/italia/2026/11/23/come-restare-umani-nellera-degli-algoritmi-il-25-novembre-a-roma-il-convegno-di-scienza-vita/",
-      "title": "Как оставаться человеком в эпоху алгоритмов: 25 ноября в Риме конференция Scienza & Vita",
-      "summary": "В современном мире алгоритмы проникают во все сферы жизни — работу, образование, медицину. 25 ноября в Риме пройдет конференция Scienza & Vita, посвященная сохранению человеческого достоинства в эпоху цифровых технологий.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/italia/2026/11/23/come-restare-umani-nellera-degli-algoritmi-il-25-novembre-a-roma-il-convegno-di-scienza-vita/",
-      "publishedAt": "2026-11-23T09:59:03.000Z",
-      "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/italia/2026/11/23/il-comitato-070-lancia-un-appello-alla-politica-litalia-raggiunga-lo-070-entro-il-2030/",
-      "title": "Комитет 070 призывает итальянскую политику достичь цели 0,70% к 2030 году",
-      "summary": "Комитет 070 обратился к политикам Италии с призывом выполнить международные обязательства по развитию и обеспечить финансирование на уровне 0,70% ВВП к 2030 году. Предлагается поддержать соответствующие законодательные инициативы.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/italia/2026/11/23/il-comitato-070-lancia-un-appello-alla-politica-litalia-raggiunga-lo-070-entro-il-2030/",
-      "publishedAt": "2026-11-23T09:57:18.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/chiesa/2026/11/23/leone-xiv-in-peru-card-castillo-un-ritorno-a-casa-il-suo-viaggio-e-stato-unenciclica-sociale-vissuta/",
-      "title": "Папа Лев XIV в Перу: кардинал Кастильо — «Возвращение домой, социальное послание, воплощенное в путешествии»",
-      "summary": "Папа Лев XIV совершил поездку в Перу, которую кардинал Карлос Кастильо Маттасольо назвал «возвращением домой». По его словам, визит стал живым социальным посланием, вдохновившим на переосмысление семейных ценностей.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/chiesa/2026/11/23/leone-xiv-in-peru-card-castillo-un-ritorno-a-casa-il-suo-viaggio-e-stato-unenciclica-sociale-vissuta/",
-      "publishedAt": "2026-11-23T09:52:43.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/chiesa/2026/11/23/giulia-gabrieli-ha-saputo-vivere-la-sua-vita-da-cristiana-in-modo-eroico/",
-      "title": "Джулия Габриэли прожила христианскую жизнь героически — вице-постулятор о признании ее добродетелей",
-      "summary": "Отец Маттиа Томазони, вице-постулятор беатификационного процесса Джулии Габриэли, сообщил о разрешении Папы на провозглашение декрета о ее добродетелях. Джулия умерла от рака крови, ее жизнь отмечена героической верой.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/chiesa/2026/11/23/giulia-gabrieli-ha-saputo-vivere-la-sua-vita-da-cristiana-in-modo-eroico/",
-      "publishedAt": "2026-11-23T09:48:24.000Z",
-      "importance": 7,
       "aiProcessed": true
     }
   ]

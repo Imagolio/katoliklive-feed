@@ -1,6 +1,171 @@
 {
-  "updatedAt": "2026-12-04T14:54:07.347Z",
+  "updatedAt": "2026-12-04T22:31:32.375Z",
   "news": [
+    {
+      "id": "https://www.ewtnnews.com/vatican/synod-ecclesial-assembly-delayed-to-early-2029-vatican-says",
+      "title": "Ватикан отложил синодальную церковную ассамблею до начала 2029 года",
+      "summary": "Святой Престол сообщил о кратком переносе даты проведения синодальной церковной ассамблеи, чтобы дать местным церковным лидерам больше времени на подготовку к событию.",
+      "category": "Ватикан",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/vatican/synod-ecclesial-assembly-delayed-to-early-2029-vatican-says",
+      "publishedAt": "2026-12-04T21:49:53.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/australian-bioethicist-warns-of-surrogacy-legalization-by-another-name",
+      "title": "Австралийский биоэтик предупреждает о легализации суррогатного материнства под другим названием",
+      "summary": "В Австралии разрабатываются новые рекомендации по суррогатному материнству. В обзоре мировых новостей — осуждение атак на Западном берегу Евросоюзом, рост посещаемости месс в Польше и другие события.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/australian-bioethicist-warns-of-surrogacy-legalization-by-another-name",
+      "publishedAt": "2026-12-04T21:00:00.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-telegram-st-toribio-de-mogrovejo-anniversary-telegr.html",
+      "title": "Папа: пример святого Турибия помогает справляться с современными вызовами",
+      "summary": "В день, посвященный святому Турибию де Могровехо в Римском Грегорианском университете, Папа Лев XIV назвал его выдающимся пастырем, который сделал Евангелие образцом своей жизни.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-telegram-st-toribio-de-mogrovejo-anniversary-telegr.html",
+      "publishedAt": "2026-12-04T18:55:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/vatican/will-humanity-surrender-to-ai-rome-conference-tackles-modern-tech-challenges",
+      "title": "В Риме обсудили вызовы современных технологий и роль ИИ",
+      "summary": "На конференции, организованной Институтом Актон, выступили лидеры технологий, журналисты и ученые. Папа Лев XIV направил участникам послание о важности осознанного подхода к искусственному интеллекту.",
+      "category": "Ватикан",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/vatican/will-humanity-surrender-to-ai-rome-conference-tackles-modern-tech-challenges",
+      "publishedAt": "2026-12-04T18:52:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/us/chicago-area-man-charged-with-usd1-million-theft-from-catholic-parish-school",
+      "title": "Житель Чикаго обвинен в краже миллиона долларов у католической приходской школы",
+      "summary": "Джастин Кэмп, по обвинению властей, использовал украденные средства для роскошных отпусков, ремонта дома и покупки личных вещей.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/us/chicago-area-man-charged-with-usd1-million-theft-from-catholic-parish-school",
+      "publishedAt": "2026-12-04T18:30:00.000Z",
+      "importance": 4,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/vatican/advent-preacher-to-pope-leo-xiv-god-goes-before-us-even-when-we-do-not-recognize-him",
+      "title": "Проповедник Адвента Папе Льву XIV: Бог ведет нас, даже когда мы Его не узнаем",
+      "summary": "Отец Роберто Пасолини размышлял о верности и смелости Руфи, которая предвосхитила согласие Марии принять волю Божью, несмотря на неопределенность будущего.",
+      "category": "Ватикан",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/vatican/advent-preacher-to-pope-leo-xiv-god-goes-before-us-even-when-we-do-not-recognize-him",
+      "publishedAt": "2026-12-04T17:23:51.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://sib-catholic.ru/smeshhenyi-dva-patriarha-vostochnyih-katolicheskih-tserkvey/",
+      "title": "Смещены два Патриарха восточных католических Церквей",
+      "summary": "Папа Лев XIV утвердил решения синодов епископов о смещении с должности Патриархов двух Восточных католических Церквей. Эти решения приняты в соответствии с процедурой, установленной motu proprio «Mutua concordia», направленной на восстановление единства.",
+      "category": "Россия",
+      "source": "Сибирская католическая газета",
+      "url": "https://sib-catholic.ru/smeshhenyi-dva-patriarha-vostochnyih-katolicheskih-tserkvey/",
+      "publishedAt": "2026-12-04T17:06:30.000Z",
+      "importance": 8,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/vatican-city/news/2026-12/jennifer-hudson-to-headline-concert-with-poor-we-all-need-hope.html",
+      "title": "Дженнифер Хадсон выступит на концерте с бедными в Ватикане",
+      "summary": "В седьмом концерте с бедными в зале Павла VI примет участие известная певица и актриса Дженнифер Хадсон, которая считает музыку способом принести надежду и объединить людей.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/jennifer-hudson-to-headline-concert-with-poor-we-all-need-hope.html",
+      "publishedAt": "2026-12-04T16:46:00.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/world/news/2026-12/a-concert-with-the-poor-music-that-comes-from-the-heart.html",
+      "title": "Концерт с бедными: музыка, идущая от сердца и восстанавливающая достоинство",
+      "summary": "7-й концерт с бедными состоится 5 декабря в Ватикане при участии Папы Льва XIV. Папский алмусерий отметил важность этого ежегодного события. Главная гостья — певица Дженнифер Хадсон.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/world/news/2026-12/a-concert-with-the-poor-music-that-comes-from-the-heart.html",
+      "publishedAt": "2026-12-04T16:43:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/africa/malawian-priest-found-dead-outside-church-in-south-africa-in-suspected-attack",
+      "title": "Священник из Малави найден мертвым возле церкви в Южной Африке при подозрительных обстоятельствах",
+      "summary": "Обстоятельства смерти католического священника остаются неясными, ведется расследование.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/africa/malawian-priest-found-dead-outside-church-in-south-africa-in-suspected-attack",
+      "publishedAt": "2026-12-04T16:35:00.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/us/wisconsin-launches-investigation-into-crisis-pregnancy-centers",
+      "title": "В Висконсине начато расследование деятельности кризисных центров для беременных",
+      "summary": "Расследование начато после обращения проабортной группы, которая призвала власти штата проверить работу кризисных центров для беременных женщин.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/us/wisconsin-launches-investigation-into-crisis-pregnancy-centers",
+      "publishedAt": "2026-12-04T16:05:00.000Z",
+      "importance": 4,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://cruxnow.com/news-analysis/2026/12/vaticans-abuse-commission-report-may-be-first-indication-of-institutional-sea-change/",
+      "title": "Доклад комиссии Ватикана по злоупотреблениям может стать первым признаком институциональных перемен",
+      "summary": "Доклад комиссии Ватикана по злоупотреблениям выделяется своей тщательностью и откровенностью, что делает его впечатляющим и шокирующим документом.",
+      "category": "Мир",
+      "source": "Crux",
+      "url": "https://cruxnow.com/news-analysis/2026/12/vaticans-abuse-commission-report-may-be-first-indication-of-institutional-sea-change/",
+      "publishedAt": "2026-12-04T15:45:08.000Z",
+      "importance": 8,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/vatican/we-are-all-god-s-children-jennifer-hudson-highlights-faith-ahead-of-vatican-christmas-concert",
+      "title": "Дженнифер Хадсон о вере и предстоящем рождественском концерте в Ватикане",
+      "summary": "Певица из Чикаго, как и Папа Лев XIV, выразила честь быть родом из одного города и с нетерпением ждет встречи с Папой перед рождественским концертом.",
+      "category": "Ватикан",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/vatican/we-are-all-god-s-children-jennifer-hudson-highlights-faith-ahead-of-vatican-christmas-concert",
+      "publishedAt": "2026-12-04T15:36:23.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/pope/news/2026-12/apostolic-nuncio-peru-gualtieri-interview-pope-visit-floods.html",
+      "title": "Апостольский нунций в Перу: визит Папы был «путешествием мира»",
+      "summary": "Архиепископ Паоло Рокко Гуальтьери рассказал Vatican News о благодарности местного сообщества за поддержку, выраженную Папой Львом XIV после наводнений. Он также напомнил о недавнем визите Папы и подтвердил приверженность его призыву к примирению и справедливости.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/apostolic-nuncio-peru-gualtieri-interview-pope-visit-floods.html",
+      "publishedAt": "2026-12-04T14:43:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/us/arsonists-set-fire-to-two-mosques-in-texas-dead-pigs-left-at-mosque-in-georgia",
+      "title": "Поджоги двух мечетей в Техасе и оставленные мертвые свиньи у мечети в Джорджии",
+      "summary": "Епископ Дэниел Флорес из Браунсвилла (Техас) назвал поджоги мечетей ударом по всей общине, выразив обеспокоенность из-за этих актов вандализма.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/us/arsonists-set-fire-to-two-mosques-in-texas-dead-pigs-left-at-mosque-in-georgia",
+      "publishedAt": "2026-12-04T14:30:00.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
     {
       "id": "https://www.vaticannews.va/en/world/news/2026-12/bishops-demands-end-to-killing-in-cabo-delgado.html",
       "title": "Архиепископ требует прекратить убийства в Кабо-Делгаду",
@@ -35,6 +200,17 @@
       "aiProcessed": true
     },
     {
+      "id": "https://sib-catholic.ru/kraski-matteo-istoriya-odnoy-mamyi-stavshaya-podderzhkoy-dlya-drugih/",
+      "title": "«Краски Маттео»: история одной мамы, ставшая поддержкой для других",
+      "summary": "Мама троих детей Сара Фьоранти основала в Риме ассоциацию «Краски Маттео», чтобы поддержать семьи с детьми с аутизмом. Личный опыт стал основой для создания пространства взаимопомощи и понимания.",
+      "category": "Россия",
+      "source": "Сибирская католическая газета",
+      "url": "https://sib-catholic.ru/kraski-matteo-istoriya-odnoy-mamyi-stavshaya-podderzhkoy-dlya-drugih/",
+      "publishedAt": "2026-12-04T13:57:40.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
       "id": "https://www.ewtnnews.com/vatican/pope-leo-accepts-removal-of-syriac-and-armenian-catholic-patriarchs",
       "title": "Папа Лев XIV принял отставки сиро- и армянокатолических патриархов",
       "summary": "Решения об отставке лидеров Восточных католических церквей были приняты в соответствии с процедурами, установленными Папой Львом XIV в августе текущего года.",
@@ -43,6 +219,17 @@
       "url": "https://www.ewtnnews.com/vatican/pope-leo-accepts-removal-of-syriac-and-armenian-catholic-patriarchs",
       "publishedAt": "2026-12-04T13:51:44.000Z",
       "importance": 8,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://sib-catholic.ru/uroki-religii-v-italyanskih-shkolah-tsifryi-i-vyizovyi/",
+      "title": "Уроки религии в итальянских школах: цифры и вызовы",
+      "summary": "В Риме представили результаты пятого национального опроса о преподавании католического религиоведения в школах за учебный год 2024-2025. В исследовании приняли участие ученики, родители, учителя и епархиальные руководители.",
+      "category": "Россия",
+      "source": "Сибирская католическая газета",
+      "url": "https://sib-catholic.ru/uroki-religii-v-italyanskih-shkolah-tsifryi-i-vyizovyi/",
+      "publishedAt": "2026-12-04T13:48:25.000Z",
+      "importance": 5,
       "aiProcessed": true
     },
     {
@@ -5312,193 +5499,6 @@
       "url": "https://www.vaticannews.va/en/church/news/2026-11/church-in-ecuador-offers-aid-heavy-rainfall-floods-continue.html",
       "publishedAt": "2026-11-24T10:19:00.000Z",
       "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://dscs.ru/archives/14840",
-      "title": "В Астрахани отметили 30-летие служения сестер Семьи Мариам в России",
-      "summary": "21–22 ноября владыка Клеменс посетил Астрахань, где прошло празднование 30-летия присутствия сестер Семьи Мариам в России. Визит включал встречу в праздник Христа Царя Вселенной и встречу с настоятелем прихода и братьями ордена.",
-      "category": "Россия",
-      "source": "Епархия Святого Климента в Саратове",
-      "url": "https://dscs.ru/archives/14840",
-      "publishedAt": "2026-11-24T10:14:45.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/mondo/2026/11/24/finisce-senza-accordo-la-conferenza-di-antalya-mons-ilgit-vescovi-turchi-la-chiesa-non-giudica-ma-incoraggia-a-superare-le-esitazioni/",
-      "title": "Завершилась без соглашения Конференция в Анталье. Монс. Илгит (турецкие епископы): «Церковь не осуждает, а призывает преодолевать сомнения»",
-      "summary": "31-я Конференция ООН по изменению климата 2026 года в Анталье стала самой продолжительной в истории, но завершилась без достижения соглашения. Монсеньор Илгит отметил, что Церковь не осуждает, а поддерживает преодоление колебаний в решениях.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/mondo/2026/11/24/finisce-senza-accordo-la-conferenza-di-antalya-mons-ilgit-vescovi-turchi-la-chiesa-non-giudica-ma-incoraggia-a-superare-le-esitazioni/",
-      "publishedAt": "2026-11-24T10:09:04.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/11/24/meet-giulia-gabrieli-the-churchs-newest-14-year-old-venerable/",
-      "title": "Джулия Габриэли признана досточтимой — новый шаг на пути к канонизации",
-      "summary": "21 ноября 2026 года Папа Лев XIV официально признал героические добродетели 14-летней Джулии Габриэли, объявив ее досточтимой. Следующий этап — подтверждение двух чудес для беатификации и канонизации.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/11/24/meet-giulia-gabrieli-the-churchs-newest-14-year-old-venerable/",
-      "publishedAt": "2026-11-24T09:27:06.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/11/24/inspiration-for-a-healthier-swap-on-the-thanksgiving-table/",
-      "title": "Вдохновение для здоровых замен на праздничном столе в День благодарения",
-      "summary": "Эллин Карузо, столкнувшись с раком груди, опиралась на католическую веру и написала кулинарную книгу с полезными рецептами. Сейчас она стремится вдохновить других заботиться о здоровье и делится практическими советами для выживания и процветания.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/11/24/inspiration-for-a-healthier-swap-on-the-thanksgiving-table/",
-      "publishedAt": "2026-11-24T09:18:33.000Z",
-      "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/11/24/the-apache-way-of-giving-thanks/",
-      "title": "Апачский способ благодарить Бога",
-      "summary": "Фильмы часто показывают апачей как жестоких, но на самом деле они — народ благодарности, воспевающий и выражающий благодарность через песни и танцы. Автор делится опытом служения на резервации мескалеро в Нью-Мексико.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/11/24/the-apache-way-of-giving-thanks/",
-      "publishedAt": "2026-11-24T09:14:43.000Z",
-      "importance": 3,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/11/24/diary-pope-francis-used-st-joseph-to-measure-his-own-trust/",
-      "title": "Дневник: Папа Франциск использовал образ Святого Иосифа для измерения своей доверчивости",
-      "summary": "Для Папы Франциска Святой Иосиф — не только защитник Святого Семейства, но и духовный спутник, к которому он обращался с обычными заботами. Его личный дневник 1990-х годов раскрывает близость к святому.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/11/24/diary-pope-francis-used-st-joseph-to-measure-his-own-trust/",
-      "publishedAt": "2026-11-24T09:11:04.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/11/24/did-pope-francis-experience-a-dark-night-of-the-soul/",
-      "title": "Испытывал ли Папа Франциск духовную тьму?",
-      "summary": "В книге «Личный дневник Папы Франциска» раскрывается период интенсивной духовной борьбы понтифика, особенно в 2021–2022 годах. Кардинал Виктор Мануэль Фернандес описывает этот этап как время глубокой искушаемости, отличное от классического опыта «темной ночи души».",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/11/24/did-pope-francis-experience-a-dark-night-of-the-soul/",
-      "publishedAt": "2026-11-24T09:09:12.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/church/news/2026-11/sisters-project-italy-music-liturgy-beauty-media-charism-service.html",
-      "title": "Италия: музыкальный талант сестры помогает людям приблизиться к Богу в молитве",
-      "summary": "Сестра Мария Эльжбета Страчиновá через литургическую музыку показывает, как красота музыки способствует глубокому духовному опыту. Ее служение отражает важный вклад посвященных женщин в Церкви.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/church/news/2026-11/sisters-project-italy-music-liturgy-beauty-media-charism-service.html",
-      "publishedAt": "2026-11-24T09:00:00.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/vatican-city/news/2026-11/cardinal-fernandez-interview-diary-pope-francis.html",
-      "title": "Кардинал Фернандес: «Дневник раскрывает сердце и духовность Франциска»",
-      "summary": "Кардинал-префект Конгрегации доктрины веры, автор книги «Личный дневник Папы Франциска», рассказал Vatican News о создании издания и прокомментировал его ключевые моменты, отражающие внутренний мир Аргентинского понтифика.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-11/cardinal-fernandez-interview-diary-pope-francis.html",
-      "publishedAt": "2026-11-24T06:00:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/vatican-city/news/2026-11/personal-diary-pope-francis-cardinal-fernandez-book.html",
-      "title": "Человечность, страхи, жажда Бога, искушения: мистическая сторона Франциска в «Дневнике»",
-      "summary": "Под редакцией кардинала Виктора Мануэля Фернандеса вышла книга «Личный дневник Папы Франциска», объединяющая записи понтифика с 1992 по 2024 год, где он откровенно делится своими страхами, самооценкой и доверием к Божьей милости.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-11/personal-diary-pope-francis-cardinal-fernandez-book.html",
-      "publishedAt": "2026-11-24T06:00:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://dscs.ru/archives/14829",
-      "title": "В кафедральном соборе Саратова отметили праздник святого Климента Римского — покровителя епархии и прихода",
-      "summary": "23 ноября в кафедральном соборе Саратова состоялась праздничная Святая Месса в честь святого Климента Римского, покровителя епархии и саратовского прихода. Мессу возглавил епископ, сослужили настоятели местных приходов. В богослужении приняли участие прихожане и гости.",
-      "category": "Россия",
-      "source": "Епархия Святого Климента в Саратове",
-      "url": "https://dscs.ru/archives/14829",
-      "publishedAt": "2026-11-24T05:14:19.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://dscs.ru/archives/14821",
-      "title": "Престольный праздник храма Христа Царя в Марксе отметили 22 ноября",
-      "summary": "Приход в Марксе 22 ноября отметил престольный праздник в торжество Христа Царя Вселенной. В этом году исполнилось 33 года со дня освящения храма — первого католического храма, построенного и освященного в России после советского периода.",
-      "category": "Россия",
-      "source": "Епархия Святого Климента в Саратове",
-      "url": "https://dscs.ru/archives/14821",
-      "publishedAt": "2026-11-24T04:58:56.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://cruxnow.com/news-analysis/2026/11/u-s-bishops-look-at-ai-2/",
-      "title": "Папа Лев указывает на необходимость взвешенного отношения к искусственному интеллекту",
-      "summary": "Папа Лев призывает избегать как наивного энтузиазма, так и необоснованного страха в отношении искусственного интеллекта, особенно когда ИИ пытается влиять на наше мышление.",
-      "category": "Мир",
-      "source": "Crux",
-      "url": "https://cruxnow.com/news-analysis/2026/11/u-s-bishops-look-at-ai-2/",
-      "publishedAt": "2026-11-24T01:04:24.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://sib-catholic.ru/24-noyabrya-svyatyie-andrey-zung-lak-svyashhennik-i-ego-spodvizhniki-mucheniki-pamyat/",
-      "title": "24 ноября. Память святых Андрея Зунга Лака и его сподвижников, мучеников",
-      "summary": "Андрей Зунг Лак — первый католический священник вьетнамского происхождения, один из множества мучеников, пострадавших за веру в XVI–XIX веках на территории современного Вьетнама, где христианство начало распространяться с XVI века.",
-      "category": "Россия",
-      "source": "Сибирская католическая газета",
-      "url": "https://sib-catholic.ru/24-noyabrya-svyatyie-andrey-zung-lak-svyashhennik-i-ego-spodvizhniki-mucheniki-pamyat/",
-      "publishedAt": "2026-11-24T01:00:06.000Z",
-      "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/us/new-york-archdiocese-mortgages-church-properties-to-fund-usd800-million-sex-abuse-settlement",
-      "title": "Архиепархия Нью-Йорка заложила церковные здания для финансирования урегулирования по делу о сексуальных домогательствах на 800 млн долларов",
-      "summary": "Архиепархия взяла в долг более 160 миллионов долларов под залог некоторых зданий в Манхэттене, при этом активные церкви не были заложены, чтобы покрыть расходы по делу о сексуальных домогательствах.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/us/new-york-archdiocese-mortgages-church-properties-to-fund-usd800-million-sex-abuse-settlement",
-      "publishedAt": "2026-11-23T21:01:26.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://cathmos.ru/v-sankt-peterburge-proshyol-vi-muzykalnyj-festival-svyatoj-czeczilii/",
-      "title": "В Санкт-Петербурге прошел VI музыкальный фестиваль святой Цецилии",
-      "summary": "В Санкт-Петербурге состоялся шестой музыкальный фестиваль святой Цецилии, посвященный покровительнице музыкантов и церковного пения.",
-      "category": "Россия",
-      "source": "Архиепархия Божией Матери в Москве",
-      "url": "https://cathmos.ru/v-sankt-peterburge-proshyol-vi-muzykalnyj-festival-svyatoj-czeczilii/",
-      "publishedAt": "2026-11-23T20:00:00.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/americas/mexico-s-bishops-call-for-honoring-cristero-war-martyrs-by-building-peace",
-      "title": "Епископы Мексики призывают чтить мучеников Кристеро войной через строительство мира",
-      "summary": "Мексиканские епископы призвали почтить память мучеников Кристеро войны, сосредоточившись на деле построения мира в стране.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/americas/mexico-s-bishops-call-for-honoring-cristero-war-martyrs-by-building-peace",
-      "publishedAt": "2026-11-23T19:42:16.000Z",
-      "importance": 5,
       "aiProcessed": true
     }
   ]

@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-05T18:02:05.039Z",
+  "updatedAt": "2026-12-06T00:08:10.348Z",
   "news": [
+    {
+      "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-at-concert-with-the-poor-beauty-cannot-be-bought-or-conquered",
+      "title": "Папа Лев XIV на концерте с бедными: «Красоту нельзя купить или покорить»",
+      "summary": "В зале Павла VI в Ватикане собрались более 8000 человек, включая 3000 нуждающихся, чтобы вместе пережить концерт, посвященный красоте и солидарности.",
+      "category": "Ватикан",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-at-concert-with-the-poor-beauty-cannot-be-bought-or-conquered",
+      "publishedAt": "2026-12-05T18:42:06.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-concert-with-the-poor-beauty-music-jennifer-hudson-rome.html",
+      "title": "Папа на концерте с бедными: «Признаем Бога в самых малых и служим им»",
+      "summary": "Папа Лев XIV в приветствии на концерте с бедными подчеркнул, что красота не делает различий и приближает к Богу, помогая служить тем, кто нуждается больше всего.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-concert-with-the-poor-beauty-music-jennifer-hudson-rome.html",
+      "publishedAt": "2026-12-05T18:30:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/middle-east/catholic-church-in-syria-calls-for-national-unity-amid-concerns-over-sectarianism-and-exclusion",
+      "title": "Католическая Церковь Сирии призывает к национальному единству на фоне опасений по поводу сектантства и исключения",
+      "summary": "Представители Церкви провели встречи с законодательными и исполнительными властями Сирии, обсуждая отношения между христианами и мусульманами и другие важные вопросы.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/middle-east/catholic-church-in-syria-calls-for-national-unity-amid-concerns-over-sectarianism-and-exclusion",
+      "publishedAt": "2026-12-05T18:15:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
     {
       "id": "https://www.agensir.it/italia/2026/12/05/premio-focsiv-2026-sarti-madagascar-moradi-bontsler/",
       "title": "Премия Focsiv: награды Риккардо Сарти, проект на Мадагаскаре и две активистки в тюрьме",
@@ -5466,39 +5499,6 @@
       "url": "https://www.vaticannews.va/en/vatican-city/news/2026-11/editorial-tornielli-pope-leo-theological-commission-audience.html",
       "publishedAt": "2026-11-25T09:27:00.000Z",
       "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/pope/news/2026-11/pope-break-the-ideological-economic-chains-that-enslave-us-war.html",
-      "title": "Папа: Нужно разорвать «идеологические и экономические цепи», порабощающие нас войной",
-      "summary": "На еженедельной общей аудиенции Папа Лев XIV призвал прекратить конфликты, которые становятся все более бесчеловечными и разрушительными, и остановить гонку вооружений, подчеркнув, что насилие не является неизбежным.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-break-the-ideological-economic-chains-that-enslave-us-war.html",
-      "publishedAt": "2026-11-25T09:12:00.000Z",
-      "importance": 8,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-xiv-audience-international-theological-commission.html",
-      "title": "Папа: Понимание Апостольской традиции Церковью углубляется последовательно",
-      "summary": "Во время встречи с Международной теологической комиссией Папа Лев XIV подтвердил преемственность Апостольской традиции, которая стремится к инкультурации и углубляет понимание переданных слов и реалий.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-xiv-audience-international-theological-commission.html",
-      "publishedAt": "2026-11-25T08:28:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/chiesa/2026/11/25/preti-dal-papa-don-badiali-cpi-chi-ha-cura-danime-sperimenta-spesso-la-mancanza-di-chi-si-prenda-cura-di-lui/",
-      "title": "Священники у Папы: дон Федерико Бадиали о духовной заботе и одиночестве пастырей",
-      "summary": "Дон Федерико Бадиали, священник архиепархии Болоньи и секретарь Итальянской пресвитерской комиссии, говорит о том, что те, кто заботится о душах, часто испытывают нехватку заботы о себе.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/chiesa/2026/11/25/preti-dal-papa-don-badiali-cpi-chi-ha-cura-danime-sperimenta-spesso-la-mancanza-di-chi-si-prenda-cura-di-lui/",
-      "publishedAt": "2026-11-25T07:01:55.000Z",
-      "importance": 6,
       "aiProcessed": true
     }
   ]

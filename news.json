@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-07T00:16:29.200Z",
+  "updatedAt": "2026-12-07T08:33:22.499Z",
   "news": [
+    {
+      "id": "https://www.agensir.it/mondo/2026/12/07/migranti-paura-al-confine-tra-usa-e-messico-mons-seitz-il-papa-chiede-ai-vescovi-di-esporsi/",
+      "title": "Мигранты и страх на границе США и Мексики. Монсеньор Сайц: «Папа призывает епископов проявить смелость»",
+      "summary": "Епископ Эль-Пасо описывает ситуацию на границе США и Мексики, где длительные задержания и жесткие проверки вызывают страх даже у граждан. Папа Франциск призывает американских епископов активно выступать по этому вопросу и напоминает католическим политикам о важности веры в их решениях.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/mondo/2026/12/07/migranti-paura-al-confine-tra-usa-e-messico-mons-seitz-il-papa-chiede-ai-vescovi-di-esporsi/",
+      "publishedAt": "2026-12-07T08:27:26.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/chiesa/2026/12/07/i-cristiani-di-terra-santa-fratelli-e-sorelle-da-sostenere/",
+      "title": "Христиане Святой Земли: братья и сестры, которых нужно поддержать",
+      "summary": "С 16 по 21 ноября кардинал Клаудио Гуггеротти посетил Святую Землю, чтобы встретиться с католическими общинами Израиля и Палестины и передать им благословение Папы Франциска, выражая поддержку епископам, духовенству и религиозным лицам региона.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/chiesa/2026/12/07/i-cristiani-di-terra-santa-fratelli-e-sorelle-da-sostenere/",
+      "publishedAt": "2026-12-07T08:25:37.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://sib-catholic.ru/7-dekabrya-svyatoy-amvrosiy-mediolanskiy-episkop-i-uchitel-tserkvi-pamyat/",
+      "title": "7 декабря. Святой Амвросий Медиоланский, епископ и Учитель Церкви. Память",
+      "summary": "Святой Амвросий, архиепископ Медиолана, выдающийся богослов, проповедник и гимнограф, один из четырех Великих Учителей Западной Церкви. Родился в аристократической семье с христианскими традициями, среди предков была мученица Сотерия.",
+      "category": "Россия",
+      "source": "Сибирская католическая газета",
+      "url": "https://sib-catholic.ru/7-dekabrya-svyatoy-amvrosiy-mediolanskiy-episkop-i-uchitel-tserkvi-pamyat/",
+      "publishedAt": "2026-12-07T01:00:13.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
     {
       "id": "https://www.ewtnnews.com/world/africa/gunmen-kill-at-least-80-mostly-christians-in-house-to-house-attacks-in-nigeria-s-plateau-state",
       "title": "Не менее 80 человек, преимущественно христиан, убиты в ходе облав в штате Плато, Нигерия",
@@ -5466,39 +5499,6 @@
       "url": "https://www.ewtnnews.com/world/europe/french-diocese-questions-hospital-plan-to-end-paid-catholic-chaplain-posts",
       "publishedAt": "2026-11-25T15:10:00.000Z",
       "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/africa/news/2026-11/ghana-cardinal-peter-poreku-dery-features-on-new-ghc2-banknote.html",
-      "title": "Гана: кардинал Питер Пореку Дери изображен на новой банкноте в 2 седи",
-      "summary": "Память покойного ганского кардинала Питера Пореку Дери, внесшего вклад в развитие Католической Церкви на севере Ганы, увековечена на новой банкноте в 2 седи, выпущенной Банком Ганы.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/africa/news/2026-11/ghana-cardinal-peter-poreku-dery-features-on-new-ghc2-banknote.html",
-      "publishedAt": "2026-11-25T15:02:00.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://cruxnow.com/obituary/2026/11/church-in-india-mourns-passing-of-beloved-archbishop/",
-      "title": "Церковь Индии скорбит по поводу кончины архиепископа, борца за мир и примирение",
-      "summary": "Кардинал Освальд Грасиас, архиепископ-эмерит Мумбаи, назвал покойного архиепископа Менампрампиля бесстрашным строителем мостов, который неустанно трудился ради мира, примирения и христианского единства.",
-      "category": "Мир",
-      "source": "Crux",
-      "url": "https://cruxnow.com/obituary/2026/11/church-in-india-mourns-passing-of-beloved-archbishop/",
-      "publishedAt": "2026-11-25T14:53:08.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-arms-race-is-an-utterly-treacherous-trap-for-humanity",
-      "title": "Папа Лев XIV: гонка вооружений — это «совершенно предательская ловушка для человечества»",
-      "summary": "Папа посвятил свою среду катехизе, в которой размышлял о мире и осуждал гонку вооружений как опасную угрозу для всего человечества.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-arms-race-is-an-utterly-treacherous-trap-for-humanity",
-      "publishedAt": "2026-11-25T14:30:00.000Z",
-      "importance": 8,
       "aiProcessed": true
     }
   ]

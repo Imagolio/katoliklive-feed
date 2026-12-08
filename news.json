@@ -1,6 +1,149 @@
 {
-  "updatedAt": "2026-12-07T22:54:49.747Z",
+  "updatedAt": "2026-12-08T10:57:31.444Z",
   "news": [
+    {
+      "id": "https://dscs.ru/archives/14939",
+      "title": "Колокольчики для рождественской елки в Анапе делают прихожане",
+      "summary": "В приходе Святого Либория и святой Ядвиги в Анапе прихожане своими руками изготавливают украшения для рождественской елки. Ольга Спиридонова сделала колокольчики из лозы, а дети на катехизисе раскрашивают их для украшения у вертепа.",
+      "category": "Россия",
+      "source": "Епархия Святого Климента в Саратове",
+      "url": "https://dscs.ru/archives/14939",
+      "publishedAt": "2026-12-08T10:18:55.000Z",
+      "importance": 3,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/italia/2026/12/08/verso-lincontro-con-leone-xiv-la-fraternita-dei-preti-alla-prova-della-vita-quotidiana/",
+      "title": "Встреча с Львом XIV: братство священников в испытании повседневной жизнью",
+      "summary": "В новых пастырских зонах епархии Брешии введена должность аниматора братства, который помогает священникам поддерживать друг друга в повседневных трудностях, таких как помощь пожилым, поддержка больных и совместное принятие решений.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/italia/2026/12/08/verso-lincontro-con-leone-xiv-la-fraternita-dei-preti-alla-prova-della-vita-quotidiana/",
+      "publishedAt": "2026-12-08T09:56:22.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/chiesa/2026/12/08/lavvento-e-il-natale-nel-pensiero-di-don-andrea-santoro/",
+      "title": "Адвент и Рождество в размышлениях дона Андреа Санторо",
+      "summary": "Для дона Андреа Санторо Адвент — это время, когда Бог стучится в дверь человека и ждет ответа, время встречи реального присутствия и ожидаемого исполнения, что отражено в его пастырских письмах, связывающих Божье присутствие с повседневной жизнью.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/chiesa/2026/12/08/lavvento-e-il-natale-nel-pensiero-di-don-andrea-santoro/",
+      "publishedAt": "2026-12-08T09:35:00.000Z",
+      "importance": 4,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/mondo/2026/12/08/israele-marzano-roma-tre-maggioranza-possibile-per-eisenkot-ma-su-gaza-e-palestinesi-non-cambia-molto/",
+      "title": "Израиль: Марцано (Рома Тре) — возможное большинство для Эйзенкота, но по Газе и палестинцам изменений мало",
+      "summary": "После получения мандата на формирование правительства Гади Эйзенкот готовится представить в Кнессете временный кабинет меньшинства, направленный на завершение эпохи Нетаньяху, однако политическая ситуация остается нестабильной, а позиция по Газе и палестинцам практически не меняется.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/mondo/2026/12/08/israele-marzano-roma-tre-maggioranza-possibile-per-eisenkot-ma-su-gaza-e-palestinesi-non-cambia-molto/",
+      "publishedAt": "2026-12-08T09:34:00.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/mondo/2026/12/08/giappone-la-presenza-dellimmacolata-di-nagasaki-dai-cristiani-nascosti-a-padre-massimiliano-kolbe/",
+      "title": "Япония: присутствие Непорочной Девы в Нагасаки — от скрытых христиан до отца Максимилиана Кольбе",
+      "summary": "Праздник Непорочного Зачатия в Японии связывает чудесное выживание первых японских христиан с миссионерской деятельностью святого Максимилиана Кольбе, который прибыл в Нагасаки в 1930 году вместе с несколькими францисканцами.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/mondo/2026/12/08/giappone-la-presenza-dellimmacolata-di-nagasaki-dai-cristiani-nascosti-a-padre-massimiliano-kolbe/",
+      "publishedAt": "2026-12-08T09:33:00.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/chiesa/2026/12/08/a-lourdes-il-legame-tra-la-festa-dellimmacolata-e-le-apparizioni-di-bernadette/",
+      "title": "В Лурде связь между праздником Непорочного Зачатия и явлениями Бернадетты",
+      "summary": "8 декабря — праздник Непорочного Зачатия, провозглашенный догматом в 1854 году Пием IX. Четыре года спустя в деревне у Пиренеев Бернадетта Субиру получила восемнадцать явлений «Прекрасной Дамы», что связывает праздник с лурдскими явлениями.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/chiesa/2026/12/08/a-lourdes-il-legame-tra-la-festa-dellimmacolata-e-le-apparizioni-di-bernadette/",
+      "publishedAt": "2026-12-08T09:32:00.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/europe/the-miracle-that-made-the-immaculate-virgin-patroness-of-spain-and-its-infantry",
+      "title": "Чудо, сделавшее Непорочную Деву покровительницей Испании и ее пехоты",
+      "summary": "В 1585 году чудо, приписываемое Непорочному Зачатию, помогло испанским войскам одержать победу в битве при Эмпеле в Голландии.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/europe/the-miracle-that-made-the-immaculate-virgin-patroness-of-spain-and-its-infantry",
+      "publishedAt": "2026-12-08T09:00:00.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/church/news/2026-12/saint-turibius-mogrovejo-gregorian-university-conference.html",
+      "title": "Святой Турибий Могровехо — пастырь с видением",
+      "summary": "Святой Турибий Могровехо защищал права коренных народов, использовал технологии своего времени для евангелизации и сочетал строгость канонического права с пастырской мудростью. В честь 300-летия канонизации прошла международная конференция в Папском Григорианском университете.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/church/news/2026-12/saint-turibius-mogrovejo-gregorian-university-conference.html",
+      "publishedAt": "2026-12-08T08:17:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://e-church.ru/news/7322/",
+      "title": "Лев XIV призвал развивать «педагогику мира» на фоне международной напряженности",
+      "summary": "Папа Лев XIV подчеркнул, что мир не должен быть лишь паузой между войнами, и призвал к развитию «педагогики мира», которая помогает обществу распознавать угрозы и предотвращать конфликты.",
+      "category": "Россия",
+      "source": "Электронная Церковь",
+      "url": "https://e-church.ru/news/7322/",
+      "publishedAt": "2026-12-08T06:33:05.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://dscs.ru/archives/14890",
+      "title": "Отмечено 2-е воскресенье Адвента и память святого Николая в российских приходах",
+      "summary": "Во второе воскресенье Адвента, совпавшее с памятью святого Николая, приходы в Тамбове, Волгограде, Самаре, Ульяновске, Уфе и Марксе провели праздничные мероприятия, включая поздравления и репетиции рождественских сценок.",
+      "category": "Россия",
+      "source": "Епархия Святого Климента в Саратове",
+      "url": "https://dscs.ru/archives/14890",
+      "publishedAt": "2026-12-08T04:17:25.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://sib-catholic.ru/8-dekabrya-neporochnoe-zachatie-presvyatoy-devyi-marii-torzhestvo/",
+      "title": "8 декабря — Торжество Непорочного Зачатия Пресвятой Девы Марии",
+      "summary": "Праздник Непорочного Зачатия Пресвятой Девы Марии, отмечаемый 8 декабря, стал обязательным для всей Церкви в начале XVIII века, а догмат был провозглашен в 1854 году. История праздника значительно глубже, чем кажется на первый взгляд.",
+      "category": "Россия",
+      "source": "Сибирская католическая газета",
+      "url": "https://sib-catholic.ru/8-dekabrya-neporochnoe-zachatie-presvyatoy-devyi-marii-torzhestvo/",
+      "publishedAt": "2026-12-08T01:00:29.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/asia-pacific/bishop-pleads-for-end-to-revenge-after-deadly-riots-in-indonesia-s-papua",
+      "title": "Епископ призывает прекратить месть после смертельных беспорядков в Папуа, Индонезия",
+      "summary": "Приходы открывают двери для семей-беженцев, а церковные лидеры в преимущественно христианском регионе Папуа требуют независимого расследования и предупреждают о риске этнических расправ.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/asia-pacific/bishop-pleads-for-end-to-revenge-after-deadly-riots-in-indonesia-s-papua",
+      "publishedAt": "2026-12-07T23:42:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/us/new-focus-president-jonathan-reyes-calls-cultural-moment-pivotal-as-young-people-convert",
+      "title": "Новый президент FOCUS берется за современные задачи евангелизации",
+      "summary": "Джонатан Рейес заявил, что если больше людей будет готово делиться верой, «мы увидим нечто удивительное».",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/us/new-focus-president-jonathan-reyes-calls-cultural-moment-pivotal-as-young-people-convert",
+      "publishedAt": "2026-12-07T23:02:00.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
     {
       "id": "https://www.ewtnnews.com/vatican/christmas-season-begins-with-child-cancer-patients-at-the-vatican",
       "title": "Дети с онкологическими заболеваниями зажгли рождественскую елку в Ватикане",
@@ -509,12 +652,14 @@
     },
     {
       "id": "https://www.agensir.it/italia/2026/12/07/scuola-cattolica-kaladich-fidae-impegnati-a-custodire-ogni-persona-ricostruire-legami-e-generare-speranza/",
-      "title": "Scuola cattolica. Kaladich (Fidae): “Impegnati a custodire ogni persona, ricostruire legami e generare speranza”",
-      "summary": "Custodire, ricostruire, generare per educare l’umano nell’era dell’intelligenza artificiale: sono le parole chiave nel cui solco si è svolto a Roma, dal 3 al 5 dicembre, il convegno nazionale della Fidae, la Federazione istituti di attività educative, a conclusione delle celebrazioni per i suoi 80 anni. Alla presidente della Fidae, Virginia Kaladich, chiediamo un bilancio […] The post Scuola cattolica. Kaladich (Fidae): “Impegnati a custodire ogni persona, ricostruire legami e generare speranza”",
+      "title": "Католическая школа. Каладич (Fidae): «Стремимся заботиться о каждом, восстанавливать связи и вселять надежду»",
+      "summary": "В Риме с 3 по 5 декабря прошла национальная конференция Fidae, посвященная воспитанию человека в эпоху искусственного интеллекта. Президент Fidae Вирджиния Каладич подвела итоги и выделила ключевые задачи.",
       "category": "Мир",
       "source": "Agenzia SIR",
       "url": "https://www.agensir.it/italia/2026/12/07/scuola-cattolica-kaladich-fidae-impegnati-a-custodire-ogni-persona-ricostruire-legami-e-generare-speranza/",
-      "publishedAt": "2026-12-07T10:40:00.000Z"
+      "publishedAt": "2026-12-07T10:40:00.000Z",
+      "importance": 5,
+      "aiProcessed": true
     },
     {
       "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-to-students-and-seminarians-make-time-for-christ-in-prayer.html",
@@ -551,12 +696,14 @@
     },
     {
       "id": "https://www.agensir.it/mondo/2026/12/07/eseguita-la-prima-fucilazione-in-texas-dal-1945-vaillancourt-murphy-usa-nessuno-puo-essere-privato-della-speranza-di-cambiare/",
-      "title": "Eseguita la prima fucilazione in Texas dal 1945. Vaillancourt Murphy (Usa): “Nessuno può essere privato della speranza di cambiare”",
-      "summary": "Ucciso con un plotone di esecuzione a Fort Hood, in Texas. Seduto legato ad una sedia, imbavagliato e con un segno sul petto per prendere la mira. 9 minuti in tutto. È stata la prima compiuta da militari dal 1961 e la prima tramite fucilazione dalla Seconda Guerra Mondiale. E’ l’ultima esecuzione della pena capitale […] The post Eseguita la prima fucilazione in Texas dal 1945. Vaillancourt Murphy (Usa): “Nessuno può essere privato della speranza di cambiare” first appeared on AgenSIR .",
+      "title": "В Техасе впервые с 1945 года проведена расстрельная казнь. Вайянкур Мерфи (США): «Никто не должен терять надежду на перемены»",
+      "summary": "В Форт-Худе, Техас, была проведена казнь расстрельным взводом — первая с 1961 года и первая с Второй мировой войны. Процесс занял 9 минут. Это последняя казнь в США на данный момент.",
       "category": "Мир",
       "source": "Agenzia SIR",
       "url": "https://www.agensir.it/mondo/2026/12/07/eseguita-la-prima-fucilazione-in-texas-dal-1945-vaillancourt-murphy-usa-nessuno-puo-essere-privato-della-speranza-di-cambiare/",
-      "publishedAt": "2026-12-07T08:30:33.000Z"
+      "publishedAt": "2026-12-07T08:30:33.000Z",
+      "importance": 7,
+      "aiProcessed": true
     },
     {
       "id": "https://www.agensir.it/mondo/2026/12/07/migranti-paura-al-confine-tra-usa-e-messico-mons-seitz-il-papa-chiede-ai-vescovi-di-esporsi/",
@@ -5352,149 +5499,6 @@
       "url": "https://www.agensir.it/chiesa/2026/11/27/medaglia-miracolosa-la-devozione-che-conquisto-il-mondo/",
       "publishedAt": "2026-11-27T09:19:00.000Z",
       "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/chiesa/2026/11/27/mons-ricchiuti-pax-christi-la-pace-non-sia-una-parola-vuota/",
-      "title": "Монсеньор Риккьюти (Pax Christi): «Мир не должен быть пустым словом»",
-      "summary": "Монсеньор Джованни Риккьюти, архиепископ-эмерит и президент Pax Christi, призывает к настоящему миру как к жизненному выбору, а не пустой формуле. Он говорит о необходимости конкретных действий на фоне войны и трагедии в Газе.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/chiesa/2026/11/27/mons-ricchiuti-pax-christi-la-pace-non-sia-una-parola-vuota/",
-      "publishedAt": "2026-11-27T08:58:20.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/italia/2026/11/27/appelli-del-papa-per-la-pace-e-il-disarmo-vignarca-la-sua-voce-e-importante-non-generica-e-per-nulla-isolata/",
-      "title": "Призывы Папы к миру и разоружению: Франческо Виньярка отмечает важность его голоса",
-      "summary": "Франческо Виньярка, координатор кампаний Итальянской сети за мир и разоружение, подчеркивает, что слова Папы важны, так как побуждают к действиям и не являются изолированными. В разных диоцезах и приходах проходят инициативы в поддержку мира.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/italia/2026/11/27/appelli-del-papa-per-la-pace-e-il-disarmo-vignarca-la-sua-voce-e-importante-non-generica-e-per-nulla-isolata/",
-      "publishedAt": "2026-11-27T08:58:10.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/africa/news/2026-11/kenya-spiritans-to-discuss-migrants-rights-and-interfaith-dial.html",
-      "title": "Кения: спиританцы обсудят права мигрантов и межрелигиозный диалог",
-      "summary": "Лидеры спиританцев из разных провинций Африки и соседних островов собираются на ассамблею с 26 ноября по 3 декабря в Найроби для обсуждения прав мигрантов и межрелигиозного диалога.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/africa/news/2026-11/kenya-spiritans-to-discuss-migrants-rights-and-interfaith-dial.html",
-      "publishedAt": "2026-11-27T08:21:00.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-the-gospel-is-not-a-mere-social-or-welfare-program",
-      "title": "Папа Лев: Евангелие — не просто социальная или благотворительная программа",
-      "summary": "Обращаясь к Дикастерии по содействию целостному человеческому развитию, Папа предостерег от чистого активизма и игнорирования страданий, призвав Церковь отвергнуть «алгоритмическую эффективность» и строить любовь.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-the-gospel-is-not-a-mere-social-or-welfare-program",
-      "publishedAt": "2026-11-26T20:00:00.000Z",
-      "importance": 8,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/territori/2026/11/26/milano-se-labete-di-natale-diventa-albero-del-dono/",
-      "title": "Милан: рождественская ель стала «Деревом дара»",
-      "summary": "В Милане обсуждают название 26-метровой ели из Трентино, установленной на площади Дуомо перед собором к рождественским праздникам — «Дерево дара» или «Рождественская ель».",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/territori/2026/11/26/milano-se-labete-di-natale-diventa-albero-del-dono/",
-      "publishedAt": "2026-11-26T19:24:00.000Z",
-      "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/the-3-documents-on-evangelization-featured-in-pope-francis-diary",
-      "title": "Три документа об евангелизации в дневнике Папы Франциска",
-      "summary": "В недавно опубликованном «Личном дневнике Папы Франциска» отмечается, что три церковных документа оказали глубокое влияние на покойного понтифика.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/the-3-documents-on-evangelization-featured-in-pope-francis-diary",
-      "publishedAt": "2026-11-26T19:00:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-to-consecrated-men-and-women-build-unity-by-loving-the-fragile-and-difficult",
-      "title": "Папа к посвященным: Стройте единство, любя «хрупких и трудных»",
-      "summary": "Папа Лев XIV встретился с участниками совместной Ассамблеи Союза Верховных Настоятелей (USG) и Международного Союза Верховных Настоятелей (UISG), призывая к единству через любовь к уязвимым.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-to-consecrated-men-and-women-build-unity-by-loving-the-fragile-and-difficult",
-      "publishedAt": "2026-11-26T18:00:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/vatican-city/news/2026-11/cardinal-parolin-bread-must-not-become-a-hostage-to-war.html",
-      "title": "Кардинал Паролин: Хлеб не должен становиться заложником войны",
-      "summary": "Кардинал Пьетро Паролин отслужил Мессу в базилике Святого Иоанна Латеранского в Риме в память жертв Голодомора — трагического голода 1932–1933 годов в Украине.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-11/cardinal-parolin-bread-must-not-become-a-hostage-to-war.html",
-      "publishedAt": "2026-11-26T17:32:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/vatican-city/news/2026-11/motu-proprio-prison-pastoral-ministry-archbishop-buenos-aires.html",
-      "title": "Архиепископ Буэнос-Айреса: Присутствие Церкви в тюрьмах — пророческое",
-      "summary": "Архиепископ Хорхе Гарсия Куэрва рассказал СМИ Ватикана о начале новой миссии координатора пастырской службы тюремного служения, учрежденной Папой Львом XIV 25 ноября.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-11/motu-proprio-prison-pastoral-ministry-archbishop-buenos-aires.html",
-      "publishedAt": "2026-11-26T17:04:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-dialogue-between-religions-can-help-disarm-hearts-and-nations",
-      "title": "Папа Лев XIV: Диалог между религиями может помочь разоружить сердца и народы",
-      "summary": "Папа Римский провел частную аудиенцию с членами Дикастерии по межрелигиозному диалогу, подчеркнув важность диалога для мира и взаимопонимания между народами.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-dialogue-between-religions-can-help-disarm-hearts-and-nations",
-      "publishedAt": "2026-11-26T17:00:00.000Z",
-      "importance": 8,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/diocesi/2026/11/26/i-settimanali-diocesani-una-voce-libera-dentro-la-vita-delle-comunita/",
-      "title": "Епархиальные еженедельники — свободный голос в жизни общин",
-      "summary": "Епархиальные газеты близко знакомы с жизнью общин, отражают их ожидания и трудности, наблюдают перемены и стремятся глубоко интерпретировать реальность, не ограничиваясь поверхностным взглядом.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/diocesi/2026/11/26/i-settimanali-diocesani-una-voce-libera-dentro-la-vita-delle-comunita/",
-      "publishedAt": "2026-11-26T17:00:00.000Z",
-      "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/vatican-city/news/2026-11/ukraine-tree-planted-vatican-gardens-viburnum-diplomacy-holy-see.html",
-      "title": "Ватикан: в Садах Ватикана посажено и освящено украинское дерево",
-      "summary": "26 ноября в присутствии кардинала Пьетро Паролина было освящено дерево — символ украинской культуры и идентичности. Кардинал подтвердил приверженность ватиканской дипломатии справедливому и прочному миру.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-11/ukraine-tree-planted-vatican-gardens-viburnum-diplomacy-holy-see.html",
-      "publishedAt": "2026-11-26T16:30:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/vatican-city/news/2026-11/cardinal-parolin-academic-year-pontifical-lateran-university.html",
-      "title": "Кардинал Паролин: университеты должны помогать человечеству справляться с современными вызовами",
-      "summary": "Открывая учебный год в Папском Латеранском университете, кардинал Паролин отметил важность роли университетов в осмыслении вызовов ИИ, глобального неравенства и логики доминирования, а также в защите человеческого достоинства и построении культуры мира.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-11/cardinal-parolin-academic-year-pontifical-lateran-university.html",
-      "publishedAt": "2026-11-26T16:25:00.000Z",
-      "importance": 7,
       "aiProcessed": true
     }
   ]

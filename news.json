@@ -1,6 +1,138 @@
 {
-  "updatedAt": "2026-12-08T23:35:21.058Z",
+  "updatedAt": "2026-12-09T11:27:40.599Z",
   "news": [
+    {
+      "id": "https://www.vaticannews.va/en/church/news/2026-12/evangelium-vitae-foundation-defense-life-sisters-project-dignity.html",
+      "title": "Фонд Evangelium Vitae защищает жизнь и достоинство человека",
+      "summary": "Во Вроцлаве, Польша, развивается проект фонда Evangelium Vitae, основанный сестрой Евой в 2006 году, направленный на защиту жизни и достоинства человека в ответ на призыв Иоанна Павла II.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/church/news/2026-12/evangelium-vitae-foundation-defense-life-sisters-project-dignity.html",
+      "publishedAt": "2026-12-09T10:59:00.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/09/261209a.html",
+      "title": "Аудитория Папы с делегацией Международного института унификации частного права (Unidroit)",
+      "summary": "Папа Лев XIV принял делегацию Unidroit в Апостольском дворце, подчеркнув важность сотрудничества в области унификации частного права и напомнив о духовном значении близости к гробу апостола Петра.",
+      "category": "Ватикан",
+      "source": "Пресс-служба Святого Престола",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/09/261209a.html",
+      "publishedAt": "2026-12-09T10:50:37.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/americas/meet-the-franciscan-friar-who-baptized-st-juan-diego",
+      "title": "Францисканский монах, который крестил святого Хуана Диего",
+      "summary": "Многие знают историю святого Хуана Диего, но мало кто знаком с францисканским миссионером, который его крестил.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/americas/meet-the-franciscan-friar-who-baptized-st-juan-diego",
+      "publishedAt": "2026-12-09T10:00:00.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/chiesa/2026/12/09/leone-xiv-il-vescovo-deve-avvicinare-chi-e-lontano/",
+      "title": "Лев XIV: «Епископ должен приближать тех, кто далек»",
+      "summary": "Папа Лев XIV подчеркнул, что епископ не ограничен своей епархией, которую должен любить как супруг, но должен с заботой служить всей Вселенской Церкви в полном единстве веры.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/chiesa/2026/12/09/leone-xiv-il-vescovo-deve-avvicinare-chi-e-lontano/",
+      "publishedAt": "2026-12-09T09:58:20.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://cathmos.ru/v-moskve-otmetili-prestolnyj-prazdnik-arhieparhii-bozhiej-materi/",
+      "title": "В Москве отметили престольный праздник Архиепархии Божией Матери",
+      "summary": "В Москве прошло торжественное празднование престольного праздника Архиепархии Божией Матери, собравшее верующих и духовенство для молитвы и торжественных богослужений.",
+      "category": "Россия",
+      "source": "Архиепархия Божией Матери в Москве",
+      "url": "https://cathmos.ru/v-moskve-otmetili-prestolnyj-prazdnik-arhieparhii-bozhiej-materi/",
+      "publishedAt": "2026-12-09T09:55:34.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/chiesa/2026/12/09/telescopio-roman-allargare-sguardo-oltre-recinto/",
+      "title": "Телескоп Роман: расширение взгляда за пределы привычного",
+      "summary": "Космический телескоп Нэнси Грейс Роман, запущенный в 2026 году, продолжает дело телескопа Хаббл, помогая видеть дальше и учиться смотреть по-новому.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/chiesa/2026/12/09/telescopio-roman-allargare-sguardo-oltre-recinto/",
+      "publishedAt": "2026-12-09T09:36:10.000Z",
+      "importance": 4,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/europa/2026/12/09/von-der-leyen-la-casa-e-un-diritto-non-un-privilegio-iniziativa-ue-per-mobilitare-investimenti/",
+      "title": "Фон дер Ляйен: «Жилье — это право, а не привилегия». Инициатива ЕС по привлечению инвестиций",
+      "summary": "Председатель Еврокомиссии заявила, что жилье должно служить людям, и новая платформа ЕС поможет увеличить и направить инвестиции в более доступное и энергоэффективное жилье.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/europa/2026/12/09/von-der-leyen-la-casa-e-un-diritto-non-un-privilegio-iniziativa-ue-per-mobilitare-investimenti/",
+      "publishedAt": "2026-12-09T09:36:00.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-general-audience-bishops-second-vatican-council-ministry.html",
+      "title": "Папа на аудиенции: миссия епископа — служить верным и заблудшим",
+      "summary": "На общей аудиенции Папа Лев XIV продолжил катехизу о Втором Ватиканском соборе, выделив роль епископов как служителей Церкви, поддерживающих верующих и стремящихся вернуть заблудших.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-general-audience-bishops-second-vatican-council-ministry.html",
+      "publishedAt": "2026-12-09T09:30:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/us/blessed-fulton-j-sheen-s-first-feast-day-to-be-observed-in-peoria-diocese-on-dec-9",
+      "title": "Первый праздник блаженного Фултона Дж. Шина в епархии Пеории 9 декабря",
+      "summary": "Папа Лев XIV беатифицировал Шина, первого епископа, родившегося в США, в сентябре. Его первый праздник в Пеории состоится 9 декабря.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/us/blessed-fulton-j-sheen-s-first-feast-day-to-be-observed-in-peoria-diocese-on-dec-9",
+      "publishedAt": "2026-12-09T09:00:00.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-unidroit-private-law-institute-audience.html",
+      "title": "Папа юристам: справедливость должна регулировать отношения между людьми",
+      "summary": "Во время встречи с международной ассоциацией юристов Папа Лев XIV подчеркнул значение естественного права и необходимость справедливости в регулировании частных отношений между людьми.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-unidroit-private-law-institute-audience.html",
+      "publishedAt": "2026-12-09T08:40:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/territori/2026/12/09/una-presenza-che-interroga/",
+      "title": "Присутствие, вызывающее вопросы: деятельность Церкви саентологии в Виченце",
+      "summary": "В Виченце заметна деятельность Церкви саентологии и ее «Добровольных служителей», которые проводят акции против наркотиков у школ и участвуют в экологических мероприятиях, вызывая общественный интерес и вопросы.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/territori/2026/12/09/una-presenza-che-interroga/",
+      "publishedAt": "2026-12-09T00:35:25.000Z",
+      "importance": 4,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/italia/2026/12/09/il-natale-degli-uomini/",
+      "title": "Рождество людей в условиях мировых конфликтов",
+      "summary": "Рождество 2026 года наступает на фоне продолжающихся войн и глобальной напряженности. Несмотря на традиции, мир остается неспокойным, что отражает сложную историческую реальность.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/italia/2026/12/09/il-natale-degli-uomini/",
+      "publishedAt": "2026-12-08T23:56:28.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
     {
       "id": "https://www.ewtnnews.com/world/us/state-department-condemns-advent-slaughter-of-over-130-nigerian-christians",
       "title": "Госдепартамент США осуждает резню более 130 нигерийских христиан",
@@ -5366,138 +5498,6 @@
       "source": "Agenzia SIR",
       "url": "https://www.agensir.it/mondo/2026/11/28/siria-mons-jallouf-vicario-i-cristiani-siriani-vogliono-contribuire-alla-rinascita-del-paese/",
       "publishedAt": "2026-11-28T07:43:46.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/mondo/2026/11/28/attacco-ucraino-in-libia-melcangi-ispi-un-messaggio-a-mosca-e-alleuropa-il-mediterraneo-rischia-di-diventare-un-nuovo-fronte/",
-      "title": "Украинская атака в Ливии: послание Москве и Европе, предупреждение о новом фронте в Средиземноморье",
-      "summary": "Атака украинских морских дронов на российскую корвету в порту Бенгази возвращает Средиземное море в центр международных геополитических напряжений. Эксперт Мельканьи предупреждает о риске превращения региона в новый военный фронт.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/mondo/2026/11/28/attacco-ucraino-in-libia-melcangi-ispi-un-messaggio-a-mosca-e-alleuropa-il-mediterraneo-rischia-di-diventare-un-nuovo-fronte/",
-      "publishedAt": "2026-11-28T07:39:03.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://sib-catholic.ru/muzyika-i-vera-chto-slushat-vo-vremya-adventa/",
-      "title": "Музыка и вера: что слушать во время Адвента?",
-      "summary": "Австрийский теолог и музыкант Ян-Хайнер Тюк рассматривает музыку как способ выражения «невыразимого» и «тайны священного». По его словам, музыка всегда была центральной в религиозном опыте и понятна каждому, кто умеет слушать.",
-      "category": "Россия",
-      "source": "Сибирская католическая газета",
-      "url": "https://sib-catholic.ru/muzyika-i-vera-chto-slushat-vo-vremya-adventa/",
-      "publishedAt": "2026-11-28T04:22:04.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://sib-catholic.ru/o-nastupayushhem-vremeni-adventa-i-nachale-novogo-liturgicheskogo-goda/",
-      "title": "О наступающем времени Адвента и начале нового литургического года",
-      "summary": "Слово «адвент» в древности означало визит важного лица. Для христиан это время ожидания Пришествия Иисуса Христа, истинного Господа и Царя. Адвент символизирует подготовку к приходу Сына Божия и начало нового литургического года.",
-      "category": "Россия",
-      "source": "Сибирская католическая газета",
-      "url": "https://sib-catholic.ru/o-nastupayushhem-vremeni-adventa-i-nachale-novogo-liturgicheskogo-goda/",
-      "publishedAt": "2026-11-28T04:20:38.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://sib-catholic.ru/advent-ozhidanie-i-nadezhda/",
-      "title": "Детям об Адвенте: к нам пришло время ожидания и надежды",
-      "summary": "Адвент начинается 29 ноября и заканчивается 24 декабря. Его символ — фиолетовый цвет, означающий царственность. Важным образом дух Адвента выражен в притче о девах, ожидающих Жениха, что символизирует надежду и подготовку к Рождеству.",
-      "category": "Россия",
-      "source": "Сибирская католическая газета",
-      "url": "https://sib-catholic.ru/advent-ozhidanie-i-nadezhda/",
-      "publishedAt": "2026-11-28T04:15:51.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/americas/catholic-hospitals-in-canada-can-be-allowed-to-refuse-assisted-suicide-high-court-rules",
-      "title": "Верховный суд Канады разрешил католическим больницам отказывать в помощи при эвтаназии",
-      "summary": "Правительственная политика, позволяющая религиозным организациям действовать в соответствии с их убеждениями, не считается государственной поддержкой этих убеждений, постановил суд.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/americas/catholic-hospitals-in-canada-can-be-allowed-to-refuse-assisted-suicide-high-court-rules",
-      "publishedAt": "2026-11-27T21:01:27.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-chooses-theme-of-human-fragility-for-lent-2027",
-      "title": "Папа Лев XIV выбрал тему хрупкости человека для Великого поста 2027 года",
-      "summary": "Послание на Великий пост 2027 года основано на 2-м послании к Коринфянам 12:9 и энциклике Magnifica Humanitas, подчеркивая силу Божьей благодати в слабости.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-chooses-theme-of-human-fragility-for-lent-2027",
-      "publishedAt": "2026-11-27T19:29:16.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://e-church.ru/news/7276/",
-      "title": "Ватикан опубликовал «Личный дневник Папы Франциска»",
-      "summary": "Ватикан издал дневник Папы Франциска, в котором он делится своим мистическим опытом, духовным кризисом 2021–2022 годов и поиском внутреннего мира.",
-      "category": "Ватикан",
-      "source": "Электронная Церковь",
-      "url": "https://e-church.ru/news/7276/",
-      "publishedAt": "2026-11-27T19:17:08.000Z",
-      "importance": 8,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/pope-leo-says-sports-can-help-young-people-overcome-isolation",
-      "title": "Папа Лев: спорт помогает молодежи преодолевать изоляцию через физическую активность",
-      "summary": "Папа отметил, что спорт отвлекает молодежь от экранов и способствует развитию личных отношений, физическим усилиям и командной работе.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/pope-leo-says-sports-can-help-young-people-overcome-isolation",
-      "publishedAt": "2026-11-27T18:00:00.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-faith-must-become-charity",
-      "title": "Папа Лев XIV в римском храме: «Вера должна стать милосердием»",
-      "summary": "Во время мессы Папа призвал общину служить тем, кто часто остается незамеченным — бедным, пожилым и иностранным рабочим.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-faith-must-become-charity",
-      "publishedAt": "2026-11-27T17:07:09.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-homily-parish-rome-advent-visit.html",
-      "title": "Папа Лев призывает христиан отвечать на кризисы верой и милосердием",
-      "summary": "Во время визита в приход Санта-Андреа делле Фратте в Риме, первого из пяти перед Рождеством, Папа размышляет о свадьбе в Кане и призывает уделять больше внимания бедным, иностранцам и рабочим.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-leo-homily-parish-rome-advent-visit.html",
-      "publishedAt": "2026-11-27T17:02:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/catholic-alliance-criticizes-breakdown-of-cop31-climate-talks",
-      "title": "Католический альянс критикует провал климатических переговоров COP31",
-      "summary": "CIDSE назвал срыв саммита шагом назад; в Австралии католическая компания будет управлять 14 частными больницами; корреспондент EWTN в Индии получил медиа-премию — обзор мировых новостей Католической Церкви.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/catholic-alliance-criticizes-breakdown-of-cop31-climate-talks",
-      "publishedAt": "2026-11-27T17:00:00.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/middle-east/catholic-alliance-criticizes-breakdown-of-cop31-climate-talks",
-      "title": "Католический альянс критикует срыв переговоров по климату на COP31",
-      "summary": "Развал саммита COP31 назван «шагом назад» по мнению CIDSE. В новости также о католической компании, управляющей 14 частными больницами в Австралии, и награде корреспонденту EWTN в Индии.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/middle-east/catholic-alliance-criticizes-breakdown-of-cop31-climate-talks",
-      "publishedAt": "2026-11-27T17:00:00.000Z",
       "importance": 6,
       "aiProcessed": true
     }

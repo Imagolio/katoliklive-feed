@@ -1,6 +1,72 @@
 {
-  "updatedAt": "2026-12-10T18:16:42.713Z",
+  "updatedAt": "2026-12-11T09:17:44.591Z",
   "news": [
+    {
+      "id": "https://www.agensir.it/chiesa/2026/12/11/maria-sacerdoti-cinque-modi-di-stare-croce-cenacolo/",
+      "title": "Мария и священники: пять способов пребывания от Креста до Тайной вечери",
+      "summary": "В христианской вере глаголы отражают внутреннее состояние души и отношение к Богу. Рассматривая образ Марии из Назарета, раскрываются пять способов духовного пребывания, от Креста до Тайной вечери.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/chiesa/2026/12/11/maria-sacerdoti-cinque-modi-di-stare-croce-cenacolo/",
+      "publishedAt": "2026-12-11T08:50:52.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/italia/2026/12/11/sacerdoti-leone-xiv-carezza-parola-che-incoraggia/",
+      "title": "Священники у Папы Льва XIV: поддержка и ободрение",
+      "summary": "Перед встречей итальянских священников с Папой Львом XIV ожидается не только слово, но и глубокая духовная поддержка, выраженная в простом и искреннем общении.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/italia/2026/12/11/sacerdoti-leone-xiv-carezza-parola-che-incoraggia/",
+      "publishedAt": "2026-12-11T08:45:23.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/us/college-of-st-joseph-the-worker-restructures-amid-financial-concerns",
+      "title": "Колледж Святого Иосифа Трудящегося реструктурируется из-за финансовых трудностей",
+      "summary": "Профессиональное учебное заведение в Стюбенвилле сокращает штат сотрудников, чтобы справиться с непосильными операционными расходами.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/us/college-of-st-joseph-the-worker-restructures-amid-financial-concerns",
+      "publishedAt": "2026-12-10T22:55:00.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/us/christian-organization-can-display-nativity-at-connecticut-capitol-after-pushing-policy-change",
+      "title": "Христианская организация получила право устанавливать рождественский вертеп в Капитолии Коннектикута",
+      "summary": "После угрозы судебного иска была изменена политика, обеспечивающая равное отношение к христианским и светским организациям при размещении рождественских инсталляций.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/us/christian-organization-can-display-nativity-at-connecticut-capitol-after-pushing-policy-change",
+      "publishedAt": "2026-12-10T22:24:27.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/europe/irish-bishops-support-three-day-waiting-period-before-an-abortion-lives-have-been-saved",
+      "title": "Епископы Ирландии поддерживают трехдневный период ожидания перед абортом: «Жизни были спасены»",
+      "summary": "Ирландские епископы выступили против отмены трехдневного периода раздумий перед абортом, отметив, что эта мера помогла многим женщинам принять решение отказаться от прерывания беременности.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/europe/irish-bishops-support-three-day-waiting-period-before-an-abortion-lives-have-been-saved",
+      "publishedAt": "2026-12-10T20:15:17.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/middle-east/holy-family-hospital-in-bethlehem-marks-anniversary-with-new-wing-story-of-cross-border-miracle",
+      "title": "Больница Святого Семейства в Вифлееме отмечает юбилей новым корпусом и историей трансграничного «чуда»",
+      "summary": "Больница, где рождается почти 70% детей региона и которая является вторым по величине работодателем в Вифлееме, отметила годовщину открытия расширением и рассказом о необычном событии, связавшем разные стороны конфликта.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/middle-east/holy-family-hospital-in-bethlehem-marks-anniversary-with-new-wing-story-of-cross-border-miracle",
+      "publishedAt": "2026-12-10T18:32:00.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
     {
       "id": "https://www.ewtnnews.com/vatican/cardinal-parolin-urges-europe-to-remain-faithful-to-its-principles-amid-political-change",
       "title": "Кардинал Паролин призвал Европу сохранять верность своим принципам на фоне политических изменений",
@@ -21,6 +87,17 @@
       "url": "https://www.ewtnnews.com/world/us/religious-liberty-commission-extended-for-another-year",
       "publishedAt": "2026-12-10T17:41:00.000Z",
       "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-warns-jurists-against-relativism-subordinating-truth-to-consensus",
+      "title": "Папа Лев предупреждает юристов о релятивизме и подчинении истины консенсусу",
+      "summary": "Папа Римский встретился с членами Итальянского союза католических юристов и призвал их не поддаваться релятивизму и не ставить истину ниже общественного согласия.",
+      "category": "Ватикан",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-warns-jurists-against-relativism-subordinating-truth-to-consensus",
+      "publishedAt": "2026-12-10T17:15:00.000Z",
+      "importance": 8,
       "aiProcessed": true
     },
     {
@@ -5421,83 +5498,6 @@
       "source": "Agenzia SIR",
       "url": "https://www.agensir.it/mondo/2026/11/30/terra-santa-al-via-lavvento-a-betlemme-cristiani-e-musulmani-preparano-insieme-il-natale-nelle-scuole-della-custodia/",
       "publishedAt": "2026-11-30T14:56:52.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/pentecostal-leaders-meet-pope-leo-xiv-ahead-of-christian-jubilee-of-2033",
-      "title": "Папа Лев XIV встретился с лидерами пятидесятников перед Христианским юбилеем 2033 года",
-      "summary": "28 ноября Папа провел встречу с руководством Всемирного пятидесятнического братства, обсудив подготовку к предстоящему юбилею 2033 года.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/pentecostal-leaders-meet-pope-leo-xiv-ahead-of-christian-jubilee-of-2033",
-      "publishedAt": "2026-11-30T14:22:04.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/chiesa/2026/11/30/poverta-nel-lazio-chi-lavora-ma-non-arriva-a-fine-mese-e-chi-riparte-grazie-alla-caritas/",
-      "title": "Бедность в Лацио: работающие, не дотягивающие до конца месяца, и те, кто восстанавливается с помощью Каритас",
-      "summary": "В Лацио есть люди, которые работают, но не могут наполнить холодильник, те, кто после долгих лет труда остался без ничего, и те, кто ежедневно борется с временной работой и надеждой на жилье, поддерживаемые Каритас.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/chiesa/2026/11/30/poverta-nel-lazio-chi-lavora-ma-non-arriva-a-fine-mese-e-chi-riparte-grazie-alla-caritas/",
-      "publishedAt": "2026-11-30T14:19:33.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/11/30/261130f.html",
-      "title": "Аудитория Папы Льва XIV с участниками Пленарного заседания Папского комитета по международным евхаристическим конгрессам",
-      "summary": "Папа принял участников Пленарного заседания Папского комитета, проходящего в Риме с 29 ноября по 3 декабря 2026 года, и обратился к ним с приветственным словом.",
-      "category": "Ватикан",
-      "source": "Пресс-служба Святого Престола",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/11/30/261130f.html",
-      "publishedAt": "2026-11-30T14:08:42.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/church/news/2026-11/cardinal-krajewski-peace-pope-poland.html",
-      "title": "Кардинал Крайевски приглашает молодежь на встречу в Тезе для провозглашения мира",
-      "summary": "Перед Европейской молодежной встречей в Тезе в польском городе Лодзь кардинал Конрад Крайевски призывает молодых людей заявить о своем стремлении к миру в мире.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/church/news/2026-11/cardinal-krajewski-peace-pope-poland.html",
-      "publishedAt": "2026-11-30T13:15:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/vatican-city/news/2026-11/editorial-tornielli-five-hidden-gems-pope-francis-diary.html",
-      "title": "Пять скрытых жемчужин в личном дневнике Папы Франциска",
-      "summary": "Редактор отмечает, что первые отзывы о «Личном дневнике Папы Франциска» касались дьявола, но суть книги, подготовленной кардиналом Виктором Мануэлем Фернандесом, — история души, полностью доверившейся Богу.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-11/editorial-tornielli-five-hidden-gems-pope-francis-diary.html",
-      "publishedAt": "2026-11-30T13:00:00.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/11/30/leo-xiv-looks-to-augustine-for-interreligious-dialogue/",
-      "title": "Папа Лев XIV обращается к Августину в вопросах межрелигиозного диалога",
-      "summary": "28 ноября Папа Лев XIV принял участников семинара об Августине и межрелигиозном диалоге в Клементианском зале Ватикана. Он говорил как бывший приор ордена святого Августина, подчеркивая важность традиции и личного опыта в обсуждении темы.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/11/30/leo-xiv-looks-to-augustine-for-interreligious-dialogue/",
-      "publishedAt": "2026-11-30T12:58:20.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/11/30/6-places-plus-one-to-visit-blessed-seelos/",
-      "title": "Шесть мест (и одно дополнительное) для паломничества к блаженному Сеелосу",
-      "summary": "Блаженный Франц Ксаверий Сеелос (1819–1867) — немецкий редемпторист, известный своей добротой и служением бедным в США. Родился в Баварии, прибыл в Америку в 1843 году и работал среди немецкоязычных иммигрантов, служил вместе со святым Иоанном Нойманом.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/11/30/6-places-plus-one-to-visit-blessed-seelos/",
-      "publishedAt": "2026-11-30T12:54:43.000Z",
       "importance": 5,
       "aiProcessed": true
     }

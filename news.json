@@ -1,6 +1,160 @@
 {
-  "updatedAt": "2026-12-12T22:14:33.098Z",
+  "updatedAt": "2026-12-13T13:30:13.922Z",
   "news": [
+    {
+      "id": "https://cruxnow.com/vatican/2026/12/leo-xiv-to-create-7-new-cardinals-in-feb-2027/",
+      "title": "Папа Лев XIV назначит семь новых кардиналов в феврале 2027 года",
+      "summary": "Папа Лев XIV объявил о создании семи новых кардиналов в феврале 2027 года. После этого число кардиналов-избирателей достигнет 122, но лишь на короткое время.",
+      "category": "Ватикан",
+      "source": "Crux",
+      "url": "https://cruxnow.com/vatican/2026/12/leo-xiv-to-create-7-new-cardinals-in-feb-2027/",
+      "publishedAt": "2026-12-13T13:11:40.000Z",
+      "importance": 8,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/vatican/archbishop-ronald-hicks-to-be-created-a-cardinal-pope-leo-xiv-announces",
+      "title": "Папа Лев XIV объявил о назначении архиепископа Рональда Хикса из Нью-Йорка кардиналом",
+      "summary": "13 декабря Папа Лев XIV назвал первых семерых кардиналов своего понтификата, в числе которых архиепископ Нью-Йорка Рональд Хикс.",
+      "category": "Ватикан",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/vatican/archbishop-ronald-hicks-to-be-created-a-cardinal-pope-leo-xiv-announces",
+      "publishedAt": "2026-12-13T13:06:56.000Z",
+      "importance": 8,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/vatican/vatican-warns-eight-latin-american-episcopal-conferences-about-liturgical-abuses",
+      "title": "Ватикан дал рекомендации восьми епископским конференциям Латинской Америки по литургическим злоупотреблениям",
+      "summary": "Ватикан обратил внимание на необходимость правильного проведения таинств, формирования верных и избегания синкретизма, индивидуализма и упрощения литургии в восьми епископских конференциях Латинской Америки.",
+      "category": "Ватикан",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/vatican/vatican-warns-eight-latin-american-episcopal-conferences-about-liturgical-abuses",
+      "publishedAt": "2026-12-13T12:30:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://sib-catholic.ru/hristianskaya-radost-dar-bozhiy-slovo-papyi-pered-molitvoy-angelus-13-dekabrya-2026-g-vatikan-ploshhad-sv-petra-foto/",
+      "title": "Папа Лев XIV о христианской радости в молитве Angelus 13 декабря 2026 года на площади Святого Петра",
+      "summary": "В третье воскресенье Адвента, называемое Gaudete («Радуйтесь»), Папа Лев XIV обратился к верным на площади Святого Петра с размышлениями о христианской радости как даре Божием и о том, как сердце каждого человека может стать источником света для мира.",
+      "category": "Ватикан",
+      "source": "Сибирская католическая газета",
+      "url": "https://sib-catholic.ru/hristianskaya-radost-dar-bozhiy-slovo-papyi-pered-molitvoy-angelus-13-dekabrya-2026-g-vatikan-ploshhad-sv-petra-foto/",
+      "publishedAt": "2026-12-13T12:27:04.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/vatican/pope-names-7-new-cardinals-including-archbishop-hicks-of-new-york",
+      "title": "Папа назначил 7 новых кардиналов, включая архиепископа Хикса из Нью-Йорка",
+      "summary": "Папа Римский объявил о назначении семи новых кардиналов, среди которых архиепископ Ричард Мот из Вестминстера и архиепископ Ричард Хикс из Нью-Йорка.",
+      "category": "Ватикан",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/vatican/pope-names-7-new-cardinals-including-archbishop-hicks-of-new-york",
+      "publishedAt": "2026-12-13T11:39:46.000Z",
+      "importance": 8,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-may-our-hearts-filled-with-god-s-light-shine-on-world.html",
+      "title": "Папа Лео: Пусть наши сердца наполнятся светом Божьим, озаряющим мир",
+      "summary": "В размышлениях перед воскресным Ангеломus Папа Лео призывает открыть сердца Господу, чтобы они стали «комнатами, наполненными светом и благодатью», а наши слова и дела — «окнами», через которые сияет Божья доброта.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-may-our-hearts-filled-with-god-s-light-shine-on-world.html",
+      "publishedAt": "2026-12-13T11:27:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-angelus-appeal-serbia-latin-america-floods.html",
+      "title": "Папа молится за жертв наводнений в Латинской Америке и взрыва в Сербии",
+      "summary": "Папа Лео XIV возносит молитвы за пострадавших от взрыва в Белграде и от сильных дождей с наводнениями в странах Латинской Америки.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-angelus-appeal-serbia-latin-america-floods.html",
+      "publishedAt": "2026-12-13T11:21:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-announces-7-new-cardinals.html",
+      "title": "Папа Лео XIV создаст 7 новых кардиналов в феврале",
+      "summary": "Папа Лео XIV объявил, что 22 февраля на консистории кардиналов будет создано семь новых кардиналов.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-announces-7-new-cardinals.html",
+      "publishedAt": "2026-12-13T11:19:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-appoints-john-brown-apostolic-nuncio-australia.html",
+      "title": "Папа назначил архиепископа Брауна новым Апостольским нунцием в Австралии",
+      "summary": "Папа Лео XIV назначил архиепископа Чарльза Джона Брауна новым Апостольским нунцием в Австралии.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-appoints-john-brown-apostolic-nuncio-australia.html",
+      "publishedAt": "2026-12-13T11:04:26.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/us/the-chosen-creator-hopes-christmas-special-reminds-viewers-of-enduring-hope-in-christ",
+      "title": "Создатель «Избранных» надеется, что рождественский спецвыпуск напомнит зрителям о неизменной надежде во Христе",
+      "summary": "Даллас Дженкинс, создатель сериала «Избранные», рассказал о вере, надежде и вечном послании рождественского спецвыпуска «Избранные: Три царя» и о том, чему сегодня учит путь волхвов.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/us/the-chosen-creator-hopes-christmas-special-reminds-viewers-of-enduring-hope-in-christ",
+      "publishedAt": "2026-12-13T11:00:00.000Z",
+      "importance": 4,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://sib-catholic.ru/trete-voskresene-adventa-gaudete/",
+      "title": "Третье воскресенье Адвента Gaudete (13 декабря 2026 года)",
+      "summary": "В третье воскресенье Адвента литургический цвет облачений меняется с фиолетового на розовый, что символизирует радость этого дня. Воскресенье Gaudete отмечает духовную радость, связанную с приближением Рождества и поддержкой в посте.",
+      "category": "Россия",
+      "source": "Сибирская католическая газета",
+      "url": "https://sib-catholic.ru/trete-voskresene-adventa-gaudete/",
+      "publishedAt": "2026-12-13T01:00:48.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://cruxnow.com/news-analysis/2026/12/can-the-church-discuss-amoris-laetitia-without-conflict/",
+      "title": "Можно ли обсуждать «Amoris Laetitia» без конфликтов?",
+      "summary": "Спустя десять лет после публикации «Amoris Laetitia» она продолжает вызывать споры в Католической Церкви.",
+      "category": "Мир",
+      "source": "Crux",
+      "url": "https://cruxnow.com/news-analysis/2026/12/can-the-church-discuss-amoris-laetitia-without-conflict/",
+      "publishedAt": "2026-12-12T23:59:35.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://cruxnow.com/church-in-asia/2026/12/indias-karnataka-state-legislature-votes-to-repeal-controversial-2022-anti-conversion-law/",
+      "title": "Законодательное собрание штата Карнатака в Индии отменило спорный закон 2022 года об антиконверсии",
+      "summary": "Католические епископы Индии выразили надежду, что отмена закона об антиконверсии принесет облегчение христианам и другим религиозным меньшинствам, обеспокоенным нарушениями их основных прав.",
+      "category": "Мир",
+      "source": "Crux",
+      "url": "https://cruxnow.com/church-in-asia/2026/12/indias-karnataka-state-legislature-votes-to-repeal-controversial-2022-anti-conversion-law/",
+      "publishedAt": "2026-12-12T23:48:28.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/chiesa/2026/12/12/papa-a-santa-lucia-don-carosi-parroco-ci-aiutera-a-camminare-insieme/",
+      "title": "Папа в Санта-Лючии: дон Карози (парох), «он поможет нам идти вместе»",
+      "summary": "Дон Симоне Карози, недавно ставший парохом Санта-Лючии, назвал визит Папы Льва XIV в эту римскую приходскую общину особым подарком и отметил, что святой Лючия, в честь которой празднуют в этот день, наверняка заступалась за этот дар Божий.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/chiesa/2026/12/12/papa-a-santa-lucia-don-carosi-parroco-ci-aiutera-a-camminare-insieme/",
+      "publishedAt": "2026-12-12T19:00:00.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
     {
       "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-church-unity-more-precious-than-ever-in-a-divided-world",
       "title": "Папа Лев XIV о единстве Церкви, синодальности и целибате священников на встрече с итальянским духовенством",
@@ -5345,160 +5499,6 @@
       "url": "https://aleteia.org/2026/12/02/pope-leo-to-honor-our-lady-of-guadalupe-at-romes-mexican-basilica/",
       "publishedAt": "2026-12-02T19:01:00.000Z",
       "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/us/catholic-teachers-urge-parents-to-look-closely-at-grand-theft-auto-vi",
-      "title": "Католические учителя призывают родителей внимательно отнестись к игре Grand Theft Auto VI",
-      "summary": "Два учителя из Канзаса предупреждают, что новая игра Grand Theft Auto — это не просто развлечение, и призывают родителей и подростков осознанно подходить к ее содержанию.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/us/catholic-teachers-urge-parents-to-look-closely-at-grand-theft-auto-vi",
-      "publishedAt": "2026-12-02T17:07:39.000Z",
-      "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/women-of-the-bible-to-take-center-stage-in-vatican-advent-meditations",
-      "title": "Женщины из Библии в центре адвентских размышлений в Ватикане",
-      "summary": "Папа Лев XIV примет участие в трех пятничных размышлениях, посвященных библейским женщинам, подготовившим путь к согласию Марии с волей Божией.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/women-of-the-bible-to-take-center-stage-in-vatican-advent-meditations",
-      "publishedAt": "2026-12-02T16:32:46.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://cruxnow.com/church-in-the-middle-east/2026/12/latin-patriarchate-to-crux-now-us-has-responsibility-to-influence-israel-following-latest-attack-on-west-bank-christians/",
-      "title": "Латинский патриархат заявил Crux, что США несут ответственность за влияние на Израиль после нападений на христиан Западного берега",
-      "summary": "После нападений израильских поселенцев на два христианских села эксперт региона подчеркнул, что страны, поддерживающие Израиль, включая США, должны влиять на правительство для защиты христиан.",
-      "category": "Мир",
-      "source": "Crux",
-      "url": "https://cruxnow.com/church-in-the-middle-east/2026/12/latin-patriarchate-to-crux-now-us-has-responsibility-to-influence-israel-following-latest-attack-on-west-bank-christians/",
-      "publishedAt": "2026-12-02T16:31:43.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/mondo/2026/12/02/cisgiordania-taybeh-e-aboud-chiese-profanate-e-minacce-ai-fedeli-mons-shomali-la-croce-non-sara-lultima-parola/",
-      "title": "Западный берег: Тейбе и Абуд — осквернение церквей и угрозы верующим. Монс. Шомали: «Крест не будет последним словом»",
-      "summary": "Монсеньор Уильям Шомали, вспомогательный епископ и викарий Латинского патриархата Иерусалима, описал ситуацию в христианских общинах Тейбе и Абуда после нападений на церкви, угроз верующим и трудностей из-за блокпостов и ограничений со стороны поселенцев.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/mondo/2026/12/02/cisgiordania-taybeh-e-aboud-chiese-profanate-e-minacce-ai-fedeli-mons-shomali-la-croce-non-sara-lultima-parola/",
-      "publishedAt": "2026-12-02T16:10:24.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/nobel-laureates-meet-pope-leo-xiv-to-discuss-ai-s-impact-on-world-peace",
-      "title": "Лауреаты Нобелевской премии обсудили с Папой Львом XIV влияние ИИ на мир",
-      "summary": "Более 20 лауреатов Нобелевской премии встретились в Риме на мировом саммите, посвященном искусственному интеллекту, миру и человеческому достоинству.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/nobel-laureates-meet-pope-leo-xiv-to-discuss-ai-s-impact-on-world-peace",
-      "publishedAt": "2026-12-02T15:06:18.000Z",
-      "importance": 8,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/europe/german-diocese-moves-to-merge-about-1-000-parishes-into-73",
-      "title": "Епархия в Германии планирует объединить около 1000 приходов в 73",
-      "summary": "Епископ примет решение до Рождества. Рядом расположенная архиепархия Фрайбурга уже объявила о сокращении более 1000 приходов до 36 с начала 2026 года.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/europe/german-diocese-moves-to-merge-about-1-000-parishes-into-73",
-      "publishedAt": "2026-12-02T14:00:00.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/12/02/pope-leo-on-west-bank-racism-and-anti-christian-sentiment/",
-      "title": "Папа Лев о Западном берегу: расизм и антихристианские настроения",
-      "summary": "Папа выразил солидарность с палестинскими христианами Тейбе и Абуда, чьи церкви были осквернены в начале декабря. Он напомнил о постоянных призывах Ватикана к решению конфликта на основе двух государств.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/12/02/pope-leo-on-west-bank-racism-and-anti-christian-sentiment/",
-      "publishedAt": "2026-12-02T13:36:09.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/12/02/leo-xiv-turns-to-christian-unity-in-general-audience-series/",
-      "title": "Папа Лев XIV о христианском единстве в серии общих аудиенций",
-      "summary": "Папа начал новый этап катехезы о Втором Ватиканском соборе, перейдя от Конституций к Декретам и Декларациям. Первый документ — Декрет об экуменизме Unitatis Redintegratio, посвященный восстановлению единства христиан.",
-      "category": "Ватикан",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/12/02/leo-xiv-turns-to-christian-unity-in-general-audience-series/",
-      "publishedAt": "2026-12-02T13:32:06.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/vatican-city/news/2026-12/holy-land-west-bank-attacks-palestine-olive-oil-settlers-israeli.html",
-      "title": "Папе вручили оливковое масло, произведенное палестинскими христианами",
-      "summary": "30 ноября кардинал Клаудио Гугеротти, префект Дикастерии по делам Восточных Церквей, преподнес Папе Льву XIV бутылку оливкового масла из палестинской деревни Айн Арек возле Рамаллы.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/holy-land-west-bank-attacks-palestine-olive-oil-settlers-israeli.html",
-      "publishedAt": "2026-12-02T13:31:00.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-calls-for-ecumenical-dialogue-free-of-polemics-with-greater-doctrinal-clarity",
-      "title": "Папа Лев призвал к экуменическому диалогу без полемики и с большей доктринальной ясностью",
-      "summary": "Понтифик начал новую серию размышлений с обращения к декрету Второго Ватиканского собора Unitatis Redintegratio, посвященному экуменизму.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-calls-for-ecumenical-dialogue-free-of-polemics-with-greater-doctrinal-clarity",
-      "publishedAt": "2026-12-02T13:30:00.000Z",
-      "importance": 8,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/church/news/2026-12/taybeh-s-parish-priest-says-attacks-are-an-existential-threat.html",
-      "title": "Настоятель прихода Тейбе: нападения поселенцев представляют собой «экзистенциальную угрозу»",
-      "summary": "Настоятель латинского прихода Тейбе в Западном берегу Иордана оценивает недавние нападения на церкви и монастырь как попытку уничтожить христианское присутствие в регионе, рассматривая их не только как проблему безопасности.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/church/news/2026-12/taybeh-s-parish-priest-says-attacks-are-an-existential-threat.html",
-      "publishedAt": "2026-12-02T13:30:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/asia-pacific/hong-kong-court-to-rule-within-six-months-on-seizing-usd15-7-million-from-jimmy-lai",
-      "title": "Суд Гонконга вынесет решение по изъятию $15,7 млн у Джимми Лая в течение шести месяцев",
-      "summary": "Правительство считает, что конфискация прервет цепочку финансирования. Адвокаты Лая называют это двойным наказанием после его 20-летнего заключения.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/asia-pacific/hong-kong-court-to-rule-within-six-months-on-seizing-usd15-7-million-from-jimmy-lai",
-      "publishedAt": "2026-12-02T13:00:00.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/church/news/2026-12/vitae-global-foundation-renews-mission-mexico-city-event.html",
-      "title": "Фонд Vitae Global объявил о продолжении миссии после массового участия в Мексике",
-      "summary": "После сбора более 150 000 человек на площади Сокало в Мехико для празднования веры и примирения с Богом, фонд Vitae Global анонсировал проведение следующего фестиваля Vitae Fest в Вашингтоне в сентябре 2027 года.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/church/news/2026-12/vitae-global-foundation-renews-mission-mexico-city-event.html",
-      "publishedAt": "2026-12-02T12:45:00.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-condemns-attacks-of-racism-and-anti-christian-sentiment-on-the-west-bank",
-      "title": "Папа осудил акты расизма и антихристианских нападений на Западном берегу",
-      "summary": "Папа Лев XIV в среду осудил нападения на церкви в Абуде и Тейбе, а также на монастырь Харитона возле Иерусалима, назвав их проявлениями расизма и антихристианских настроений.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-condemns-attacks-of-racism-and-anti-christian-sentiment-on-the-west-bank",
-      "publishedAt": "2026-12-02T12:30:00.000Z",
-      "importance": 8,
       "aiProcessed": true
     }
   ]

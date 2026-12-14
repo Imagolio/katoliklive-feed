@@ -1,6 +1,204 @@
 {
-  "updatedAt": "2026-12-13T13:30:13.922Z",
+  "updatedAt": "2026-12-14T05:41:39.663Z",
   "news": [
+    {
+      "id": "https://sib-catholic.ru/14-dekabrya-svyatoy-ioann-kresta-ieromonah-i-uchitel-tserkvi-pamyat/",
+      "title": "14 декабря. Святой Иоанн Креста, иеромонах и Учитель Церкви. Память",
+      "summary": "Святой Иоанн Креста (1542–1591) — великий испанский мистик, поэт и богослов, сооснователь ордена босоногих кармелитов вместе со святой Терезой Авильской. Его поэзия и богословские труды считаются вершиной испанской мистической литературы.",
+      "category": "Россия",
+      "source": "Сибирская католическая газета",
+      "url": "https://sib-catholic.ru/14-dekabrya-svyatoy-ioann-kresta-ieromonah-i-uchitel-tserkvi-pamyat/",
+      "publishedAt": "2026-12-14T01:00:54.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/asia-pacific/australian-bishops-welcome-new-york-born-archbishop-charles-brown-as-nuncio",
+      "title": "Австралийские епископы приветствуют архиепископа Чарльза Брауна в должности нунция",
+      "summary": "Архиепископ Чарльз Браун, бывший сотрудник Ватиканской доктринальной конгрегации, назначен нунцием в Австралии и будет курировать назначение новых епископов, вакансия которых существует с июня.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/asia-pacific/australian-bishops-welcome-new-york-born-archbishop-charles-brown-as-nuncio",
+      "publishedAt": "2026-12-13T23:21:51.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-calls-for-christian-joy-on-gaudete-sunday",
+      "title": "Папа Лев XIV призывает к христианской радости в воскресенье Gaudete",
+      "summary": "В третье воскресенье Адвента, известное как Gaudete, Папа Лев XIV призвал католиков приносить свет страдающим и жить радостью веры в ожидании Рождества.",
+      "category": "Ватикан",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-calls-for-christian-joy-on-gaudete-sunday",
+      "publishedAt": "2026-12-13T18:47:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-urges-christians-to-test-everything-and-hold-fast-to-what-is-good",
+      "title": "Папа Лев XIV призывает христиан «испытать все и держаться добра»",
+      "summary": "Понтифик призвал католиков к духовному различению, свидетельству веры через милосердие и поддержке одиноких, подчеркивая важность крепости в добре и любви.",
+      "category": "Ватикан",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-urges-christians-to-test-everything-and-hold-fast-to-what-is-good",
+      "publishedAt": "2026-12-13T18:08:14.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/vatican-city/news/2026-12/seven-cardinal-elects-thank-pope-leo-xiv-pledge-service.html",
+      "title": "Будущие кардиналы выражают благодарность и обещают верную службу Папе",
+      "summary": "Назначенные кардиналы выразили благодарность Папе Льву XIV за доверие и пообещали служить ему и Церкви с преданностью и усердием.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/seven-cardinal-elects-thank-pope-leo-xiv-pledge-service.html",
+      "publishedAt": "2026-12-13T17:57:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-parish-groups-children-saint-lucy-rome.html",
+      "title": "Папа Лев XIV в приходе Святой Лючии: «Жизнь — это прекрасное приключение»",
+      "summary": "Во время празднования престольного праздника прихода Святой Лючии в Риме Папа Лев XIV ответил на вопросы детей и призвал их смело идти вперед и служить другим, поскольку это придает жизни смысл.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-parish-groups-children-saint-lucy-rome.html",
+      "publishedAt": "2026-12-13T17:14:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://cathmos.ru/propoved-episkopa-nikolaya-dubinina-v-h/",
+      "title": "Проповедь епископа Николая Дубинина в храме св. Станислава к 200-летию со дня кончины епископа Станислава Сестренцевича",
+      "summary": "Епископ Николай Дубинин в проповеди в храме св. Станислава отметил третью неделю Адвента — Gaudete, день радости, призвав верующих к духовной подготовке и укреплению веры в преддверии Рождества.",
+      "category": "Россия",
+      "source": "Архиепархия Божией Матери в Москве",
+      "url": "https://cathmos.ru/propoved-episkopa-nikolaya-dubinina-v-h/",
+      "publishedAt": "2026-12-13T16:16:42.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-mass-rome-parish-saint-lucy.html",
+      "title": "Папа на мессе: В суете повседневной жизни мы рискуем потерять главное",
+      "summary": "Папа Лев XIV во время мессы в приходе Святой Лючии в Риме призвал верующих заново открыть ценность тишины и молитвы в мире, который кажется далеким от Бога, но все еще жаждет истины и добра.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-mass-rome-parish-saint-lucy.html",
+      "publishedAt": "2026-12-13T16:11:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/us/pope-leo-xiv-orders-new-bishop-for-steubenville-ending-merger-talks",
+      "title": "Папа Лев XIV назначил нового епископа для Стюбенвилля, завершив переговоры о слиянии",
+      "summary": "Епархия Стюбенвилля не будет объединена с епархией Колумбуса, как обсуждалось в 2022 году из-за сокращения населения в регионе.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/us/pope-leo-xiv-orders-new-bishop-for-steubenville-ending-merger-talks",
+      "publishedAt": "2026-12-13T15:15:51.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/church/news/2026-12/cardinal-nemet-welcomes-pope-prayers-serbia.html",
+      "title": "Кардинал Немет: Молитвы Папы дают Сербии надежду и силу",
+      "summary": "Кардинал Ладислав Немет, архиепископ Белграда, выразил благодарность Папе Льву XIV за молитвенную поддержку после взрыва в Сербии, отметив важность его близости к пострадавшим.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/church/news/2026-12/cardinal-nemet-welcomes-pope-prayers-serbia.html",
+      "publishedAt": "2026-12-13T15:15:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://cruxnow.com/church-in-asia/2026/12/catholic-bishops-join-protest-against-governments-controversial-islamic-directive-in-bangladesh/",
+      "title": "Епископы присоединились к протесту против спорной исламской директивы правительства Бангладеш",
+      "summary": "8 декабря организации по защите прав меньшинств в преимущественно мусульманской стране провели митинг у Национального пресс-клуба, выражая несогласие с правительственной директивой.",
+      "category": "Мир",
+      "source": "Crux",
+      "url": "https://cruxnow.com/church-in-asia/2026/12/catholic-bishops-join-protest-against-governments-controversial-islamic-directive-in-bangladesh/",
+      "publishedAt": "2026-12-13T14:56:19.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://cruxnow.com/vatican/2026/12/pope-prays-for-those-suffering-severe-weather-across-latin-america-and-caribbean/",
+      "title": "Папа молится за пострадавших от непогоды в Латинской Америке и Карибском регионе",
+      "summary": "Понтифик заверил пострадавшие сообщества в своих молитвах и поблагодарил всех, кто помогает пострадавшим от суровых погодных условий в Латинской Америке и Карибском бассейне.",
+      "category": "Ватикан",
+      "source": "Crux",
+      "url": "https://cruxnow.com/vatican/2026/12/pope-prays-for-those-suffering-severe-weather-across-latin-america-and-caribbean/",
+      "publishedAt": "2026-12-13T14:40:28.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/12/13/belgrade-explosion-and-severe-weather-popes-prayers/",
+      "title": "Взрыв в Белграде и сильные погодные явления: молитвы Папы",
+      "summary": "После серии взрывов на заводе в Белграде, унесших жизни не менее 13 человек и ранивших более 1600, Папа Лев выразил свои молитвы. Он также отметил сильные наводнения в Латинской Америке, вызванные «Супер» Эль-Ниньо.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/12/13/belgrade-explosion-and-severe-weather-popes-prayers/",
+      "publishedAt": "2026-12-13T14:04:59.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://cruxnow.com/vatican/2026/12/pope-prays-for-victims-of-devastating-blast-in-belgrade-explosives-factory/",
+      "title": "Папа молится за жертв разрушительного взрыва на заводе в Белграде",
+      "summary": "После серии взрывов на заводе «Перва Искра» в Бариче под Белградом Папа выразил молитвенную поддержку пострадавшим и их семьям.",
+      "category": "Ватикан",
+      "source": "Crux",
+      "url": "https://cruxnow.com/vatican/2026/12/pope-prays-for-victims-of-devastating-blast-in-belgrade-explosives-factory/",
+      "publishedAt": "2026-12-13T14:03:53.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/12/13/when-festive-seasons-have-trials-popes-thoughts/",
+      "title": "Размышления Папы о радости в испытаниях в праздничный сезон",
+      "summary": "Папа Лев в проповеди на третье воскресенье Адвента (Гаудете) призвал радоваться, несмотря на испытания, и поделился размышлениями о том, как сохранить радость в трудные времена.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/12/13/when-festive-seasons-have-trials-popes-thoughts/",
+      "publishedAt": "2026-12-13T13:43:51.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/12/13/dad-tricks-9-rules-for-bringing-9-kids-to-mass/",
+      "title": "Советы отца: 9 правил, как привести 9 детей на мессу",
+      "summary": "Автор делится личным опытом, как справляться с маленькими детьми во время мессы. Он предлагает девять правил, которые помогают удерживать порядок в церкви, подчеркивая, что каждая семья уникальна и подходы могут быть разными.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/12/13/dad-tricks-9-rules-for-bringing-9-kids-to-mass/",
+      "publishedAt": "2026-12-13T13:36:35.000Z",
+      "importance": 4,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/12/13/the-creative-darkness-of-advent/",
+      "title": "Творческая тьма Адвента",
+      "summary": "В статье обсуждается мнение, что католики слишком придают значение Адвенту. Автор защищает важность этого времени в литургическом году, отмечая его красоту и культурные традиции, несмотря на критику и желание просто перейти к рождественским приготовлениям.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/12/13/the-creative-darkness-of-advent/",
+      "publishedAt": "2026-12-13T13:27:47.000Z",
+      "importance": 4,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/12/13/starting-your-christmas-baking-thank-this-pope/",
+      "title": "Начинаете рождественскую выпечку? Поблагодарите этого папу!",
+      "summary": "Рассказ о том, что в Средние века католики соблюдали пост в Адвент, исключая мясо и молочные продукты, включая масло. Это влияло на традиции рождественской выпечки. Сегодня же есть множество альтернатив для тех, кто избегает продуктов животного происхождения.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/12/13/starting-your-christmas-baking-thank-this-pope/",
+      "publishedAt": "2026-12-13T13:20:35.000Z",
+      "importance": 4,
+      "aiProcessed": true
+    },
     {
       "id": "https://cruxnow.com/vatican/2026/12/leo-xiv-to-create-7-new-cardinals-in-feb-2027/",
       "title": "Папа Лев XIV назначит семь новых кардиналов в феврале 2027 года",
@@ -13,6 +211,17 @@
       "aiProcessed": true
     },
     {
+      "id": "https://aleteia.org/2026/12/13/the-beautiful-link-between-gaudete-sunday-and-st-lucys-feast/",
+      "title": "Прекрасная связь между воскресеньем Гаудете и праздником святой Люсии",
+      "summary": "В этом году праздник святой Люсии, который всегда отмечается 13 декабря, совпадает с третьим воскресеньем Адвента. Оба события объединены общими духовными темами, что делает это совпадение особенно значимым в литургическом календаре.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/12/13/the-beautiful-link-between-gaudete-sunday-and-st-lucys-feast/",
+      "publishedAt": "2026-12-13T13:08:12.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
       "id": "https://www.ewtnnews.com/vatican/archbishop-ronald-hicks-to-be-created-a-cardinal-pope-leo-xiv-announces",
       "title": "Папа Лев XIV объявил о назначении архиепископа Рональда Хикса из Нью-Йорка кардиналом",
       "summary": "13 декабря Папа Лев XIV назвал первых семерых кардиналов своего понтификата, в числе которых архиепископ Нью-Йорка Рональд Хикс.",
@@ -21,6 +230,17 @@
       "url": "https://www.ewtnnews.com/vatican/archbishop-ronald-hicks-to-be-created-a-cardinal-pope-leo-xiv-announces",
       "publishedAt": "2026-12-13T13:06:56.000Z",
       "importance": 8,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/12/13/ny-archbishop-among-7-new-cardinals/",
+      "title": "Архиепископ Нью-Йорка среди семи новых кардиналов",
+      "summary": "Папа Римский объявил о назначении первой группы кардиналов своего понтификата, в которую вошел архиепископ Нью-Йорка. Это увеличит число кардиналов с правом голоса до 122, учитывая возрастные ограничения для участия в конклаве.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/12/13/ny-archbishop-among-7-new-cardinals/",
+      "publishedAt": "2026-12-13T13:03:37.000Z",
+      "importance": 7,
       "aiProcessed": true
     },
     {
@@ -5279,226 +5499,6 @@
       "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/03/261203a.html",
       "publishedAt": "2026-12-03T10:39:06.000Z",
       "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/europa/2026/12/03/russian-strikes-kyiv-father-cattelan-orionine-missionary/",
-      "title": "Российские удары по Киеву. Отец Каттелан: «Ракета упала примерно в 200 метрах от нас, день террора»",
-      "summary": "Российские атаки на Киев продолжаются. Пострадали Национальная опера и посольство Германии. В Харькове были жертвы и раненые после удара по главному автовокзалу. Священник описывает атмосферу страха и разрушений.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/europa/2026/12/03/russian-strikes-kyiv-father-cattelan-orionine-missionary/",
-      "publishedAt": "2026-12-03T10:08:59.000Z",
-      "importance": 8,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/europa/2026/12/03/attacchi-russi-kyiv-don-cattelan-missionario-orionino/",
-      "title": "Российские атаки на Киев: дон Каттелан — «Ракета в 200 метрах от нас, день ужаса»",
-      "summary": "Российские обстрелы Киева продолжаются. Пострадали Национальный театр оперы, где погиб музыкант Александр Мельник, и немецкое посольство. В Харькове атакована главная автостанция, есть жертвы и раненые.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/europa/2026/12/03/attacchi-russi-kyiv-don-cattelan-missionario-orionino/",
-      "publishedAt": "2026-12-03T10:08:59.000Z",
-      "importance": 8,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/photos-the-arm-of-st-francis-xavier-at-church-of-the-gesu-in-rome",
-      "title": "Правая рука святого Франциска Ксаверия в церкви Джезу в Риме",
-      "summary": "Правая рука святого Франциска Ксаверия, связанная с его миссионерскими крещениями, была отправлена в Рим в 1614 году и хранится в церкви Джезу.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/photos-the-arm-of-st-francis-xavier-at-church-of-the-gesu-in-rome",
-      "publishedAt": "2026-12-03T10:00:00.000Z",
-      "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/chiesa/2026/12/03/teologia-della-liberazione-da-gutierrez-a-leone-xiv-la-chiesa-di-lima-riparte-dagli-ultimi/",
-      "title": "Теология освобождения: от Гутьерреса до Льва XIV — церковь Лимы возвращается к служению бедным",
-      "summary": "В 1984 году перуанский диакон передал в Конгрегацию доктрины веры ответы Густаво Гутьерреса по теологии освобождения. Сегодня церковь Лимы вновь сосредотачивается на служении самым нуждающимся.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/chiesa/2026/12/03/teologia-della-liberazione-da-gutierrez-a-leone-xiv-la-chiesa-di-lima-riparte-dagli-ultimi/",
-      "publishedAt": "2026-12-03T09:25:20.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://sib-catholic.ru/v-kafedralnom-sobore-novosibirska-osvyatili-hramovyiy-obraz-svyatoy-tsetsilii-foto/",
-      "title": "В Новосибирске освятили храмовый образ святой Цецилии",
-      "summary": "22 ноября 2026 года в Кафедральном соборе Преображения Господня в Новосибирске настоятель отец Кшиштоф Корольчук, SJ, освятил храмовый образ святой Цецилии — покровительницы музыкантов. Литургии сослужил отец Янез Север.",
-      "category": "Россия",
-      "source": "Сибирская католическая газета",
-      "url": "https://sib-catholic.ru/v-kafedralnom-sobore-novosibirska-osvyatili-hramovyiy-obraz-svyatoy-tsetsilii-foto/",
-      "publishedAt": "2026-12-03T09:17:41.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/st-francis-xaviers-missionary-zeal-remembered-dec-3",
-      "title": "Память святого Франциска Ксаверия и его миссионерский пыл",
-      "summary": "3 декабря Католическая Церковь чтит память святого Франциска Ксаверия, одного из первых иезуитов, который проповедовал Евангелие на обширных территориях Азии.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/st-francis-xaviers-missionary-zeal-remembered-dec-3",
-      "publishedAt": "2026-12-03T09:00:00.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-welcomes-five-new-ambassadors-urging-dialogue.html",
-      "title": "Папа: Достоинство каждого человека сегодня «рискует быть затенено»",
-      "summary": "Папа Лев XIV принял верительные грамоты новых послов при Святом Престоле из Гвинеи-Бисау, Норвегии, Эстонии, Ботсваны и Маршалловых Островов, подчеркнув важность уважения человеческого достоинства и солидарности в международном сотрудничестве.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-welcomes-five-new-ambassadors-urging-dialogue.html",
-      "publishedAt": "2026-12-03T08:56:00.000Z",
-      "importance": 8,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://e-church.ru/bible/7318/",
-      "title": "«Навигатор по Священным Писаниям» — полностью обновленное приложение для чтения Библии",
-      "summary": "Представлено обновленное приложение «Навигатор по Священным Писаниям», которое открывает новые возможности для чтения Библии после входа с Церковным ID.",
-      "category": "Россия",
-      "source": "Электронная Церковь",
-      "url": "https://e-church.ru/bible/7318/",
-      "publishedAt": "2026-12-03T08:05:21.000Z",
-      "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://e-church.ru/my-faith/7313/",
-      "title": "Почему Библия не читается сама собой и как сделать так, чтобы она читалась",
-      "summary": "Чтение Библии — это не гонка, а длительный путь, у каждого свой. В статье обсуждаются причины трудностей чтения Писания и советы, как сделать его более доступным.",
-      "category": "Россия",
-      "source": "Электронная Церковь",
-      "url": "https://e-church.ru/my-faith/7313/",
-      "publishedAt": "2026-12-03T07:40:34.000Z",
-      "importance": 3,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://cruxnow.com/church-in-asia/2026/12/filipino-priests-welcome-icc-trial-of-former-president/",
-      "title": "Филиппинские священники приветствуют судебный процесс над бывшим президентом в МУС",
-      "summary": "Католическая церковь на Филиппинах выступает одним из главных критиков «войны с наркотиками» бывшего президента Дутерте и поддерживает судебное разбирательство в Международном уголовном суде.",
-      "category": "Мир",
-      "source": "Crux",
-      "url": "https://cruxnow.com/church-in-asia/2026/12/filipino-priests-welcome-icc-trial-of-former-president/",
-      "publishedAt": "2026-12-03T03:08:10.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://cruxnow.com/church-in-africa/2026/12/nigerians-mourn-catholic-film-star-who-championed-cause-of-bl-cyprian-iwene-tansi/",
-      "title": "Нигерийцы скорбят по католическому актеру, защитнику блаженного Киприана Ивене Танси",
-      "summary": "Эдочи был иконой нигерийского кино и убежденным католиком, активно продвигавшим канонизацию блаженного Киприана Ивене Танси.",
-      "category": "Мир",
-      "source": "Crux",
-      "url": "https://cruxnow.com/church-in-africa/2026/12/nigerians-mourn-catholic-film-star-who-championed-cause-of-bl-cyprian-iwene-tansi/",
-      "publishedAt": "2026-12-03T02:43:02.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://sib-catholic.ru/3-dekabrya-svyatoy-frantsisk-ksaveriy-svyashhennik-pamyat/",
-      "title": "3 декабря — память святого Франциска Ксаверия, священника",
-      "summary": "Святой Франциск Ксаверий с 1748 года почитается покровителем Востока, с 1904 года — покровителем распространения веры, а с 1927 года вместе со святой Терезой Младенца Иисуса — покровителем миссионеров. Памятники ему установлены в странах, куда он принес христианство.",
-      "category": "Россия",
-      "source": "Сибирская католическая газета",
-      "url": "https://sib-catholic.ru/3-dekabrya-svyatoy-frantsisk-ksaveriy-svyashhennik-pamyat/",
-      "publishedAt": "2026-12-03T01:00:55.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/asia-pacific/pakistan-s-supreme-court-upholds-christian-s-death-sentence-for-blasphemy",
-      "title": "Верховный суд Пакистана подтвердил смертный приговор христианину за богохульство",
-      "summary": "Верховный суд Пакистана оставил в силе смертный приговор Кайсеру Айюбу за богохульство, оправдав при этом его брата. Адвокаты просят пересмотреть решение, а европейская правозащитная организация призывает к президентскому помилованию.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/asia-pacific/pakistan-s-supreme-court-upholds-christian-s-death-sentence-for-blasphemy",
-      "publishedAt": "2026-12-03T00:02:20.000Z",
-      "importance": 8,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/cleaning-draws-renewed-attention-to-michelangelo-self-portrait-in-sistine-chapel",
-      "title": "Очистка раскрыла новые детали автопортрета Микеланджело в Сикстинской капелле",
-      "summary": "Очистка фрески «Страшный суд» в Сикстинской капелле позволила заново открыть технические, биографические и психологические особенности художника Микеланджело.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/cleaning-draws-renewed-attention-to-michelangelo-self-portrait-in-sistine-chapel",
-      "publishedAt": "2026-12-02T23:30:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/europe/italian-cardinal-offers-5-keys-for-a-synodal-approach-to-priestly-ministry",
-      "title": "Кардинал Реполе предложил пять ключей к синодальному подходу в священническом служении",
-      "summary": "Архиепископ Турина назвал синодальный процесс «путем духовного обновления и структурной реформы», направленным на более активное участие и миссионерскую деятельность Церкви.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/europe/italian-cardinal-offers-5-keys-for-a-synodal-approach-to-priestly-ministry",
-      "publishedAt": "2026-12-02T23:00:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/us/holy-see-approves-cab",
-      "title": "Ватикан утвердил новый английский перевод Библии для мессы в США",
-      "summary": "Епископы США стремятся обеспечить единый перевод Библии для личного чтения и литургического использования на мессе, что поддержано Ватиканом.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/us/holy-see-approves-cab",
-      "publishedAt": "2026-12-02T20:29:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/us/medical-journal-criticism-transsurgeries-forminors",
-      "title": "Ведущий медицинский журнал опубликовал статью с критикой блокаторов пубертата и операций для несовершеннолетних",
-      "summary": "Журнал New England Journal of Medicine поддержал исследование Министерства здравоохранения США 2025 года по детской гендерной дисфории, призывая к пересмотру подходов к лечению.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/us/medical-journal-criticism-transsurgeries-forminors",
-      "publishedAt": "2026-12-02T19:40:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/middle-east/west-bank-christian-town-refuses-to-let-church-attack-overshadow-christmas-preparations",
-      "title": "Христианский город на Западном берегу не позволяет нападениям омрачить подготовку к Рождеству",
-      "summary": "Город Тайбе сохраняет надежду на Рождество, несмотря на нападения на христианские святыни во вторник.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/middle-east/west-bank-christian-town-refuses-to-let-church-attack-overshadow-christmas-preparations",
-      "publishedAt": "2026-12-02T19:27:37.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/italia/2026/12/02/religione-a-scuola-la-sceglie-l823-degli-studenti-mons-baturi-dialogare-e-non-indottrinare/",
-      "title": "Религия в школе: 82,3% итальянских учеников выбирают католическое обучение, монсеньор Батури призывает к диалогу, а не индоктринации",
-      "summary": "82,3% итальянских школьников изучают католическую религию. Несмотря на снижение за последние 30 лет, предмет остается востребованным и отвечает запросам молодого поколения, говорится в пятом национальном исследовании.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/italia/2026/12/02/religione-a-scuola-la-sceglie-l823-degli-studenti-mons-baturi-dialogare-e-non-indottrinare/",
-      "publishedAt": "2026-12-02T19:09:58.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/12/02/pope-leo-to-honor-our-lady-of-guadalupe-at-romes-mexican-basilica/",
-      "title": "Папа Лев XIV почтит Деву Гваделупскую в римской мексиканской базилике",
-      "summary": "1 декабря 2026 года Святой Престол объявил, что Папа Лев XIV 12 декабря отслужит мессу в базилике Девы Гваделупской и святого Филиппа Мученика в Риме в праздник покровительницы Америк.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/12/02/pope-leo-to-honor-our-lady-of-guadalupe-at-romes-mexican-basilica/",
-      "publishedAt": "2026-12-02T19:01:00.000Z",
-      "importance": 7,
       "aiProcessed": true
     }
   ]

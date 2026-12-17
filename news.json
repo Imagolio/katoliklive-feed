@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-16T21:06:12.699Z",
+  "updatedAt": "2026-12-17T01:47:45.942Z",
   "news": [
+    {
+      "id": "https://www.ewtnnews.com/world/africa/nigeria-arrests-7-suspects-in-massacres-of-christian-communities-hundreds-still-at-large",
+      "title": "В Нигерии арестованы 7 подозреваемых в массовых убийствах христиан, сотни боевиков остаются на свободе",
+      "summary": "Несмотря на аресты, сотни боевиков остаются на свободе, и защитники религиозной свободы опасаются, что Нигерия недостаточно защищает христианское население.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/africa/nigeria-arrests-7-suspects-in-massacres-of-christian-communities-hundreds-still-at-large",
+      "publishedAt": "2026-12-16T22:51:40.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/europe/another-statue-vandalized-across-from-lourdes-grotto-in-france",
+      "title": "Во Франции вновь осквернена статуя напротив грота в Лурде",
+      "summary": "Статуя стала очередной из многих католических святынь и объектов почитания, подвергшихся вандализму во Франции в последние месяцы.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/europe/another-statue-vandalized-across-from-lourdes-grotto-in-france",
+      "publishedAt": "2026-12-16T22:11:00.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/europe/dutch-sacristan-confessed-to-abusing-25-boys-in-1981-but-never-faced-trial-investigation-finds",
+      "title": "Голландский сакристан признался в насилии над 25 мальчиками в 1981 году, но не был привлечен к суду",
+      "summary": "Полицейские дела были засекречены, а десятилетия спустя один из епископов отказался признать решение церковного комитета по двум жертвам. Текущий епископ принес извинения.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/europe/dutch-sacristan-confessed-to-abusing-25-boys-in-1981-but-never-faced-trial-investigation-finds",
+      "publishedAt": "2026-12-16T21:31:44.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
     {
       "id": "https://www.ewtnnews.com/world/us/study-finds-surge-in-maternal-deaths-after-removal-of-in-person-abortion-pill-safeguards",
       "title": "Исследование выявило рост материнской смертности после отмены личного контроля за выдачей таблеток для аборта",
@@ -5466,39 +5499,6 @@
       "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-appeals-ukraine-war-peace-civilians-gaza-flooding.html",
       "publishedAt": "2026-12-06T12:01:00.000Z",
       "importance": 9,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-at-angelus-jesus-christ-is-the-beginning-of-a-new-story.html",
-      "title": "Папа на молитве Ангел Господень: Иисус Христос — начало новой истории",
-      "summary": "Папа Лев XIV размышляет о новых началах в проповеди на молитве Ангел Господень во Второе воскресенье Адвента.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-at-angelus-jesus-christ-is-the-beginning-of-a-new-story.html",
-      "publishedAt": "2026-12-06T11:10:00.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://sib-catholic.ru/vliyanie-zhitiya-svyatogo-frantsiska-na-svyatogo-ignatiya-loyolu-doklad-o-yaneza-severa-sj-na-frantsiskanskih-chteniyah/",
-      "title": "«Влияние жития святого Франциска на святого Игнатия Лойолу» (доклад о. Янеза Севера SJ на Францисканских чтениях в Новосибирске)",
-      "summary": "Отец Янез Север, SJ, выступил с докладом о влиянии жизни святого Франциска Ассизского на святого Игнатия Лойолу на Францисканских чтениях в Новосибирске, посвященных 800-летию со дня смерти Франциска.",
-      "category": "Россия",
-      "source": "Сибирская католическая газета",
-      "url": "https://sib-catholic.ru/vliyanie-zhitiya-svyatogo-frantsiska-na-svyatogo-ignatiya-loyolu-doklad-o-yaneza-severa-sj-na-frantsiskanskih-chteniyah/",
-      "publishedAt": "2026-12-06T09:55:13.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://sib-catholic.ru/e-nacque-al-mondo-un-sole-frantsisk-assizskiy-mezhdu-istoriey-krizisom-i-prorochestvom-doklad-br-sefano/",
-      "title": "«E nacque al mondo un sole»: Франциск Ассизский между историей, кризисом и пророчеством",
-      "summary": "Брат Стефано Инверницци, OFM, представил доклад о святом Франциске Ассизском, рассматривая его жизнь в контексте истории, кризисов и пророчеств на Францисканских чтениях в Новосибирске.",
-      "category": "Россия",
-      "source": "Сибирская католическая газета",
-      "url": "https://sib-catholic.ru/e-nacque-al-mondo-un-sole-frantsisk-assizskiy-mezhdu-istoriey-krizisom-i-prorochestvom-doklad-br-sefano/",
-      "publishedAt": "2026-12-06T08:52:40.000Z",
-      "importance": 6,
       "aiProcessed": true
     }
   ]

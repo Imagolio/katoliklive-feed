@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-19T19:07:39.250Z",
+  "updatedAt": "2026-12-19T23:53:31.433Z",
   "news": [
+    {
+      "id": "https://aleteia.org/2026/12/19/after-197-years-a-british-catholic-pm-can-finally-do-his-job/",
+      "title": "После 197 лет британский католик впервые может полноценно выполнять обязанности премьер-министра",
+      "summary": "В Великобритании католик впервые за 197 лет получил возможность не только стать премьер-министром и управлять страной, но и советовать королю по вопросам назначения на государственные должности.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/12/19/after-197-years-a-british-catholic-pm-can-finally-do-his-job/",
+      "publishedAt": "2026-12-19T21:41:21.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
     {
       "id": "https://www.ewtnnews.com/vatican/john-cavadini-receives-ratzinger-prize-from-pope-leo-xiv",
       "title": "Папа Лев XIV присуждает премию Ратцингера 2026 года теологу из Нотр-Дама Джону Кавадини",
@@ -5488,17 +5499,6 @@
       "url": "https://www.agensir.it/chiesa/2026/12/08/leone-xiv-allimmacolata-la-bellezza-di-maria-e-quella-di-una-magnifica-humanitas/",
       "publishedAt": "2026-12-08T16:20:49.000Z",
       "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/europe/french-bishops-want-nice-basilica-attack-s-religious-dimension-recognized-at-appeal-trial",
-      "title": "Французские епископы требуют признать религиозный аспект теракта в Ницце на апелляционном процессе",
-      "summary": "Мусульманский террорист, приговоренный к пожизненному заключению, назвал убийство прихожан католической базилики «ошибкой». Церковь настаивает на признании религиозной мотивации гибели трех христиан.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/europe/french-bishops-want-nice-basilica-attack-s-religious-dimension-recognized-at-appeal-trial",
-      "publishedAt": "2026-12-08T15:00:00.000Z",
-      "importance": 7,
       "aiProcessed": true
     }
   ]

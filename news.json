@@ -1,6 +1,61 @@
 {
-  "updatedAt": "2026-12-19T15:03:20.140Z",
+  "updatedAt": "2026-12-19T19:07:39.250Z",
   "news": [
+    {
+      "id": "https://www.ewtnnews.com/vatican/john-cavadini-receives-ratzinger-prize-from-pope-leo-xiv",
+      "title": "Папа Лев XIV присуждает премию Ратцингера 2026 года теологу из Нотр-Дама Джону Кавадини",
+      "summary": "Папа подчеркнул важность теологии как образа жизни, призывая теологов укреплять Церковь и служить обществу, являясь свидетелями мудрости.",
+      "category": "Ватикан",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/vatican/john-cavadini-receives-ratzinger-prize-from-pope-leo-xiv",
+      "publishedAt": "2026-12-19T17:00:00.000Z",
+      "importance": 8,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/12/19/slouching-towards-bethlehem/",
+      "title": "Приближение к Вифлеему?",
+      "summary": "Некоторые стихи, песни и фильмы отражают дух времени. Воспоминания о детстве и юности оживают при просмотре старых передач или прослушивании знакомых песен, вызывая ностальгию и связь с прошлым.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/12/19/slouching-towards-bethlehem/",
+      "publishedAt": "2026-12-19T16:31:29.000Z",
+      "importance": 3,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/us/wisconsin-catholic-school-manager-charged-with-multiple-felonies-in-alleged-six-figure-theft",
+      "title": "Менеджер католической школы в Висконсине обвиняется в многократном хищении на сумму свыше $100 000",
+      "summary": "Рания Хури предстала в суде округа Кеноша 18 декабря по четырем обвинениям в тяжких преступлениях, включая хищение в бизнес-среде на сумму более 100 тысяч долларов.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/us/wisconsin-catholic-school-manager-charged-with-multiple-felonies-in-alleged-six-figure-theft",
+      "publishedAt": "2026-12-19T16:00:00.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/world/news/2026-12/ukraine-cuba-venezuela-prisoner-releases-christmas.html",
+      "title": "Украина, Куба и Венесуэла: освобождение заключенных вселяет надежду на Рождество",
+      "summary": "Освобождение десятков военнопленных и задержанных открывает новые возможности для мира и примирения. Россия и Украина обменялись более чем 3000 пленными, Куба и Венесуэла объявили о выпуске свыше 1700 заключенных.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/world/news/2026-12/ukraine-cuba-venezuela-prisoner-releases-christmas.html",
+      "publishedAt": "2026-12-19T15:56:00.000Z",
+      "importance": 8,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/us/what-does-it-mean-to-be-free-new-ewtn-documentary-explores-the-church-s-role-in-american-freedom",
+      "title": "«Что значит быть свободным?»: новый документальный фильм EWTN о роли Церкви в американской свободе",
+      "summary": "Корреспондент EWTN Марк Айронс путешествовал по стране, исследуя историю католицизма в нации, стремящейся к жизни, свободе и поиску счастья.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/us/what-does-it-mean-to-be-free-new-ewtn-documentary-explores-the-church-s-role-in-american-freedom",
+      "publishedAt": "2026-12-19T15:00:00.000Z",
+      "importance": 4,
+      "aiProcessed": true
+    },
     {
       "id": "https://www.ewtnnews.com/world/us/483-babies-born-alive-after-attempted-abortions-in-the-uk-review-finds",
       "title": "В Великобритании 483 ребенка родились живыми после попыток аборта, показал обзор",
@@ -5444,61 +5499,6 @@
       "url": "https://www.ewtnnews.com/world/europe/french-bishops-want-nice-basilica-attack-s-religious-dimension-recognized-at-appeal-trial",
       "publishedAt": "2026-12-08T15:00:00.000Z",
       "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://cathmos.ru/itogi-blagotvoritelnogo-konczerta/",
-      "title": "Итоги благотворительного концерта для реставрации здания Богадельни св. Филиппа в Милютинском переулке",
-      "summary": "В Архиепархии Божией Матери в Москве подвели итоги благотворительного концерта, направленного на сбор средств для реставрации здания Богадельни святого Филиппа в Милютинском переулке.",
-      "category": "Россия",
-      "source": "Архиепархия Божией Матери в Москве",
-      "url": "https://cathmos.ru/itogi-blagotvoritelnogo-konczerta/",
-      "publishedAt": "2026-12-08T14:50:11.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/church/news/2026-12/gaza-fr-romanelli-appeals-help-gaza-flood-emergency.html",
-      "title": "Газа: отец Романелли призывает к помощи из-за наводнения и гуманитарного кризиса",
-      "summary": "Священник прихода Святого Семейства в Газе поддерживает призыв Папы Льва XIV к срочной гуманитарной помощи из-за наводнений и переполнения сточными водами палаток, где укрываются люди.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/church/news/2026-12/gaza-fr-romanelli-appeals-help-gaza-flood-emergency.html",
-      "publishedAt": "2026-12-08T14:49:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://cruxnow.com/church-in-asia-oceania/2026/12/pope-creates-first-catholic-diocese-in-nepal-crux-now-speaks-to-bishop-elect/",
-      "title": "Папа учредил первую католическую епархию в Непале",
-      "summary": "Папа Лев XIV основал первую в истории католическую епархию в Непале — епархию Катманду, названную в честь столицы страны.",
-      "category": "Мир",
-      "source": "Crux",
-      "url": "https://cruxnow.com/church-in-asia-oceania/2026/12/pope-creates-first-catholic-diocese-in-nepal-crux-now-speaks-to-bishop-elect/",
-      "publishedAt": "2026-12-08T14:35:15.000Z",
-      "importance": 8,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-prays-to-mary-watch-over-our-journey-and-guide-our-steps.html",
-      "title": "Папа молится Непорочной Деве Марии: Храни наш путь и веди наши шаги",
-      "summary": "Папа Лев XIV продолжает традицию почитания Девы Марии в праздник Непорочного Зачатия, прося, чтобы она оберегала путь и направляла шаги верующих.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-prays-to-mary-watch-over-our-journey-and-guide-our-steps.html",
-      "publishedAt": "2026-12-08T14:03:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/us/priest-who-supports-persecuted-christians-in-the-middle-east-joins-heritage-foundation",
-      "title": "Крупный американский аналитический центр назначил отца Бенедикта Кайли на должность",
-      "summary": "Отец Бенедикт Кайли, основатель организации Nasarean, приступил к новой работе, чтобы через адвокацию и рекомендации влиять на защиту преследуемых христиан.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/us/priest-who-supports-persecuted-christians-in-the-middle-east-joins-heritage-foundation",
-      "publishedAt": "2026-12-08T14:00:00.000Z",
-      "importance": 6,
       "aiProcessed": true
     }
   ]

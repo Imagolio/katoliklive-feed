@@ -1,6 +1,72 @@
 {
-  "updatedAt": "2026-12-19T00:31:25.551Z",
+  "updatedAt": "2026-12-19T09:16:10.990Z",
   "news": [
+    {
+      "id": "https://sib-catholic.ru/mogilevskiy-soratnik-ekaterinyi-ii-kak-arhiepiskop-stanislav-bogush-sestrentsevich-stal-prosvetitelem/",
+      "title": "Архиепископ Станислав Богуш-Сестренцевич — просветитель и соратник Екатерины II",
+      "summary": "13 декабря 1826 года в Санкт-Петербурге на 96-м году жизни скончался архиепископ Могилевский Станислав Богуш-Сестренцевич, известный просветитель и сторонник единства восточных славян, включая белорусов.",
+      "category": "Россия",
+      "source": "Сибирская католическая газета",
+      "url": "https://sib-catholic.ru/mogilevskiy-soratnik-ekaterinyi-ii-kak-arhiepiskop-stanislav-bogush-sestrentsevich-stal-prosvetitelem/",
+      "publishedAt": "2026-12-19T09:16:01.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/church/news/2026-12/gospel-reflection-fourth-sunday-advent.html",
+      "title": "Размышления в Четвертое воскресенье Адвента: освобождаем место для Бога",
+      "summary": "Отец Марион Нгуен, OSB, делится мыслями о литургических чтениях дня на тему «Освобождаем место для Бога: приглашение воплощения» в преддверии Рождества.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/church/news/2026-12/gospel-reflection-fourth-sunday-advent.html",
+      "publishedAt": "2026-12-19T09:00:00.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://sib-catholic.ru/sila-aromatov-i-kolokolchikov-o-krasote-liturgii/",
+      "title": "О красоте литургии: сила ароматов и звуков",
+      "summary": "Материал рассказывает о значении запахов и звуков в литургии, которые помогают почувствовать присутствие Бога и позволяют богослужению говорить и петь самой за себя.",
+      "category": "Россия",
+      "source": "Сибирская католическая газета",
+      "url": "https://sib-catholic.ru/sila-aromatov-i-kolokolchikov-o-krasote-liturgii/",
+      "publishedAt": "2026-12-19T08:46:31.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/chiesa/2026/12/19/il-prete-piu-visto-e-quello-che-nessuno-vede/",
+      "title": "Самый популярный священник и тот, кого никто не видит",
+      "summary": "В последние годы некоторые священники с большой аудиторией в интернете покинули служение. Их слова ставят под вопрос простую связь с соцсетями. Важный вопрос для всей Церкви: кто замечает труд священника, если его канал успешен?",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/chiesa/2026/12/19/il-prete-piu-visto-e-quello-che-nessuno-vede/",
+      "publishedAt": "2026-12-19T08:23:43.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/mondo/2026/12/19/gmg-2027-dalla-francia-3mila-giovani-in-partenza-per-seul-15-giorni-in-corea-per-diventare-testimoni-del-vangelo-nel-mondo/",
+      "title": "Всемирный день молодежи 2027: из Франции в Сеул отправятся 3000 молодых людей",
+      "summary": "Во Франции началась регистрация участников Всемирного дня молодежи 2027. Около 3000 французов отправятся в Корею на 15-дневное паломничество с 25 июля по 12 августа, чтобы стать свидетелями Евангелия в мире.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/mondo/2026/12/19/gmg-2027-dalla-francia-3mila-giovani-in-partenza-per-seul-15-giorni-in-corea-per-diventare-testimoni-del-vangelo-nel-mondo/",
+      "publishedAt": "2026-12-19T08:20:41.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://sib-catholic.ru/korrado-trabukki-myisli-o-svyashhenstve-v-yubiley-rukopolozheniya/",
+      "title": "Отец Коррадо Трабукки отмечает 55-летие священства и уезжает из России",
+      "summary": "19 декабря 2026 года отец Коррадо Трабукки, старейший священник Преображенской епархии, празднует 55-летие рукоположения и завершает служение в России, возвращаясь на родину в Италию.",
+      "category": "Россия",
+      "source": "Сибирская католическая газета",
+      "url": "https://sib-catholic.ru/korrado-trabukki-myisli-o-svyashhenstve-v-yubiley-rukopolozheniya/",
+      "publishedAt": "2026-12-19T01:00:15.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
     {
       "id": "https://sib-catholic.ru/19-dekabrya-102-ya-godovshhina-svyashhenstva-episkopa-ispovednika-aleksandra-hiryi/",
       "title": "19 декабря — 106-я годовщина священства епископа-исповедника Александра Хиры",
@@ -8,6 +74,17 @@
       "category": "Россия",
       "source": "Сибирская католическая газета",
       "url": "https://sib-catholic.ru/19-dekabrya-102-ya-godovshhina-svyashhenstva-episkopa-ispovednika-aleksandra-hiryi/",
+      "publishedAt": "2026-12-19T00:30:51.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://sib-catholic.ru/19-dekabrya-godovshhina-svyashhenstva-episkopa-ispovednika-aleksandra-hiryi/",
+      "title": "106-я годовщина священства епископа Александра Хиры",
+      "summary": "19 декабря отмечается 106-летие рукоположения в священники епископа-исповедника Александра Хиры, а также годовщина его епископской хиротонии, состоявшейся в этот же день 25 лет спустя.",
+      "category": "Россия",
+      "source": "Сибирская католическая газета",
+      "url": "https://sib-catholic.ru/19-dekabrya-godovshhina-svyashhenstva-episkopa-ispovednika-aleksandra-hiryi/",
       "publishedAt": "2026-12-19T00:30:51.000Z",
       "importance": 6,
       "aiProcessed": true
@@ -5422,83 +5499,6 @@
       "url": "https://sib-catholic.ru/8-dekabrya-neporochnoe-zachatie-presvyatoy-devyi-marii-torzhestvo/",
       "publishedAt": "2026-12-08T01:00:29.000Z",
       "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/asia-pacific/bishop-pleads-for-end-to-revenge-after-deadly-riots-in-indonesia-s-papua",
-      "title": "Епископ призывает прекратить месть после смертельных беспорядков в Папуа, Индонезия",
-      "summary": "Приходы открывают двери для семей-беженцев, а церковные лидеры в преимущественно христианском регионе Папуа требуют независимого расследования и предупреждают о риске этнических расправ.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/asia-pacific/bishop-pleads-for-end-to-revenge-after-deadly-riots-in-indonesia-s-papua",
-      "publishedAt": "2026-12-07T23:42:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/us/new-focus-president-jonathan-reyes-calls-cultural-moment-pivotal-as-young-people-convert",
-      "title": "Новый президент FOCUS берется за современные задачи евангелизации",
-      "summary": "Джонатан Рейес заявил, что если больше людей будет готово делиться верой, «мы увидим нечто удивительное».",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/us/new-focus-president-jonathan-reyes-calls-cultural-moment-pivotal-as-young-people-convert",
-      "publishedAt": "2026-12-07T23:02:00.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/christmas-season-begins-with-child-cancer-patients-at-the-vatican",
-      "title": "Дети с онкологическими заболеваниями зажгли рождественскую елку в Ватикане",
-      "summary": "Папа Лев XIV встретился с организаторами мероприятия перед церемонией зажжения и освящения рождественской елки и вертепа в Ватикане, которая состоялась в понедельник.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/christmas-season-begins-with-child-cancer-patients-at-the-vatican",
-      "publishedAt": "2026-12-07T22:22:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-s-december-2026-january-2027-liturgical-calendar",
-      "title": "Ватикан опубликовал литургический календарь Папы Льва XIV на конец 2026 — начало 2027 года",
-      "summary": "В календаре указаны главные литургические праздники, включая Рождество, торжество Пресвятой Богородицы и Богоявление, которые Папа Лев XIV будет отмечать в конце 2026 — начале 2027 года.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-s-december-2026-january-2027-liturgical-calendar",
-      "publishedAt": "2026-12-07T21:42:39.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/12/07/pope-nativity-scene-christmas-tree-speak-a-different-language/",
-      "title": "Папа: Рождественский вертеп и елка «говорят на разных языках»",
-      "summary": "В Ватикане зажгли огни рождественской елки, украшенной шарами, сделанными детьми, проходящими лечение в онкологических отделениях Италии. Одновременно была зажжена самая большая рождественская елка в мире на горе Ингино в Губбио.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/12/07/pope-nativity-scene-christmas-tree-speak-a-different-language/",
-      "publishedAt": "2026-12-07T20:10:18.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/africa/bishop-confirms-2-christians-beheaded-in-mozambique",
-      "title": "Епископ подтвердил обезглавливание двух христиан в Мозамбике",
-      "summary": "Епископ Мозамбика подтвердил факт обезглавливания двух христиан во время конференции в Католическом университете Мозамбика.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/africa/bishop-confirms-2-christians-beheaded-in-mozambique",
-      "publishedAt": "2026-12-07T19:23:52.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/vatican-city/news/2026-12/nativity-scene-christmas-tree-inaugurated-in-st-peter-square.html",
-      "title": "Вертеп и рождественская елка открыты на площади Святого Петра",
-      "summary": "Около 20 тысяч человек присутствовали на ежегодной церемонии открытия вертепа и зажжения рождественской елки на площади Святого Петра. Четыре ребенка, в том числе двое, проходящих лечение в онкологических отделениях, включили огни.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/nativity-scene-christmas-tree-inaugurated-in-st-peter-square.html",
-      "publishedAt": "2026-12-07T18:10:00.000Z",
-      "importance": 7,
       "aiProcessed": true
     }
   ]

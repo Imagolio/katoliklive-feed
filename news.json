@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-12-18T19:46:36.423Z",
+  "updatedAt": "2026-12-19T00:31:25.551Z",
   "news": [
+    {
+      "id": "https://sib-catholic.ru/19-dekabrya-102-ya-godovshhina-svyashhenstva-episkopa-ispovednika-aleksandra-hiryi/",
+      "title": "19 декабря — 106-я годовщина священства епископа-исповедника Александра Хиры",
+      "summary": "19 декабря 1920 года состоялось рукоположение в священники епископа Александра Хиры, выдающегося подвижника веры советского времени. В этот же день, но в 1945 году, он был рукоположен в епископы, что делает дату двойной годовщиной.",
+      "category": "Россия",
+      "source": "Сибирская католическая газета",
+      "url": "https://sib-catholic.ru/19-dekabrya-102-ya-godovshhina-svyashhenstva-episkopa-ispovednika-aleksandra-hiryi/",
+      "publishedAt": "2026-12-19T00:30:51.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/africa/democratic-republic-of-congo-s-cardinal-ambongo-bans-devotion-at-alleged-marian-apparition-site",
+      "title": "Кардинал Амбонго из Конго запретил почитание на месте предполагаемого явления Девы Марии",
+      "summary": "Кардинал ссылается на решение Ватикана и запрещает собрания на месте предполагаемого явления Девы Марии. В Египте открыт бесплатный медицинский центр, а в Багдаде назначен латинский архиепископ по решению Папы.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/africa/democratic-republic-of-congo-s-cardinal-ambongo-bans-devotion-at-alleged-marian-apparition-site",
+      "publishedAt": "2026-12-18T20:47:00.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/vatican/how-do-pope-leo-s-picks-for-the-next-consistory-change-the-college-of-cardinals",
+      "title": "Как выборы Папы Льва меняют состав Коллегии кардиналов?",
+      "summary": "На следующем консистории 22 февраля 2027 года число кардиналов-избирателей сократится до 122 по сравнению с 135 на последнем конклаве 2025 года. Представлен новый географический расклад состава Коллегии кардиналов.",
+      "category": "Ватикан",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/vatican/how-do-pope-leo-s-picks-for-the-next-consistory-change-the-college-of-cardinals",
+      "publishedAt": "2026-12-18T20:07:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/us/doj-report-people-groups-lost-bank-accounts-for-political-religious-views",
+      "title": "В США выявлены про-жизненные христианские организации в расследовании по отключению банковских услуг",
+      "summary": "Отчет прокурора США документирует случаи отключения банковских услуг про-жизненным и христианским организациям в период администрации Байдена.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/us/doj-report-people-groups-lost-bank-accounts-for-political-religious-views",
+      "publishedAt": "2026-12-18T19:27:00.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
     {
       "id": "https://www.ewtnnews.com/world/americas/cuban-opposition-group-calls-on-european-union-to-reconsider-its-policy-toward-cuba",
       "title": "Кубинская оппозиция призывает ЕС пересмотреть политику в отношении Кубы",
@@ -5455,50 +5499,6 @@
       "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/nativity-scene-christmas-tree-inaugurated-in-st-peter-square.html",
       "publishedAt": "2026-12-07T18:10:00.000Z",
       "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://cruxnow.com/vatican/2026/12/croatia-and-slovenia-to-see-pope-leo-xiv/",
-      "title": "Папа Лев XIV посетит Хорватию и Словению в мае — первые подтвержденные поездки на 2027 год",
-      "summary": "Ватикан подтвердил, что в мае Папа Лев XIV совершит поездки в Хорватию и Словению. Эти визиты привлекут внимание к крупному делу о злоупотреблениях, которое долгое время волнует Святой Престол.",
-      "category": "Ватикан",
-      "source": "Crux",
-      "url": "https://cruxnow.com/vatican/2026/12/croatia-and-slovenia-to-see-pope-leo-xiv/",
-      "publishedAt": "2026-12-07T17:11:42.000Z",
-      "importance": 8,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-urges-seminarians-to-revitalize-christianity-in-europe",
-      "title": "Лев XIV призывает семинаристов возродить христианство в Европе",
-      "summary": "Понтифик провел частную аудиенцию с представителями Ирландского, Шотландского и колледжа Беды, призывая будущих священников к обновлению христианской веры в Европе.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-urges-seminarians-to-revitalize-christianity-in-europe",
-      "publishedAt": "2026-12-07T17:04:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://cruxnow.com/church-in-europe/2026/12/notre-dame-cathedral/",
-      "title": "Нотр-Дам представил яркие современные витражи после споров о наследии",
-      "summary": "В Нотр-Даме установили новые витражи с яркими современными узорами, которые дополнили традиционные окна собора после длительных дискуссий о сохранении наследия.",
-      "category": "Мир",
-      "source": "Crux",
-      "url": "https://cruxnow.com/church-in-europe/2026/12/notre-dame-cathedral/",
-      "publishedAt": "2026-12-07T16:38:39.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://cruxnow.com/church-in-europe/2026/12/christmas-in-germany/",
-      "title": "Знаменитое имбирное печенье Ахена приносит вкус Рождества в Германию и за ее пределы",
-      "summary": "В преддверии праздников западногерманский город Ахен наполняется ароматом имбирного печенья — своей самой известной сладости, которая символизирует рождественское настроение в регионе и за его пределами.",
-      "category": "Мир",
-      "source": "Crux",
-      "url": "https://cruxnow.com/church-in-europe/2026/12/christmas-in-germany/",
-      "publishedAt": "2026-12-07T16:26:34.000Z",
-      "importance": 3,
       "aiProcessed": true
     }
   ]

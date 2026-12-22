@@ -1,6 +1,61 @@
 {
-  "updatedAt": "2026-12-22T02:41:29.282Z",
+  "updatedAt": "2026-12-22T10:17:34.430Z",
   "news": [
+    {
+      "id": "https://www.agensir.it/italia/2026/12/22/larte-di-tendere-alla-pace/",
+      "title": "Искусство стремиться к миру",
+      "summary": "В Италии выставлены деревянные панели, сделанные из разобранных ящиков с российскими боеприпасами, собранных волонтерами во время гуманитарных миссий в Украине. Экспозиция символизирует стремление к миру на фоне войны.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/italia/2026/12/22/larte-di-tendere-alla-pace/",
+      "publishedAt": "2026-12-22T09:09:36.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/italia/2026/12/22/salute-fais-i-presidi-medici-per-la-stomia-in-vendita-online-senza-adeguate-garanzie/",
+      "title": "Здоровье. Fais: «Медицинские изделия для стомии, продаваемые онлайн, без надлежащих гарантий»",
+      "summary": "Исследование выявило, что многие изделия для стомии, продаваемые в интернете, не имеют подтверждения соответствия медицинским стандартам, а продавцы часто предоставляют недостоверную информацию и контактные данные.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/italia/2026/12/22/salute-fais-i-presidi-medici-per-la-stomia-in-vendita-online-senza-adeguate-garanzie/",
+      "publishedAt": "2026-12-22T09:04:53.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/italia/2026/12/22/suicidio-assistito-in-toscana-card-lojudice-nessuno-puo-decidere-quando-morire/",
+      "title": "Суицид с помощью врача в Тоскане. Кардинал Лоджудиче: «Никто не может решать, когда умирать»",
+      "summary": "В Тоскане вновь обсуждается тема суицида с помощью врача после внедрения нового устройства для самоприменения смертельного препарата. Кардинал Лоджудиче выразил позицию против возможности решать время смерти.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/italia/2026/12/22/suicidio-assistito-in-toscana-card-lojudice-nessuno-puo-decidere-quando-morire/",
+      "publishedAt": "2026-12-22T09:02:45.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://sib-catholic.ru/ekkleziologiya-mitropolita-surozhskogo-antoniya-v-kontekste-slaboy-teologii/",
+      "title": "Экклезиология митрополита Сурожского Антония в контексте «слабой теологии»",
+      "summary": "Американский философ Джон Капуто, основатель «слабой теологии», и митрополит Сурожский Антоний были современниками, но не встречались. Рассматривается соотношение «слабой теологии» и понятия «бессильной Церкви», о которой говорил митрополит Антоний.",
+      "category": "Россия",
+      "source": "Сибирская католическая газета",
+      "url": "https://sib-catholic.ru/ekkleziologiya-mitropolita-surozhskogo-antoniya-v-kontekste-slaboy-teologii/",
+      "publishedAt": "2026-12-22T08:54:10.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://sib-catholic.ru/rozhdestvenskaya-vstrecha-papyi-rimskogo-s-kuriey-nadezhda-blagodarnost-edinstvo-foto/",
+      "title": "Рождественская встреча Папы Римского с Курией: надежда, благодарность, единство",
+      "summary": "21 декабря Папа Лев XIV встретился с руководством Римской Курии и Губернаторства Ватикана, обсудив природу Церкви, христианскую надежду и благодарность в традиционном рождественском обращении.",
+      "category": "Ватикан",
+      "source": "Сибирская католическая газета",
+      "url": "https://sib-catholic.ru/rozhdestvenskaya-vstrecha-papyi-rimskogo-s-kuriey-nadezhda-blagodarnost-edinstvo-foto/",
+      "publishedAt": "2026-12-22T08:29:30.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
     {
       "id": "https://www.ewtnnews.com/world/us/156-clergy-accused-of-sexual-abuse-in-detroit-since-1950s-archbishop-apologizes",
       "title": "156 священнослужителей обвинены в сексуальных домогательствах в Детройте с 1950-х годов; архиепископ приносит извинения",
@@ -5443,61 +5498,6 @@
       "source": "Пресс-служба Святого Престола",
       "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/10/261210b.html",
       "publishedAt": "2026-12-10T11:17:55.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/10/261210a.html",
-      "title": "Папа Римский встретился с руководителями и футболистами клубов Лацио и Рома",
-      "summary": "В Апостольском дворце Папа приветствовал руководителей, тренеров и игроков футбольных клубов Лацио и Рома, подчеркнув важность мира и единства в спорте.",
-      "category": "Ватикан",
-      "source": "Пресс-служба Святого Престола",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/10/261210a.html",
-      "publishedAt": "2026-12-10T11:16:45.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-jurists-legal-systems-human-dignity-truth-charity-safeguard.html",
-      "title": "Папа: Сила правовой системы измеряется защитой самых уязвимых",
-      "summary": "В обращении к членам Итальянского союза католических юристов Папа подчеркнул, что милосердие и истина должны направлять тех, кто работает в сфере права, чтобы защищать наиболее уязвимых.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-jurists-legal-systems-human-dignity-truth-charity-safeguard.html",
-      "publishedAt": "2026-12-10T11:14:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-urges-bishops-to-put-families-at-the-heart-of-pastoral.html",
-      "title": "Папа Лео XIV призывает епископов ставить семьи в центр пастырского обновления",
-      "summary": "Через десять лет после «Amoris Laetitia» Папа призывает местные Церкви опираться на опыт семей, поддерживать супругов и помогать жертвам домашнего насилия.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-urges-bishops-to-put-families-at-the-heart-of-pastoral.html",
-      "publishedAt": "2026-12-10T11:08:00.000Z",
-      "importance": 8,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/us/beyond-the-manger-zero-a-d-explores-the-danger-surrounding-jesus-birth",
-      "title": "Фильм «Нулевой год» раскрывает опасности вокруг рождения Иисуса",
-      "summary": "Новый фильм Angel Studios «Нулевой год» приглашает задуматься о трудностях и жертвах Святого Семейства в момент рождения Христа, показывая человечность и испытания Марии и Иосифа.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/us/beyond-the-manger-zero-a-d-explores-the-danger-surrounding-jesus-birth",
-      "publishedAt": "2026-12-10T11:00:00.000Z",
-      "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-professional-athletes-be-ambassadors-sport-that-unites.html",
-      "title": "Папа: Профессиональные спортсмены должны быть послами объединяющего спорта",
-      "summary": "На аудиенции Папа призвал клубы Лацио и Рома стать послами спорта, который объединяет людей, а не разъединяет, особенно в условиях растущей поляризации общества.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-professional-athletes-be-ambassadors-sport-that-unites.html",
-      "publishedAt": "2026-12-10T10:15:00.000Z",
       "importance": 7,
       "aiProcessed": true
     }

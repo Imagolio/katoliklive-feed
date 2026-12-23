@@ -1,6 +1,127 @@
 {
-  "updatedAt": "2026-12-23T01:25:23.385Z",
+  "updatedAt": "2026-12-23T10:06:24.664Z",
   "news": [
+    {
+      "id": "https://www.agensir.it/chiesa/2026/12/23/leone-xiv-lasciamoci-stupire-dal-bambino-gesu/",
+      "title": "Лев XIV: «Давайте удивимся Младенцу Иисусу»",
+      "summary": "Папа Лев XIV объяснил, что суть Рождества — Бог приходит к человеку, принимает нашу плоть и становится как мы. Это «самая глубокая тайна» праздника, выраженная простыми, но значимыми словами святого Альфонса Лигуори.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/chiesa/2026/12/23/leone-xiv-lasciamoci-stupire-dal-bambino-gesu/",
+      "publishedAt": "2026-12-23T09:58:45.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/mondo/2026/12/23/addio-clint-eastwood-narratore-di-tormenti-e-speranze-a-stelle-e-strisce/",
+      "title": "Прощание с Клинтом Иствудом, рассказчиком американских надежд и испытаний",
+      "summary": "В Калифорнии на 97-м году жизни скончался Клинт Иствуд — известный актер, режиссер, продюсер и композитор, обладатель четырех премий «Оскар» и Мемориальной премии Тальберга.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/mondo/2026/12/23/addio-clint-eastwood-narratore-di-tormenti-e-speranze-a-stelle-e-strisce/",
+      "publishedAt": "2026-12-23T09:58:07.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-at-audience-let-us-be-filled-with-wonder-at-baby-jesus.html",
+      "title": "Папа на аудиенции: Восхищение младенцем Иисусом",
+      "summary": "Папа Лев XIV размышляет о рождественском послании в своей последней общей аудиенции перед праздником Рождества Христова, призывая всех наполниться удивлением перед младенцем Иисусом.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-at-audience-let-us-be-filled-with-wonder-at-baby-jesus.html",
+      "publishedAt": "2026-12-23T09:40:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/pope/news/2026-12/cardinal-parolin-visits-children-patients-bambino-gesu.html",
+      "title": "Кардинал Паролин в больнице Bambino Gesù: «Приношу вам благословение Папы Льва»",
+      "summary": "Кардинал Государственный секретарь Пьетро Паролин посетил больницу Bambino Gesù на Яникулуме в Риме, передав рождественские поздравления Папы Льва XIV молодым пациентам и медицинскому персоналу.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/cardinal-parolin-visits-children-patients-bambino-gesu.html",
+      "publishedAt": "2026-12-23T09:02:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://sib-catholic.ru/trudnyie-voprosyi-amoris-laetitia/",
+      "title": "Amoris laetitia и помощь Таинств для разведенных второбрачных: разъяснения",
+      "summary": "Обсуждается, как понимать указания послесинодального увещания Amoris laetitia о доступе к Таинствам для разведенных, вступивших в новый брак. Рассматривается, изменилось ли учение Католической Церкви о браке. Ответ подготовлен русской службой Vatican News.",
+      "category": "Россия",
+      "source": "Сибирская католическая газета",
+      "url": "https://sib-catholic.ru/trudnyie-voprosyi-amoris-laetitia/",
+      "publishedAt": "2026-12-23T08:38:45.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/mondo/2026/12/23/sessantanni-di-musica-per-diffondere-il-vangelo/",
+      "title": "Шестьдесят лет музыки во славу Евангелия",
+      "summary": "23 декабря 1966 года основательница Движения Фоколяр Чиара Любич подарила барабан и гитару, что стало началом музыкального служения более 140 девушек по всему миру, посвященных распространению Евангелия через музыку.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/mondo/2026/12/23/sessantanni-di-musica-per-diffondere-il-vangelo/",
+      "publishedAt": "2026-12-23T08:31:10.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/italia/2026/12/23/non-numeri-ma-volti-e-storie/",
+      "title": "Не цифры, а лица и истории",
+      "summary": "В отчете Caritas Italiana отмечается, что тема бедности редко освещается в СМИ, а когда это происходит, часто подается неправильно, что может навредить самим нуждающимся. В отчете подчеркивается важность человеческого подхода к проблеме.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/italia/2026/12/23/non-numeri-ma-volti-e-storie/",
+      "publishedAt": "2026-12-23T08:29:40.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://sib-catholic.ru/poslanie-svyateyshego-ottsa-lva-xiv-predstavlyayushhee-itogovyiy-doklad-o-vstreche-po-sluchayu-desyatoy-godovshhinyi-poslaniya-amoris-laetitia-a-takzhe-sam-itogovyiy-doklad-10-dekabrya-2026/",
+      "title": "Послание Папы Льва XIV по итогам встречи к десятилетию Amoris laetitia",
+      "summary": "Папа Лев XIV направил послание патриархам и архиепископам с благодарностью за итоговый доклад и материалы встречи, посвященной десяти годам после публикации Amoris laetitia и совместному свидетельству Евангелия с семьями в современном мире.",
+      "category": "Россия",
+      "source": "Сибирская католическая газета",
+      "url": "https://sib-catholic.ru/poslanie-svyateyshego-ottsa-lva-xiv-predstavlyayushhee-itogovyiy-doklad-o-vstreche-po-sluchayu-desyatoy-godovshhinyi-poslaniya-amoris-laetitia-a-takzhe-sam-itogovyiy-doklad-10-dekabrya-2026/",
+      "publishedAt": "2026-12-23T08:27:51.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/italia/2026/12/23/raccontare-le-poverta-ancorando-ogni-numero-a-un-volto/",
+      "title": "Рассказывать о бедности, связывая каждое число с лицом",
+      "summary": "Ежегодно сотрудники ISTAT проводят интервью с десятками тысяч семей, задавая вопросы о доходах, отоплении и задолженностях. Заполнение анкеты занимает не менее часа и требует откровенности перед незнакомцем. Это важный социальный опрос.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/italia/2026/12/23/raccontare-le-poverta-ancorando-ogni-numero-a-un-volto/",
+      "publishedAt": "2026-12-23T08:27:03.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://sib-catholic.ru/o-naznachenii-kardinala-kristofa-pera-spetsialnyim-poslannikom-papyi-rimskogo-na-yubileynyih-torzhestvah-v-moskve/",
+      "title": "Кардинал Кристоф Пьер назначен специальным посланником Папы на юбилей в Москве",
+      "summary": "Папа Лев XIV назначил кардинала Кристофа Пьера своим легатом на торжества по случаю 25-летия митрополии и учреждения четырех католических епархий в России. Юбилей состоится 11 февраля 2027 года в кафедральном соборе Непорочного Зачатия.",
+      "category": "Россия",
+      "source": "Сибирская католическая газета",
+      "url": "https://sib-catholic.ru/o-naznachenii-kardinala-kristofa-pera-spetsialnyim-poslannikom-papyi-rimskogo-na-yubileynyih-torzhestvah-v-moskve/",
+      "publishedAt": "2026-12-23T06:17:56.000Z",
+      "importance": 8,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://sib-catholic.ru/lev-xiv-obedinil-dve-papskie-akademii/",
+      "title": "Папа Лев XIV объединил Папские академии наук и общественных наук",
+      "summary": "22 декабря Папа Лев XIV издал документ об объединении Папской академии наук и Папской академии общественных наук в единую структуру для развития междисциплинарного диалога и служения миру. Академия получит публичную каноническую и гражданско-правовую правосубъектность.",
+      "category": "Россия",
+      "source": "Сибирская католическая газета",
+      "url": "https://sib-catholic.ru/lev-xiv-obedinil-dve-papskie-akademii/",
+      "publishedAt": "2026-12-23T05:53:11.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
     {
       "id": "https://www.ewtnnews.com/world/asia-pacific/new-chinese-app-would-have-priests-log-locations-worshippers-check-in",
       "title": "В Китае разрабатывается приложение для контроля священников и прихожан",
@@ -5378,127 +5499,6 @@
       "url": "https://aleteia.org/2026/12/11/how-can-god-hear-all-our-christmas-prayers-c-s-lewis-explains/",
       "publishedAt": "2026-12-11T11:25:23.000Z",
       "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/12/11/pope-leo-cites-pascal-force-without-justice-is-tyranny/",
-      "title": "Папа Лев XIV цитирует Паскаля: сила без справедливости — это тирания",
-      "summary": "Папа Лев XIV на встрече с итальянскими католическими юристами в Ватикане подчеркнул, что закон существует в отношениях между людьми и опирается на справедливость, цитируя французского философа Блеза Паскаля.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/12/11/pope-leo-cites-pascal-force-without-justice-is-tyranny/",
-      "publishedAt": "2026-12-11T11:22:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/church/news/2026-12/news-from-the-orient-christmas-tree-lightning-holy-land-hope.html",
-      "title": "Новости Восточных Церквей — 11 декабря 2026 года",
-      "summary": "В этом выпуске новостей Восточных Церквей, подготовленных совместно с L’Œuvre d’Orient, христианская община во второй раз подряд провела традиционное зажжение рождественской елки.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/church/news/2026-12/news-from-the-orient-christmas-tree-lightning-holy-land-hope.html",
-      "publishedAt": "2026-12-11T11:13:00.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-rescript-vatican-employees-horizontal-levels.html",
-      "title": "Папа сократил срок ожидания для повышения оплаты труда сотрудников Ватикана",
-      "summary": "Папа Лев XIV утвердил решение, согласно которому сотрудники Апостольского Престола могут претендовать на повышение оплаты за заслуги каждые пять лет вместо десяти. Оценка будет индивидуальной, автоматические повышения исключены.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-rescript-vatican-employees-horizontal-levels.html",
-      "publishedAt": "2026-12-11T11:09:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://sib-catholic.ru/hristianskaya-semya-blagaya-vest-dlya-chelovecheskoy-lyubvi/",
-      "title": "Христианская семья – благая весть для человеческой любви",
-      "summary": "Папа Лев в письме епископам поблагодарил их за работу над итогами встречи по Amoris laetitia и отметил необходимость продолжать обсуждение открытых вопросов, связанных с христианской семьей.",
-      "category": "Ватикан",
-      "source": "Сибирская католическая газета",
-      "url": "https://sib-catholic.ru/hristianskaya-semya-blagaya-vest-dlya-chelovecheskoy-lyubvi/",
-      "publishedAt": "2026-12-11T11:07:31.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/italia/2026/12/11/sacerdoti-santi-beati-e-venerabili-in-mostra-146-volti-per-lincontro-dei-presbiteri-con-leone-xiv/",
-      "title": "Святые, блаженные и почитаемые священники: выставка 146 портретов к встрече пресвитеров с Леоном XIV",
-      "summary": "Выставка «История святости» представляет 146 итальянских священников — святых, блаженных и почитаемых, умерших с 1901 года. Среди них — пастыри, миссионеры, педагоги и мученики, сопровождающие встречу более трех тысяч пресвитеров с Леоном XIV.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/italia/2026/12/11/sacerdoti-santi-beati-e-venerabili-in-mostra-146-volti-per-lincontro-dei-presbiteri-con-leone-xiv/",
-      "publishedAt": "2026-12-11T11:03:45.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/mondo/2026/12/11/cisgiordania-ordine-di-malta-inaugurata-a-betlemme-una-nuova-ala-chirurgica-allospedale-della-sacra-famiglia/",
-      "title": "Западный берег: Орден Мальты открыл новый хирургический корпус в Госпитале Святого Семейства в Вифлееме",
-      "summary": "30 ноября в Госпитале Святого Семейства в Вифлееме, управляемом Орденом Мальты, открыли новый хирургический корпус, посвященный здоровью женщин и детей. Учреждение является центром материнства и неонатальной терапии.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/mondo/2026/12/11/cisgiordania-ordine-di-malta-inaugurata-a-betlemme-una-nuova-ala-chirurgica-allospedale-della-sacra-famiglia/",
-      "publishedAt": "2026-12-11T11:03:43.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/mondo/2026/12/11/natale-a-betlemme-padre-taym-parroco-una-speranza-che-resiste-alla-realta/",
-      "title": "Рождество в Вифлееме: отец Тайем (настоятел) — «надежда, которая противостоит реальности»",
-      "summary": "5 декабря в Вифлееме зажгли рождественскую елку на площади Вифлеемской ясли, а в первое воскресенье Адвента состоялся торжественный вход Хранителя Святой Земли отца Франческо Йелпо, открывший рождественские празднования в городе рождения Иисуса.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/mondo/2026/12/11/natale-a-betlemme-padre-taym-parroco-una-speranza-che-resiste-alla-realta/",
-      "publishedAt": "2026-12-11T11:00:39.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/americas/pilgrims-from-around-the-world-visit-the-virgin-of-guadalupe-s-shrine-in-mexico",
-      "title": "Паломничества в разгаре у святилища Девы Гваделупской в Мехико",
-      "summary": "Католики со всего мира делятся с EWTN News причинами своего паломничества к базилике Девы Гваделупской в Мехико — одному из важнейших центров католического почитания.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/americas/pilgrims-from-around-the-world-visit-the-virgin-of-guadalupe-s-shrine-in-mexico",
-      "publishedAt": "2026-12-11T11:00:00.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-beekeepers-environment-climate-change-bees-honey-wax.html",
-      "title": "Папа к пчеловодам: Ваш труд — акт любви к нашему общему дому",
-      "summary": "На встрече с представителями европейских и словенских пчеловодов Папа Лев XIV подчеркнул важность пчел для окружающей среды и поддержал пчеловодов в их деятельности.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-beekeepers-environment-climate-change-bees-honey-wax.html",
-      "publishedAt": "2026-12-11T11:00:00.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/12/11/the-cutest-little-priests-youll-see-this-christmas/",
-      "title": "Самые милые «священники» на это Рождество",
-      "summary": "Двухлетний мальчик захотел стать священником на Хэллоуин, вдохновившись своим приходским священником. После изготовления домашнего облачения он стал носить его дома, проявляя все большее увлечение ролью.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/12/11/the-cutest-little-priests-youll-see-this-christmas/",
-      "publishedAt": "2026-12-11T10:54:21.000Z",
-      "importance": 3,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/12/11/leo-xiv-families-must-be-accompanied-protected-and-supported/",
-      "title": "Папа Лев XIV: Семьи должны получать сопровождение, защиту и поддержку",
-      "summary": "10 декабря Папа Лев XIV опубликовал письмо, приуроченное к 10-летию апостольского послания «Amoris laetitia» Папы Франциска. В письме подчеркивается важность любви, брака и семейной жизни, а также необходимость поддержки семей.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/12/11/leo-xiv-families-must-be-accompanied-protected-and-supported/",
-      "publishedAt": "2026-12-11T10:50:42.000Z",
-      "importance": 7,
       "aiProcessed": true
     }
   ]

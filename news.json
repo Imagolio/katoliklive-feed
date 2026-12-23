@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-12-22T19:21:36.025Z",
+  "updatedAt": "2026-12-23T01:25:23.385Z",
   "news": [
+    {
+      "id": "https://www.ewtnnews.com/world/asia-pacific/new-chinese-app-would-have-priests-log-locations-worshippers-check-in",
+      "title": "В Китае разрабатывается приложение для контроля священников и прихожан",
+      "summary": "Мини-программа WeChat из Уханя позволит священникам отмечать местоположение, прихожанам — регистрироваться, а также сообщать о нарушениях религиозных правил с фото-доказательствами.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/asia-pacific/new-chinese-app-would-have-priests-log-locations-worshippers-check-in",
+      "publishedAt": "2026-12-22T22:56:43.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/us/senate-confirms-cissie-graham-lynch-as-u-s-international-religious-freedom-ambassador",
+      "title": "Сенат США утвердил Сисси Грэм Линч послом по международной религиозной свободе",
+      "summary": "Посол будет представлять США в вопросах религиозной свободы и интегрировать эти приоритеты в американскую внешнюю политику.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/us/senate-confirms-cissie-graham-lynch-as-u-s-international-religious-freedom-ambassador",
+      "publishedAt": "2026-12-22T21:13:32.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/us/pennsylvania-teenager-with-deadly-diagnosis-could-be-made-a-saint",
+      "title": "Подросток из Пенсильвании, потенциальный первый святой поколения Z, отличался глубокой верой, говорит архиепископ",
+      "summary": "Архиепископ Нельсон Перес из Филадельфии, курирующий процесс беатификации Марии Миддлтон, поделился воспоминаниями о ее живой вере и любви к Богу.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/us/pennsylvania-teenager-with-deadly-diagnosis-could-be-made-a-saint",
+      "publishedAt": "2026-12-22T20:07:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-merges-vatican-academies-of-sciences-and-social-sciences",
+      "title": "Папа Лев XIV объединяет ватиканские академии наук и общественных наук",
+      "summary": "Создается новая институция с 140 членами и единым канцлером, при этом сохраняется научная автономия и историческая идентичность обеих академий.",
+      "category": "Ватикан",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-merges-vatican-academies-of-sciences-and-social-sciences",
+      "publishedAt": "2026-12-22T19:27:00.000Z",
+      "importance": 8,
+      "aiProcessed": true
+    },
     {
       "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-meets-youngest-ever-formula-1-champion",
       "title": "Папа Лев XIV встретился с самым молодым чемпионом Формулы-1",
@@ -5455,50 +5499,6 @@
       "url": "https://aleteia.org/2026/12/11/leo-xiv-families-must-be-accompanied-protected-and-supported/",
       "publishedAt": "2026-12-11T10:50:42.000Z",
       "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-keep-doors-open-to-victims-of-abuse-in-consecrated-life.html",
-      "title": "Папа призывает не закрывать двери жертвам насилия в посвященной жизни",
-      "summary": "Папа Лев XIV обратился к 350 посвященным лицам, епископам и экспертам, призывая не бояться вмешиваться и поддерживать жертв сексуального, властного и совестного насилия, заверяя их, что они не одиноки.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-keep-doors-open-to-victims-of-abuse-in-consecrated-life.html",
-      "publishedAt": "2026-12-11T10:38:00.000Z",
-      "importance": 8,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-christmas-concert-artists-supporting-education-sign-peace.html",
-      "title": "Папа участникам рождественского концерта: Поддержка образования — знак мира",
-      "summary": "Обращаясь к артистам и фондам, поддерживающим рождественский концерт в зале Павла VI, Папа Лев XIV подчеркнул, что взаимное слушание помогает всем осознать общее призвание строить мир в духе подлинного мира.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-christmas-concert-artists-supporting-education-sign-peace.html",
-      "publishedAt": "2026-12-11T09:29:00.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/chiesa/2026/12/11/maria-sacerdoti-cinque-modi-di-stare-croce-cenacolo/",
-      "title": "Мария и священники: пять способов пребывания от Креста до Тайной вечери",
-      "summary": "В христианской вере глаголы отражают внутреннее состояние души и отношение к Богу. Рассматривая образ Марии из Назарета, раскрываются пять способов духовного пребывания, от Креста до Тайной вечери.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/chiesa/2026/12/11/maria-sacerdoti-cinque-modi-di-stare-croce-cenacolo/",
-      "publishedAt": "2026-12-11T08:50:52.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/italia/2026/12/11/sacerdoti-leone-xiv-carezza-parola-che-incoraggia/",
-      "title": "Священники у Папы Льва XIV: поддержка и ободрение",
-      "summary": "Перед встречей итальянских священников с Папой Львом XIV ожидается не только слово, но и глубокая духовная поддержка, выраженная в простом и искреннем общении.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/italia/2026/12/11/sacerdoti-leone-xiv-carezza-parola-che-incoraggia/",
-      "publishedAt": "2026-12-11T08:45:23.000Z",
-      "importance": 5,
       "aiProcessed": true
     }
   ]

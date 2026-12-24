@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2026-12-23T19:01:19.067Z",
+  "updatedAt": "2026-12-24T01:29:52.236Z",
   "news": [
+    {
+      "id": "https://cruxnow.com/church-in-the-americas/2026/12/catholic-charities-try-bring-christmas-cheer-to-venezuela-six-months-after-earthquakes/",
+      "title": "Католические благотворительные организации помогают Венесуэле спустя шесть месяцев после землетрясений",
+      "summary": "Шесть месяцев после разрушительных землетрясений католические благотворительные организации оказывают помощь в восстановлении пострадавших районов Венесуэлы, принося рождественское настроение нуждающимся.",
+      "category": "Мир",
+      "source": "Crux",
+      "url": "https://cruxnow.com/church-in-the-americas/2026/12/catholic-charities-try-bring-christmas-cheer-to-venezuela-six-months-after-earthquakes/",
+      "publishedAt": "2026-12-24T00:47:59.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/us/house-democrats-confirm-plans-to-push-abortion-bills-in-first-100-days",
+      "title": "Демократы в Палате представителей США планируют принять законопроекты по абортам в первые 100 дней",
+      "summary": "Избранный лидер большинства в Палате представителей Кэтрин Кларк заявила, что демократы будут считать репродуктивные права неотложным приоритетом и базовым правом человека.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/us/house-democrats-confirm-plans-to-push-abortion-bills-in-first-100-days",
+      "publishedAt": "2026-12-23T22:56:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/asia-pacific/hong-kong-cardinal-christmas-message-warns-security-focus-hurts-morale",
+      "title": "Рождественское послание кардинала Гонконга: акцент на безопасности снижает моральный дух",
+      "summary": "Кардинал Стивен Чоу призвал к внутреннему миру вместо внешней безопасности. Правительство Гонконга быстро отреагировало после его заявления, которое прозвучало на фоне госпитализации заключенного католического издателя Джимми Лая.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/asia-pacific/hong-kong-cardinal-christmas-message-warns-security-focus-hurts-morale",
+      "publishedAt": "2026-12-23T22:16:00.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/us/u-s-bishop-s-migration-committee-criticizes-trump-administration-s-plan-to-deport-4-400-somalis",
+      "title": "Комитет епископов США по миграции раскритиковал план администрации Трампа депортировать 4400 сомалийцев",
+      "summary": "Епископ Брендан Кахилл назвал попытку массовой депортации представителей одной национальности дискриминационной и морально неприемлемой.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/us/u-s-bishop-s-migration-committee-criticizes-trump-administration-s-plan-to-deport-4-400-somalis",
+      "publishedAt": "2026-12-23T21:36:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://sib-catholic.ru/rozhdestvenskie-prazdniki-v-krugu-semi-instruktsiya/",
+      "title": "Рождественские праздники в кругу семьи: инструкция по подготовке",
+      "summary": "Празднование Рождества начинается вечером 24 декабря — в Сочельник. Рекомендуется принести из храма освященную воду и рождественский хлеб (облатки). По традиции в этот день убирают и украшают дом, наряжают елку.",
+      "category": "Россия",
+      "source": "Сибирская католическая газета",
+      "url": "https://sib-catholic.ru/rozhdestvenskie-prazdniki-v-krugu-semi-instruktsiya/",
+      "publishedAt": "2026-12-23T21:20:14.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/europe/bishop-of-lourdes-urges-caution-regarding-alleged-visionary-and-her-association",
+      "title": "Епископ Лурда призывает к осторожности в отношении предполагаемой видящей и ее ассоциации",
+      "summary": "Епископ Жан-Марк Микас предупредил об ассоциации «Союз объединенных сердец», которая сейчас находится под расследованием Дикастерии по доктрине веры.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/europe/bishop-of-lourdes-urges-caution-regarding-alleged-visionary-and-her-association",
+      "publishedAt": "2026-12-23T20:56:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/us/pro-life-catholic-mom-confirmed-as-surgeon-general",
+      "title": "Католическая защитница жизни назначена генеральным хирургом США",
+      "summary": "Обзор последних новостей, связанных с защитой жизни и вопросами абортов, включая назначение католической матери на пост генерального хирурга США.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/us/pro-life-catholic-mom-confirmed-as-surgeon-general",
+      "publishedAt": "2026-12-23T20:16:03.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/europe/spiritual-abuse-difficult-to-define-psychologist-says",
+      "title": "Психолог объяснил сложности определения духовного насилия",
+      "summary": "Мигель Перладо отметил, что граница между здоровой духовностью и духовным насилием зависит от способа осуществления власти и выделил несколько признаков духовного насилия.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/europe/spiritual-abuse-difficult-to-define-psychologist-says",
+      "publishedAt": "2026-12-23T19:23:58.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
     {
       "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-speaks-with-zelenskyy-voices-hope-for-lasting-ceasefire",
       "title": "Папа Лев XIV обсудил с Зеленским надежду на длительное прекращение огня",
@@ -5411,94 +5499,6 @@
       "url": "https://www.agensir.it/italia/2026/12/12/don-bignami-cei-lavoro-ritrovare-anima-e-creativita/",
       "publishedAt": "2026-12-12T08:07:36.000Z",
       "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/italia/2026/12/12/libri-crescere-nella-speranza-grazie-alla-fede/",
-      "title": "Книги – Расти в надежде. Благодаря вере",
-      "summary": "Книга «Если не увижу, не поверю» рассказывает истории детей и помогает понять, что абсолютные и разделяющие категории устарели и, возможно, никогда не были истинными. Текст и иллюстрации способствуют осмыслению веры и надежды.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/italia/2026/12/12/libri-crescere-nella-speranza-grazie-alla-fede/",
-      "publishedAt": "2026-12-12T08:07:24.000Z",
-      "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/italia/2026/12/12/banche-piu-grandi-ma-questa-ricetta-non-basta/",
-      "title": "Банки становятся крупнее, но этого недостаточно",
-      "summary": "Термин «банковское риско» прочно вошел в описание финансовых процессов в Италии, отражая динамику слияний и альянсов. Однако такой подход может вводить в заблуждение, концентрируя внимание лишь на отдельных операциях.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/italia/2026/12/12/banche-piu-grandi-ma-questa-ricetta-non-basta/",
-      "publishedAt": "2026-12-12T08:07:12.000Z",
-      "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/italia/2026/12/12/pil-che-cosa-significa-per-i-cittadini-nel-2027-leconomia-mondiale-crescera-del-33-litalia-solo-dello-06/",
-      "title": "ВВП: что он значит для граждан? В 2027 году мировая экономика вырастет на 3,3%, Италия – только на 0,6%",
-      "summary": "ВВП измеряет стоимость конечных товаров и услуг, произведенных в стране за год. Прогноз на 2027 год: мировой рост составит 3,3%, в то время как Италия ожидает лишь 0,6% роста экономики.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/italia/2026/12/12/pil-che-cosa-significa-per-i-cittadini-nel-2027-leconomia-mondiale-crescera-del-33-litalia-solo-dello-06/",
-      "publishedAt": "2026-12-12T08:06:06.000Z",
-      "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/europa/2026/12/12/la-strage-dei-bambini-mons-rjabucha-zaporizhzhia-non-ci-sono-parole-al-dolore-ma-nessuno-mai-e-riuscito-a-fermare-la-vita/",
-      "title": "Резня детей. Монс. Рябуча (Запорожье): «Нет слов для боли, но жизнь никто не смог остановить»",
-      "summary": "Дрон в дневное время атаковал людей у рождественской елки в Запорожье, ранив мать и двоих маленьких детей. Это был первый главный городской праздник с начала конфликта. Монсеньор Рябуча выразил скорбь и надежду на жизнь.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/europa/2026/12/12/la-strage-dei-bambini-mons-rjabucha-zaporizhzhia-non-ci-sono-parole-al-dolore-ma-nessuno-mai-e-riuscito-a-fermare-la-vita/",
-      "publishedAt": "2026-12-12T08:04:13.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/us/pope-leo-xiv-orders-apostolic-visitation-to-diocese-of-las-cruces-new-mexico-after-local",
-      "title": "Папа Лев XIV назначил апостольский визит в епархию Лас-Крусес, Нью-Мексико после жалоб местных жителей",
-      "summary": "Епархия Нью-Мексико столкнулась с «сложными ситуациями», включая финансовый кризис, сообщил на этой неделе ее епископ. Папа Лев XIV назначил апостольский визит для выяснения обстоятельств.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/us/pope-leo-xiv-orders-apostolic-visitation-to-diocese-of-las-cruces-new-mexico-after-local",
-      "publishedAt": "2026-12-11T22:50:24.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/irish-priest-who-taught-generations-of-missionaries-in-kenya-dies-at-90",
-      "title": "Умер 90-летний ирландский священник, обучавший поколения миссионеров в Кении",
-      "summary": "Ирландский священник, посвятивший жизнь миссиям в Кении, скончался в возрасте 90 лет. В новостях также: запрет использования телефонов на мессе на Филиппинах и повторный акт вандализма статуи Девы Марии в Бельгии.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/irish-priest-who-taught-generations-of-missionaries-in-kenya-dies-at-90",
-      "publishedAt": "2026-12-11T22:12:50.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/us/oakland-bishop-barber-urges-states-to-opt-into-tax-credit-benefiting-catholic-schools",
-      "title": "Епископ Окленда Барбер призывает штаты поддержать налоговые льготы для католических школ",
-      "summary": "Обзор последних новостей о католическом образовании в США: епископ Барбер выступает за расширение налоговых кредитов, которые помогут католическим школам.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/us/oakland-bishop-barber-urges-states-to-opt-into-tax-credit-benefiting-catholic-schools",
-      "publishedAt": "2026-12-11T21:18:37.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/italia/2026/12/11/sacerdoti-a-roma-lincontro-con-papa-leone-xiv-insieme-per-essere-al-servizio-del-popolo-di-dio/",
-      "title": "Священники встретились с Папой Львом XIV в Риме: «Вместе, чтобы служить народу Божьему»",
-      "summary": "Встреча священников из итальянских епархий с Папой Львом XIV в Риме была посвящена братству, общей молитве и осознанию призвания, а также важности служения и построения общин.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/italia/2026/12/11/sacerdoti-a-roma-lincontro-con-papa-leone-xiv-insieme-per-essere-al-servizio-del-popolo-di-dio/",
-      "publishedAt": "2026-12-11T20:50:13.000Z",
-      "importance": 6,
       "aiProcessed": true
     }
   ]

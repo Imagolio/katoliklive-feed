@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2026-12-25T01:21:11.687Z",
+  "updatedAt": "2026-12-25T10:38:14.888Z",
   "news": [
+    {
+      "id": "https://www.agensir.it/chiesa/2026/12/25/padre-pio-e-il-natale-lattesa-la-novena-la-commozione-davanti-a-gesu-bambino/",
+      "title": "Падре Пио и Рождество: ожидание, новенна и трепет перед Младенцем Иисусом",
+      "summary": "Падре Пио начинал ожидать Рождество сразу после окончания предыдущего. Для него рождение Иисуса было не просто праздником, а тайной, которую нужно созерцать и переживать с глубокой внутренней вовлеченностью, как показывают его письма и свидетельства современников.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/chiesa/2026/12/25/padre-pio-e-il-natale-lattesa-la-novena-la-commozione-davanti-a-gesu-bambino/",
+      "publishedAt": "2026-12-25T10:07:00.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-at-christmas-christ-is-free-from-every-logic-of-power",
+      "title": "Папа Лев XIV на Рождество: Христос свободен от всякой «логики власти»",
+      "summary": "В рождественской мессе понтифик подчеркнул ответственность христиан провозглашать неприкосновенное достоинство человека на фоне войн, несправедливости и технологических изменений.",
+      "category": "Ватикан",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-at-christmas-christ-is-free-from-every-logic-of-power",
+      "publishedAt": "2026-12-25T09:51:49.000Z",
+      "importance": 8,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-war-injustices-stem-from-failure-recognize-face-god-took-on.html",
+      "title": "Папа: Войны и несправедливости происходят из-за «неумения признать» лицо, которое Бог избрал",
+      "summary": "Папа Лев XIV, размышляя о рождении Иисуса в Рождество, призывает задуматься о том, что «божественный Младенец напоминает нам: в мире, где превозносят эффективность и личный успех, в центре истории остается человеческое лицо, требующее взгляда и любви».",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-war-injustices-stem-from-failure-recognize-face-god-took-on.html",
+      "publishedAt": "2026-12-25T09:45:00.000Z",
+      "importance": 8,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://cathmos.ru/bog-stal-chelovekom/",
+      "title": "Проповедь епископа Николая Дубинина в Рождественскую ночь: «Бог стал человеком, чтобы человек стал причастником Божественной жизни»",
+      "summary": "В Рождественскую ночь в кафедральном соборе епископ Николай Дубинин обратился к верующим с проповедью, подчеркнув важность воплощения Бога и призыв к причастию Божественной жизни.",
+      "category": "Россия",
+      "source": "Архиепархия Божией Матери в Москве",
+      "url": "https://cathmos.ru/bog-stal-chelovekom/",
+      "publishedAt": "2026-12-25T08:20:48.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://sib-catholic.ru/rozhdestvo-vremya-chudes-angelov-i-imbirnogo-pechenya/",
+      "title": "Рождество — время чудес, ангелов и имбирного печенья",
+      "summary": "Рождество богато традициями, включая кулинарные. Особое внимание уделено имбирному печенью и пряникам, ставшим символом праздника в Европе и набирающим популярность в России.",
+      "category": "Россия",
+      "source": "Сибирская католическая газета",
+      "url": "https://sib-catholic.ru/rozhdestvo-vremya-chudes-angelov-i-imbirnogo-pechenya/",
+      "publishedAt": "2026-12-25T08:16:35.000Z",
+      "importance": 4,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://e-church.ru/news/7418/",
+      "title": "Святейший Отец: Рождество напоминает, что мы не одиноки",
+      "summary": "Папа Римский в Рождественскую ночь напомнил, что рождение Иисуса обновляет сердца и общины, укрепляя чувство единства и поддержки среди верующих.",
+      "category": "Россия",
+      "source": "Электронная Церковь",
+      "url": "https://e-church.ru/news/7418/",
+      "publishedAt": "2026-12-25T08:12:27.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://sib-catholic.ru/v-glavnom-hrame-preobrazhenskoy-eparhii-vstretili-rozhdestvo-hristovo-foto-2/",
+      "title": "В главном храме Преображенской епархии отметили Рождество Христово",
+      "summary": "24 декабря 2026 года в Кафедральном соборе Новосибирска прошла торжественная Месса Навечерия Рождества Христова, возглавляемая епископом Иосифом Вертом. Богослужение сопровождалось театрализованным представлением по традиции св. Франциска Ассизского.",
+      "category": "Россия",
+      "source": "Сибирская католическая газета",
+      "url": "https://sib-catholic.ru/v-glavnom-hrame-preobrazhenskoy-eparhii-vstretili-rozhdestvo-hristovo-foto-2/",
+      "publishedAt": "2026-12-25T04:29:37.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-christmas-reminds-us-that-we-are-no-longer-alone",
+      "title": "Папа Лев XIV: Рождество напоминает нам, что мы больше не одни",
+      "summary": "Папа призывает подражать пастухам Вифлеема и позволить «знаку», данному Богом в эту святую ночь, очистить наши глаза и сердца, чтобы глубже пережить радость Рождества.",
+      "category": "Ватикан",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-christmas-reminds-us-that-we-are-no-longer-alone",
+      "publishedAt": "2026-12-25T02:04:57.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
     {
       "id": "https://sib-catholic.ru/rozhdestvo-napominaet-chto-myi-ne-odinoki-propoved-papyi-lva-xiv-na-svyatoy-messe-v-vatikane-24-dekabrya-2026-goda/",
       "title": "Папа Лев XIV возглавил ночную Мессу Рождества в Ватикане 24 декабря 2026 года",
@@ -5411,94 +5499,6 @@
       "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-may-our-hearts-filled-with-god-s-light-shine-on-world.html",
       "publishedAt": "2026-12-13T11:27:00.000Z",
       "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-angelus-appeal-serbia-latin-america-floods.html",
-      "title": "Папа молится за жертв наводнений в Латинской Америке и взрыва в Сербии",
-      "summary": "Папа Лео XIV возносит молитвы за пострадавших от взрыва в Белграде и от сильных дождей с наводнениями в странах Латинской Америки.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-angelus-appeal-serbia-latin-america-floods.html",
-      "publishedAt": "2026-12-13T11:21:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-announces-7-new-cardinals.html",
-      "title": "Папа Лео XIV создаст 7 новых кардиналов в феврале",
-      "summary": "Папа Лео XIV объявил, что 22 февраля на консистории кардиналов будет создано семь новых кардиналов.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-announces-7-new-cardinals.html",
-      "publishedAt": "2026-12-13T11:19:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-appoints-john-brown-apostolic-nuncio-australia.html",
-      "title": "Папа назначил архиепископа Брауна новым Апостольским нунцием в Австралии",
-      "summary": "Папа Лео XIV назначил архиепископа Чарльза Джона Брауна новым Апостольским нунцием в Австралии.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-appoints-john-brown-apostolic-nuncio-australia.html",
-      "publishedAt": "2026-12-13T11:04:26.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/us/the-chosen-creator-hopes-christmas-special-reminds-viewers-of-enduring-hope-in-christ",
-      "title": "Создатель «Избранных» надеется, что рождественский спецвыпуск напомнит зрителям о неизменной надежде во Христе",
-      "summary": "Даллас Дженкинс, создатель сериала «Избранные», рассказал о вере, надежде и вечном послании рождественского спецвыпуска «Избранные: Три царя» и о том, чему сегодня учит путь волхвов.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/us/the-chosen-creator-hopes-christmas-special-reminds-viewers-of-enduring-hope-in-christ",
-      "publishedAt": "2026-12-13T11:00:00.000Z",
-      "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://sib-catholic.ru/trete-voskresene-adventa-gaudete/",
-      "title": "Третье воскресенье Адвента Gaudete (13 декабря 2026 года)",
-      "summary": "В третье воскресенье Адвента литургический цвет облачений меняется с фиолетового на розовый, что символизирует радость этого дня. Воскресенье Gaudete отмечает духовную радость, связанную с приближением Рождества и поддержкой в посте.",
-      "category": "Россия",
-      "source": "Сибирская католическая газета",
-      "url": "https://sib-catholic.ru/trete-voskresene-adventa-gaudete/",
-      "publishedAt": "2026-12-13T01:00:48.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://cruxnow.com/news-analysis/2026/12/can-the-church-discuss-amoris-laetitia-without-conflict/",
-      "title": "Можно ли обсуждать «Amoris Laetitia» без конфликтов?",
-      "summary": "Спустя десять лет после публикации «Amoris Laetitia» она продолжает вызывать споры в Католической Церкви.",
-      "category": "Мир",
-      "source": "Crux",
-      "url": "https://cruxnow.com/news-analysis/2026/12/can-the-church-discuss-amoris-laetitia-without-conflict/",
-      "publishedAt": "2026-12-12T23:59:35.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://cruxnow.com/church-in-asia/2026/12/indias-karnataka-state-legislature-votes-to-repeal-controversial-2022-anti-conversion-law/",
-      "title": "Законодательное собрание штата Карнатака в Индии отменило спорный закон 2022 года об антиконверсии",
-      "summary": "Католические епископы Индии выразили надежду, что отмена закона об антиконверсии принесет облегчение христианам и другим религиозным меньшинствам, обеспокоенным нарушениями их основных прав.",
-      "category": "Мир",
-      "source": "Crux",
-      "url": "https://cruxnow.com/church-in-asia/2026/12/indias-karnataka-state-legislature-votes-to-repeal-controversial-2022-anti-conversion-law/",
-      "publishedAt": "2026-12-12T23:48:28.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/chiesa/2026/12/12/papa-a-santa-lucia-don-carosi-parroco-ci-aiutera-a-camminare-insieme/",
-      "title": "Папа в Санта-Лючии: дон Карози (парох), «он поможет нам идти вместе»",
-      "summary": "Дон Симоне Карози, недавно ставший парохом Санта-Лючии, назвал визит Папы Льва XIV в эту римскую приходскую общину особым подарком и отметил, что святой Лючия, в честь которой празднуют в этот день, наверняка заступалась за этот дар Божий.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/chiesa/2026/12/12/papa-a-santa-lucia-don-carosi-parroco-ci-aiutera-a-camminare-insieme/",
-      "publishedAt": "2026-12-12T19:00:00.000Z",
-      "importance": 5,
       "aiProcessed": true
     }
   ]

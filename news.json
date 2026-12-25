@@ -1,6 +1,83 @@
 {
-  "updatedAt": "2026-12-24T18:46:29.994Z",
+  "updatedAt": "2026-12-25T01:21:11.687Z",
   "news": [
+    {
+      "id": "https://sib-catholic.ru/rozhdestvo-napominaet-chto-myi-ne-odinoki-propoved-papyi-lva-xiv-na-svyatoy-messe-v-vatikane-24-dekabrya-2026-goda/",
+      "title": "Папа Лев XIV возглавил ночную Мессу Рождества в Ватикане 24 декабря 2026 года",
+      "summary": "24 декабря Папа Лев XIV провел торжественную ночную Мессу в базилике Святого Петра, в которой участвовали шесть тысяч верующих, а еще четыре тысячи паломников смотрели трансляцию на площади Святого Петра. В проповеди он подчеркнул, что Рождество напоминает о том, что мы не одиноки.",
+      "category": "Ватикан",
+      "source": "Сибирская католическая газета",
+      "url": "https://sib-catholic.ru/rozhdestvo-napominaet-chto-myi-ne-odinoki-propoved-papyi-lva-xiv-na-svyatoy-messe-v-vatikane-24-dekabrya-2026-goda/",
+      "publishedAt": "2026-12-24T23:34:52.000Z",
+      "importance": 8,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/chiesa/2026/12/24/notte-di-natale-leone-xiv-servire-cristo-la-dove-lumanita-e-ferita-e-umiliata/",
+      "title": "Папа Лев XIV: «Служить Христу там, где человечество ранено и унижено»",
+      "summary": "В рождественской проповеди Папа Лев XIV осмыслил рождение Иисуса как Божий ответ на неспособность человечества исцелить свои раны. Он цитировал Павла VI и святого Августина, призывая видеть в каждом человеке дар, который нужно принять.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/chiesa/2026/12/24/notte-di-natale-leone-xiv-servire-cristo-la-dove-lumanita-e-ferita-e-umiliata/",
+      "publishedAt": "2026-12-24T22:33:41.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/chiesa/2026/12/24/christmas-night-leo-xiv-serve-christ-wherever-humanity-is-wounded-or-humiliated/",
+      "title": "Папа Лев XIV: «Служить Христу там, где человечество страдает и унижено»",
+      "summary": "Папа Лев XIV в проповеди на Рождество, опираясь на древнее рождественское провозглашение, отметил важность служения Христу в местах человеческих страданий и унижений, сравнивая это с историей творения и великими событиями прошлого.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/chiesa/2026/12/24/christmas-night-leo-xiv-serve-christ-wherever-humanity-is-wounded-or-humiliated/",
+      "publishedAt": "2026-12-24T22:33:41.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-christs-birth-answers-longing-of-every-age-christmas-mass.html",
+      "title": "Папа: Рождение Христа отвечает на стремления людей всех времен и мест",
+      "summary": "Во время ночной Мессы на праздник Рождества Папа Лев XIV напомнил, что «мы больше не одиноки» и с Божьей помощью можем распутать сложные обстоятельства нашей жизни, превращая их в надежду.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-christs-birth-answers-longing-of-every-age-christmas-mass.html",
+      "publishedAt": "2026-12-24T21:58:00.000Z",
+      "importance": 8,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/chiesa/2026/12/24/e-nato-per-noi-cristo-signore/",
+      "title": "Рождество: Христос родился для нас",
+      "summary": "В размышлении о Рождестве описывается сцена в Вифлееме, где Иисус, рожденный в хлеву, лежит в яслях. Мария и Иосиф созерцают младенца, чье присутствие излучает нежность, любовь и мир.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/chiesa/2026/12/24/e-nato-per-noi-cristo-signore/",
+      "publishedAt": "2026-12-24T21:30:00.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/chiesa/2026/12/24/natale-e-riarmo-la-preghiera-di-benedetto-xvi-bruciare-gli-stivali-dei-soldati/",
+      "title": "Рождество и разоружение. Молитва Бенедикта XVI: сжечь солдатские сапоги",
+      "summary": "В рождественскую ночь 2011 года Бенедикт XVI в своей проповеди призвал к сожжению «палок палача, плащей, пропитанных кровью, и грохочущих сапог солдат». Эти слова звучат особенно актуально в дни Рождества.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/chiesa/2026/12/24/natale-e-riarmo-la-preghiera-di-benedetto-xvi-bruciare-gli-stivali-dei-soldati/",
+      "publishedAt": "2026-12-24T20:58:07.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/christmas-eve-festivities-underway-in-bethlehem",
+      "title": "В Вифлееме в этом году более яркое празднование Рождества",
+      "summary": "В отличие от предыдущих трех лет, когда публичные рождественские торжества в Вифлееме сначала отменяли, а затем разрешали в ограниченном формате, в этом году атмосфера была более праздничной и обнадеживающей.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/christmas-eve-festivities-underway-in-bethlehem",
+      "publishedAt": "2026-12-24T18:57:56.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
     {
       "id": "https://dscs.ru/archives/15021",
       "title": "Рождественское пастырское послание епископа Клеменса Пиккеля",
@@ -5422,83 +5499,6 @@
       "url": "https://www.agensir.it/chiesa/2026/12/12/papa-a-santa-lucia-don-carosi-parroco-ci-aiutera-a-camminare-insieme/",
       "publishedAt": "2026-12-12T19:00:00.000Z",
       "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-church-unity-more-precious-than-ever-in-a-divided-world",
-      "title": "Папа Лев XIV о единстве Церкви, синодальности и целибате священников на встрече с итальянским духовенством",
-      "summary": "Папа призвал к обновлению миссионерского рвения в условиях секуляризации, подчеркнул важность заботы о духовенстве в трудные времена и защитил единство Церкви, синодальность и целибат священников.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-church-unity-more-precious-than-ever-in-a-divided-world",
-      "publishedAt": "2026-12-12T18:30:00.000Z",
-      "importance": 8,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/pope/news/2026-12/our-lady-of-guadalupe-pope-speaks-by-phone-president-mexico.html",
-      "title": "Папа по телефону поговорил с президентом Мексики в праздник Девы Гваделупской",
-      "summary": "В день празднования Девы Гваделупской Папа Лев XIV подтвердил свою близость к народу Мексики, обсудив с президентом страны социально-политическую ситуацию и проблемы, связанные с конфликтами и наркопреступностью.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/pope/news/2026-12/our-lady-of-guadalupe-pope-speaks-by-phone-president-mexico.html",
-      "publishedAt": "2026-12-12T17:08:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://cathmos.ru/my-vse-zhivye-kamni-odnogo-zdaniya-v-moskve-otprazdnovali-27-yu-godovshhinu-osvyashheniya-kafedralnogo-sobora/",
-      "title": "В Москве отметили 27-ю годовщину освящения Кафедрального собора",
-      "summary": "В Москве прошло торжественное празднование 27-й годовщины освящения Кафедрального собора Непорочного Зачатия Пресвятой Девы Марии, символизирующего единство католической общины.",
-      "category": "Россия",
-      "source": "Архиепархия Божией Матери в Москве",
-      "url": "https://cathmos.ru/my-vse-zhivye-kamni-odnogo-zdaniya-v-moskve-otprazdnovali-27-yu-godovshhinu-osvyashheniya-kafedralnogo-sobora/",
-      "publishedAt": "2026-12-12T17:03:16.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/europe/politico-ranks-pope-leo-xiv-as-second-most-important-leader-in-europe",
-      "title": "Politico признал Папу Льва XIV вторым по значимости лидером Европы",
-      "summary": "СМИ отметило, что Святейший Отец демонстрирует «непреходящую силу морального авторитета» на фоне сложной ситуации в Европе, заняв второе место в рейтинге самых влиятельных европейских лидеров.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/europe/politico-ranks-pope-leo-xiv-as-second-most-important-leader-in-europe",
-      "publishedAt": "2026-12-12T17:00:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/us/cardinal-burke-launches-5-year-preparation-for-500th-anniversary-of-our-lady-of-guadalupe",
-      "title": "Кардинал Берк начинает пятилетнюю подготовку к 500-летию Девы Марии Гваделупской",
-      "summary": "Кардинал Реймонд Берк предложил пятилетний план духовной подготовки к 500-летию Девы Марии Гваделупской, которое отметят в 2031 году, призывая к усиленной марийной преданности.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/us/cardinal-burke-launches-5-year-preparation-for-500th-anniversary-of-our-lady-of-guadalupe",
-      "publishedAt": "2026-12-12T16:15:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-nativity-scene-is-living-sign-of-hope-light-for-our-world.html",
-      "title": "Папа: Рождественский вертеп — живой знак надежды и света для мира",
-      "summary": "Папа Лев XIV направил телеграмму участникам пятого Рождественского вертепа в Риме, подчеркнув, что этот обряд напоминает о том, что Иисус, Князь мира, рождается сегодня в наших сердцах.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-nativity-scene-is-living-sign-of-hope-light-for-our-world.html",
-      "publishedAt": "2026-12-12T15:54:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/us/new-york-city-council-approves-bill-to-provide-free-abortion-pills-to-minors",
-      "title": "Совет Нью-Йорка одобрил закон о бесплатных таблетках для аборта для несовершеннолетних",
-      "summary": "Нью-Йорк принял закон о бесплатном предоставлении таблеток для аборта несовершеннолетним, при этом Центр по контролю заболеваний второй год подряд не публикует отчет по абортам.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/us/new-york-city-council-approves-bill-to-provide-free-abortion-pills-to-minors",
-      "publishedAt": "2026-12-12T15:35:00.000Z",
-      "importance": 6,
       "aiProcessed": true
     }
   ]

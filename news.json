@@ -1,6 +1,171 @@
 {
-  "updatedAt": "2026-12-26T10:04:13.049Z",
+  "updatedAt": "2026-12-26T17:41:19.675Z",
   "news": [
+    {
+      "id": "https://www.vaticannews.va/en/vatican-city/news/2026-12/ukraine-apostolic-nuncio-kulbokas-christmas-truce-ended.html",
+      "title": "Архиепископ Кулбокас: Ракетные удары по Киеву после окончания рождественского перемирия в Украине",
+      "summary": "Апостольский нунций в Украине архиепископ Висвальдас Кулбокас рассказал о своем визите в Запорожье, где провел сочельник с латинской католической общиной и Рождество с грекокатоликами.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/ukraine-apostolic-nuncio-kulbokas-christmas-truce-ended.html",
+      "publishedAt": "2026-12-26T15:47:00.000Z",
+      "importance": 8,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/us/public-comment-closes-dec-28-on-new-rules-for-controversial-organ-procurment-method",
+      "title": "Католические биоэтики критикуют процедуру донорства органов",
+      "summary": "Техника, которая перезапускает сердце для сохранения органов при донорстве, при этом сознательно блокирует кровоток к мозгу, вызывает критику среди католических биоэтиков.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/us/public-comment-closes-dec-28-on-new-rules-for-controversial-organ-procurment-method",
+      "publishedAt": "2026-12-26T14:00:00.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/us/pope-leo-mourns-cardinal-rigali-philadelphia-archbishop-who-gave-years-of-service-to-church",
+      "title": "Папа Лев выражает соболезнования в связи с кончиной кардинала Ригали, архиепископа Филадельфии",
+      "summary": "Долгие годы служивший Церкви прелат скончался в Рождество в возрасте 91 года.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/us/pope-leo-mourns-cardinal-rigali-philadelphia-archbishop-who-gave-years-of-service-to-church",
+      "publishedAt": "2026-12-26T13:38:51.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/middle-east/a-place-of-silence-in-lebanon-s-mountains-the-monastery-of-the-divine-nativity",
+      "title": "Тихие ночи в горах Ливана: Монастырь Божественного Рождества",
+      "summary": "Монастырь несет в своем названии послание, выходящее за пределы его местоположения: тайна Воплощения остается обновленным провозглашением близости Бога к человечеству.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/middle-east/a-place-of-silence-in-lebanon-s-mountains-the-monastery-of-the-divine-nativity",
+      "publishedAt": "2026-12-26T13:00:00.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/12/26/cardinal-rigali-dies-on-christmas-day-age-91/",
+      "title": "Кардинал Ригали скончался в Рождество в возрасте 91 года",
+      "summary": "Папа Лев XIV в телеграмме выразил молитвенные соболезнования духовенству и верным архиепархии Филадельфии по случаю смерти кардинала Джастина Ригали, который возглавлял архиепархию с 2003 по 2011 год. Папа поблагодарил Бога за многолетнее служение кардинала и вверил его душу милосердию Христа Пастыр",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/12/26/cardinal-rigali-dies-on-christmas-day-age-91/",
+      "publishedAt": "2026-12-26T12:38:44.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-mourns-cardinal-justin-rigali-death.html",
+      "title": "Папа Лев XIV выразил соболезнования в связи со смертью кардинала Джастина Ригали",
+      "summary": "Папа Лев XIV выразил скорбь по поводу смерти кардинала Джастина Ригали, архиепископа-эмерита Филадельфии, который скончался в Рождество в возрасте 91 года.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-mourns-cardinal-justin-rigali-death.html",
+      "publishedAt": "2026-12-26T12:16:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/africa/news/2026-12/cardinal-brislin-echoes-pope-leo-s-call-to-protect-children.html",
+      "title": "Кардинал Брислин поддержал призыв Папы Льва XIV защищать детей",
+      "summary": "В рождественской проповеди в Йоханнесбурге южноафриканский кардинал призвал молиться за детей, пострадавших от войны, насилия и эксплуатации, повторяя призыв Папы к заботе о самых уязвимых.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/africa/news/2026-12/cardinal-brislin-echoes-pope-leo-s-call-to-protect-children.html",
+      "publishedAt": "2026-12-26T12:12:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/12/26/christmas-octave-a-sign-of-joy-that-transcends-time-pope/",
+      "title": "Октава Рождества — знак радости, преодолевающей время, — Папа",
+      "summary": "Папа Лев возглавил молитву Ангел Господень после Рождества, подчеркнув, что восьмидневное празднование приносит радость Церкви и символизирует радость, которая сопровождает нас из года в год. Рождение Иисуса — новый этап для каждого, отметил он, вспоминая также первого мученика, святого Стефана.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/12/26/christmas-octave-a-sign-of-joy-that-transcends-time-pope/",
+      "publishedAt": "2026-12-26T12:09:49.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/us/when-does-christmas-actually-end-here-are-the-different-views",
+      "title": "Когда на самом деле заканчивается Рождество? Разные взгляды",
+      "summary": "Сколько дней длится Рождество? Когда следует убирать елку и рождественские украшения? В статье рассматриваются различные традиции и мнения по этому вопросу.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/us/when-does-christmas-actually-end-here-are-the-different-views",
+      "publishedAt": "2026-12-26T12:00:00.000Z",
+      "importance": 4,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-martyrs-shine-as-a-light-of-hope-and-conversion",
+      "title": "Папа Лев XIV: Мученики — свет надежды и призыв к обращению",
+      "summary": "Во время молитвы Ангел Господень в праздник святого Стефана Папа осудил лицемерие тех, кто призывает к миру, но предпочитает войну, и призвал христиан сохранять веру.",
+      "category": "Ватикан",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-martyrs-shine-as-a-light-of-hope-and-conversion",
+      "publishedAt": "2026-12-26T11:33:55.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/12/26/in-spirit-of-st-stephen-major-vocation-ministry-opens-to-deacons/",
+      "title": "В духе святого Стефана открыто крупное служение по продвижению духовных призваний для диаконов",
+      "summary": "В 1934 году четыре католических бизнесмена из Сиэтла решили посвятить свои время, таланты и ресурсы служению Церкви через продвижение духовных призваний, создав организацию Serra International с миссией поддержки призваний к священству.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/12/26/in-spirit-of-st-stephen-major-vocation-ministry-opens-to-deacons/",
+      "publishedAt": "2026-12-26T11:22:52.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-angelus-prays-christians-facing-persecution.html",
+      "title": "Папа молится о стойкости христиан, сталкивающихся с гонениями и враждебностью",
+      "summary": "Папа Лев XIV призвал христиан, подвергающихся гонениям, брать пример с первого мученика святого Стефана и молиться о распространении мира в мире.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-angelus-prays-christians-facing-persecution.html",
+      "publishedAt": "2026-12-26T11:21:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/12/26/f1s-youngest-champ-brings-his-family-to-pope-leo/",
+      "title": "Самый молодой чемпион Формулы-1 встретился с Папой Львом XIV вместе с семьей",
+      "summary": "20-летний итальянский гонщик Кими Антонелли, ставший самым молодым чемпионом Формулы-1 в истории, посетил Ватикан с семьей и провел частную аудиенцию у Папы Льва XIV в декабре 2026 года.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/12/26/f1s-youngest-champ-brings-his-family-to-pope-leo/",
+      "publishedAt": "2026-12-26T11:16:39.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-angelus-st-stephen-martyrdom-god-good-over-evil.html",
+      "title": "Папа: мученичество святого Стефана показывает, что «Бог всегда творит добро из зла»",
+      "summary": "В день памяти первого мученика Церкви Папа Лев XIV отметил, что смерть святого Стефана напоминает о том, как Рождество приносит обновление, преодолевающее насилие и смерть силой Христовой любви.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-angelus-st-stephen-martyrdom-god-good-over-evil.html",
+      "publishedAt": "2026-12-26T11:14:00.000Z",
+      "importance": 8,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/us/new-catholic-dating-app-zelie-puts-prayer-at-center-of-dating-experience",
+      "title": "Новое католическое приложение для знакомств Zelie ставит молитву в центр отношений",
+      "summary": "Приложение Zelie помогает католикам строить отношения, основанные на вере и духовном различении, делая молитву ключевым элементом процесса знакомства и общения.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/us/new-catholic-dating-app-zelie-puts-prayer-at-center-of-dating-experience",
+      "publishedAt": "2026-12-26T11:00:00.000Z",
+      "importance": 4,
+      "aiProcessed": true
+    },
     {
       "id": "https://www.ewtnnews.com/world/europe/st-stephen-visiting-the-spot-where-the-first-martyr-died",
       "title": "Святой Стефан: посещение места гибели первого мученика",
@@ -164,6 +329,39 @@
       "url": "https://aleteia.org/2026/12/25/the-eco-friendly-touch-in-pope-leos-gift/",
       "publishedAt": "2026-12-25T13:29:50.000Z",
       "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/25/261225c.html",
+      "title": "Пожелания Святейшего Отца народам и нациям по случаю Рождества Христова",
+      "summary": "С центральной Лоджии Ватиканской базилики Папа Лев XIV обратился с рождественскими пожеланиями на нескольких языках к верным на площади Святого Петра и слушающим по радио и телевидению после послания «Urbi et Orbi».",
+      "category": "Ватикан",
+      "source": "Пресс-служба Святого Престола",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/25/261225c.html",
+      "publishedAt": "2026-12-25T13:26:07.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/25/261225b.html",
+      "title": "Послание Святейшего Отца и благословение «Urbi et Orbi» в праздник Рождества Господня",
+      "summary": "В полдень в праздник Рождества Папа Лев XIV с центральной лоджии Ватиканской базилики обратился с традиционным рождественским посланием и благословением «Urbi et Orbi» к собравшимся на площади Святого Петра и всем, кто слушал по радио и телевидению.",
+      "category": "Ватикан",
+      "source": "Пресс-служба Святого Престола",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/25/261225b.html",
+      "publishedAt": "2026-12-25T13:18:02.000Z",
+      "importance": 8,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/25/261225a.html",
+      "title": "Святая Месса в праздник Рождества Господня",
+      "summary": "В 10:00 в Ватиканской базилике Папа Лев XIV возглавил Святую Мессу в праздник Рождества и произнес проповедь, в которой призвал радоваться новому дню искупления и вечной радости.",
+      "category": "Ватикан",
+      "source": "Пресс-служба Святого Престола",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/25/261225a.html",
+      "publishedAt": "2026-12-25T13:14:09.000Z",
+      "importance": 7,
       "aiProcessed": true
     },
     {
@@ -5301,204 +5499,6 @@
       "url": "https://www.agensir.it/chiesa/2026/12/14/leone-xiv-ai-preti-italiani-mons-redaelli-dicastero-per-il-clero-ai-giovani-sacerdoti-serve-un-ambiente-pensato-per-loro/",
       "publishedAt": "2026-12-14T12:33:30.000Z",
       "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/italia/2026/12/14/comunita-educanti-musei-archivi-e-biblioteche-ecclesiastici-dalle-collezioni-alle-persone/",
-      "title": "Образовательные сообщества. Церковные музеи, архивы и библиотеки: от коллекций к людям",
-      "summary": "В Риме прошла конференция, организованная Итальянской епископской конференцией, Каритас и церковными ассоциациями, посвященная образовательным вызовам в глобальном и цифровом мире, инклюзии, доступности культурного наследия и памяти как ресурсу для понимания настоящего и будущего.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/italia/2026/12/14/comunita-educanti-musei-archivi-e-biblioteche-ecclesiastici-dalle-collezioni-alle-persone/",
-      "publishedAt": "2026-12-14T12:33:20.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/italia/2026/12/14/famiglie-numerose-coniugi-caltabiano-cartina-di-tornasole-delle-politiche-familiari-di-un-paese/",
-      "title": "Многодетные семьи. Супруги Кальтабьяно: «Индикатор семейной политики страны»",
-      "summary": "Супруги Кальтабьяно обсуждают сложности, с которыми сталкиваются многодетные семьи в Италии: рост цен, баланс между работой и семьей, недостаток услуг и налоговую систему, не учитывающую число детей, что отражает состояние семейной политики страны.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/italia/2026/12/14/famiglie-numerose-coniugi-caltabiano-cartina-di-tornasole-delle-politiche-familiari-di-un-paese/",
-      "publishedAt": "2026-12-14T12:33:10.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/europe/french-catholics-currently-favor-marine-le-pen-in-upcoming-presidential-election-new-poll-shows",
-      "title": "Французские католики склоняются к консерватизму на предстоящих президентских выборах, показывает опрос",
-      "summary": "Новое исследование во Франции выявило, что католики в стране склоняются к правым политическим силам при голосовании на предстоящих президентских выборах.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/europe/french-catholics-currently-favor-marine-le-pen-in-upcoming-presidential-election-new-poll-shows",
-      "publishedAt": "2026-12-14T12:30:00.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/12/14/what-unites-pope-leo-and-the-clooneys/",
-      "title": "Что объединяет Папу Льва и Клуни?",
-      "summary": "Джордж и Амаль Клуни были среди знаменитостей, приглашенных Папой Львом на рождественский концерт в Ватикане. В то время как пресса обсуждала наряд Амаль, Папа думал о миллионах детей по всему миру.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/12/14/what-unites-pope-leo-and-the-clooneys/",
-      "publishedAt": "2026-12-14T12:24:06.000Z",
-      "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/12/14/gifts-are-made-to-be-shared-says-pope-in-affluent-rome-parish/",
-      "title": "Папа: Дарить подарки — значит делиться ими, заявил в римском приходе",
-      "summary": "В воскресенье Гаудете 13 декабря 2026 года Папа Лев XIV посетил приход в состоятельном районе Рима и подчеркнул существование бедности рядом с богатством. Он призвал католиков к делам справедливости и милосердия в мире, жаждущем истины и добра.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/12/14/gifts-are-made-to-be-shared-says-pope-in-affluent-rome-parish/",
-      "publishedAt": "2026-12-14T12:16:50.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/12/14/american-to-represent-pope-in-australia/",
-      "title": "Американец назначен представителем Папы в Австралии",
-      "summary": "Архиепископ Чарльз Джон Браун назначен Апостольским нунцием в Австралии. Ранее он был нунцием на Филиппинах. Родившийся в Нью-Йорке 67-летний иерарх имеет докторскую степень по сакраментальной теологии и был рукоположен в 1989 году.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/12/14/american-to-represent-pope-in-australia/",
-      "publishedAt": "2026-12-14T12:13:51.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/12/14/abbot-suger-and-st-bernard-on-beauty-in-churches/",
-      "title": "Аббат Сюжер и святой Бернар о красоте в церквях",
-      "summary": "В XII веке аббат Бернар Клервоский задался вопросом о необходимости скульптурных чудовищ в монастырских клуатрах. Аббат Сюжер, перестраивая церковь Сен-Дени, ответил через золото, стекло и свет, что изменило европейскую архитектуру и эстетику.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/12/14/abbot-suger-and-st-bernard-on-beauty-in-churches/",
-      "publishedAt": "2026-12-14T12:04:16.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/12/14/when-the-virgin-mary-saved-st-john-of-the-cross-from-drowning/",
-      "title": "Как Пресвятая Дева спасла святого Иоанна Креста от утопления",
-      "summary": "Святой Иоанн Креститель, сооснователь босых кармелитов, пережил два чудесных спасения в молодости, благодаря которым его орден смог возникнуть. В течение жизни он имел тесную духовную связь с Пресвятой Девой Марией.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/12/14/when-the-virgin-mary-saved-st-john-of-the-cross-from-drowning/",
-      "publishedAt": "2026-12-14T11:45:03.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/12/14/supermodel-cindy-crawfords-beautiful-insight-on-grief/",
-      "title": "Супермодель Синди Кроуфорд о горе и утрате",
-      "summary": "Синди Кроуфорд поделилась в Instagram опытом переживания утраты сына Пресли, умершего в 27 лет. Она дала советы, как поддержать человека в горе, подчеркнув важность молитвы и внимательного отношения к страдающим.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/12/14/supermodel-cindy-crawfords-beautiful-insight-on-grief/",
-      "publishedAt": "2026-12-14T11:43:35.000Z",
-      "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://cruxnow.com/culture/2026/12/trappistine-sisters-to-cease-candy-making-operation-at-historic-ne-abbey/",
-      "title": "Траппистские монахини прекращают производство конфет в историческом аббатстве на северо-востоке США",
-      "summary": "Аббатство Маунт-Сент-Мэри — первый монастырь цистерцианок, основанный в США. Траппистские сестры объявили о прекращении производства конфет в этом историческом аббатстве.",
-      "category": "Мир",
-      "source": "Crux",
-      "url": "https://cruxnow.com/culture/2026/12/trappistine-sisters-to-cease-candy-making-operation-at-historic-ne-abbey/",
-      "publishedAt": "2026-12-14T11:35:04.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/church/news/2026-12/syria-marist-brother-sabe-christian-identity-current-situation.html",
-      "title": "Брат Сабе: Без христиан Сирия потеряет свою идентичность",
-      "summary": "Христианская община Сирии опасается за свое будущее из-за насилия, экономического кризиса и задержек в восстановлении. Тем не менее, сирийские христиане сохраняют надежду, говорит брат Жорж Сабе из Алеппо.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/church/news/2026-12/syria-marist-brother-sabe-christian-identity-current-situation.html",
-      "publishedAt": "2026-12-14T11:21:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/14/261214c.html",
-      "title": "Анонс пресс-конференции по посланию Папы к Всемирному дню мира",
-      "summary": "15 декабря в пресс-центре Святого Престола состоится конференция, посвященная посланию Папы Льва XIV к 60-му Всемирному дню мира. В выступлениях примут участие представители Дикастерии и теологи.",
-      "category": "Ватикан",
-      "source": "Пресс-служба Святого Престола",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/14/261214c.html",
-      "publishedAt": "2026-12-14T11:14:32.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/14/261214b.html",
-      "title": "Ватикан: Встреча по инициативе Дикастерии культуры и образования",
-      "summary": "14 декабря в 13:00 в Пресс-службе Святого Престола состоится встреча с участниками мероприятия Дикастерии культуры и образования «Культурные ремесленники и мастера тишины». В числе участников — кардинал Жозе Толентино де Мендонса и архиепископ Пол Тайг.",
-      "category": "Ватикан",
-      "source": "Пресс-служба Святого Престола",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/14/261214b.html",
-      "publishedAt": "2026-12-14T11:13:16.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://sib-catholic.ru/nazvanyi-imena-semi-novyih-kardinalov/",
-      "title": "Папа Лев XIV объявил имена семи новых кардиналов",
-      "summary": "13 декабря Папа Лев XIV назвал семь прелатов, которые будут возведены в кардинальское достоинство. Среди них префект Дикастерии по делам епископов архиепископ Филиппо Янноне и архиепископ Парижский Лоран Ульрих.",
-      "category": "Россия",
-      "source": "Сибирская католическая газета",
-      "url": "https://sib-catholic.ru/nazvanyi-imena-semi-novyih-kardinalov/",
-      "publishedAt": "2026-12-14T11:11:45.000Z",
-      "importance": 8,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/14/261214a.html",
-      "title": "Ватикан: Ауденции Папы Римского с дипломатами и церковными иерархами",
-      "summary": "Папа Франциск принял сегодня архиепископов Ивана Юрковича и Кевина Рэндалла, а также сестер Алессандру Смерилли и Симону Брамбиллу — префектов важных дикастерий Святого Престола.",
-      "category": "Ватикан",
-      "source": "Пресс-служба Святого Престола",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/14/261214a.html",
-      "publishedAt": "2026-12-14T11:11:24.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/europe/kidnapped-during-advent-the-daring-prison-escape-of-st-john-of-the-cross",
-      "title": "Похищение во время Адвента: смелый побег святого Иоанна Креста из тюрьмы",
-      "summary": "В декабре 1577 года соперничающие монахи похитили Иоанна Креста ночью и заперли его в безоконной камере в Толедо. Это событие стало частью его испытаний на пути святости.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/europe/kidnapped-during-advent-the-daring-prison-escape-of-st-john-of-the-cross",
-      "publishedAt": "2026-12-14T10:50:00.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/church/news/2026-12/indonesia-delitua-conference-ai-magnifica-humanitas.html",
-      "title": "Индонезия: Семинар по этике искусственного интеллекта в духе Magnifica Humanitas",
-      "summary": "В Северной Суматре проходит международный семинар с участием 550 человек, посвященный использованию искусственного интеллекта для служения евангелизации при сохранении человеческого достоинства и подлинных отношений.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/church/news/2026-12/indonesia-delitua-conference-ai-magnifica-humanitas.html",
-      "publishedAt": "2026-12-14T09:42:00.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/mondo/2026/12/14/g20-a-mar-a-lago-stranezze-e-censura-al-vertice-dei-grandi/",
-      "title": "Саммит G20 в Мар-а-Лаго: странности и цензура на встрече «великих»",
-      "summary": "Саммит G20 14-15 декабря в Майами проходит под лозунгом «Освободить процветание, добиться реальных результатов». Встреча вызывает вопросы из-за необычного формата и тем, заданных хозяином — Дональдом Трампом.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/mondo/2026/12/14/g20-a-mar-a-lago-stranezze-e-censura-al-vertice-dei-grandi/",
-      "publishedAt": "2026-12-14T09:00:15.000Z",
-      "importance": 4,
       "aiProcessed": true
     }
   ]

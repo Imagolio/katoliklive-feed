@@ -1,6 +1,61 @@
 {
-  "updatedAt": "2026-12-26T01:13:07.480Z",
+  "updatedAt": "2026-12-26T10:04:13.049Z",
   "news": [
+    {
+      "id": "https://www.ewtnnews.com/world/europe/st-stephen-visiting-the-spot-where-the-first-martyr-died",
+      "title": "Святой Стефан: посещение места гибели первого мученика",
+      "summary": "На месте мученичества святого Стефана с V века существует часовня, посвященная его памяти, что свидетельствует о долгой традиции почитания первого христианского мученика.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/europe/st-stephen-visiting-the-spot-where-the-first-martyr-died",
+      "publishedAt": "2026-12-26T09:00:00.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/church/news/2026-12/gospel-reflection-holy-family-sunday.html",
+      "title": "Размышление в День Господень: наполнены мудростью",
+      "summary": "В праздник Святого Семейства отец Эдмунд Пауэр делится размышлениями на тему «Наполнены мудростью», подчеркивая духовное значение этого праздника для верующих.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/church/news/2026-12/gospel-reflection-holy-family-sunday.html",
+      "publishedAt": "2026-12-26T09:00:00.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/mondo/2026/12/26/missionari-martiri-almeno-cinque-operatori-pastorali-assassinati-nel-2026-dal-vescovo-in-mozambico-al-laico-filippino/",
+      "title": "Мученики-миссионеры: не менее пяти пастырей убиты в 2026 году",
+      "summary": "В 2026 году были убиты по меньшей мере пять пастырей, включая епископа Осорио Цитору Афонсу из Мозамбика и мирянина с Филиппин, что отражает продолжающиеся испытания христианских миссионеров.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/mondo/2026/12/26/missionari-martiri-almeno-cinque-operatori-pastorali-assassinati-nel-2026-dal-vescovo-in-mozambico-al-laico-filippino/",
+      "publishedAt": "2026-12-26T07:34:58.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/chiesa/2026/12/26/santo-stefano-il-martirio-di-ieri-e-di-oggi-dal-protomartire-al-beato-lanciotti/",
+      "title": "Святой Стефан: мученичество вчера и сегодня, от Протомученика до блаженного Ланчиотти",
+      "summary": "26 декабря Церковь чтит память святого Стефана, первого мученика, и вспоминает блаженного Назарено Ланчиотти, миссионера, погибшего в Бразилии, посвятившего жизнь защите уязвимых и проповеди Евангелия.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/chiesa/2026/12/26/santo-stefano-il-martirio-di-ieri-e-di-oggi-dal-protomartire-al-beato-lanciotti/",
+      "publishedAt": "2026-12-26T07:32:44.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://dscs.ru/archives/15086",
+      "title": "Рождество Христово: обращение епископа Клеменса к читателям газеты «Коммерсант»",
+      "summary": "В номере газеты «Коммерсантъ» от 25 декабря 2026 года опубликовано обращение епископа Клеменса Пиккеля, в котором он размышляет о смысле Рождества, свете, рассеивающем тьму, и о важности веры, надежды и любви в повседневной жизни.",
+      "category": "Россия",
+      "source": "Епархия Святого Климента в Саратове",
+      "url": "https://dscs.ru/archives/15086",
+      "publishedAt": "2026-12-26T03:18:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
     {
       "id": "https://www.ewtnnews.com/world/asia-pacific/maldives-officials-ban-christmas-celebrations-citing-islamic-faith",
       "title": "Мальдивы запретили рождественские празднования как противоречащие исламской вере",
@@ -5444,61 +5499,6 @@
       "url": "https://www.agensir.it/mondo/2026/12/14/g20-a-mar-a-lago-stranezze-e-censura-al-vertice-dei-grandi/",
       "publishedAt": "2026-12-14T09:00:15.000Z",
       "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/africa/news/2026-12/zambia-mercedarian-missionaries-of-berriz-celebrate-100-years-o.html",
-      "title": "Замбия: Мерседарийские миссионерки из Берриса отмечают 100-летие служения",
-      "summary": "Сестры Мерседарийские миссионерки из Берриса отпраздновали столетие основания торжественной Святой Мессой благодарения за дар веры и преданность миссии в католической епархии Солвези.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/africa/news/2026-12/zambia-mercedarian-missionaries-of-berriz-celebrate-100-years-o.html",
-      "publishedAt": "2026-12-14T08:41:00.000Z",
-      "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/mondo/2026/12/14/uscita-il-14-dicembre-manca-foto-copertina-libano-tra-villaggi-isolati-e-solidarieta-il-natale-della-speranza-dei-cristiani-al-confine-con-israele/",
-      "title": "Ливан: Рождество надежды в христианских деревнях у границы с Израилем",
-      "summary": "В южных христианских деревнях Ливана, близ границы с Израилем, Рождество пройдет на фоне войны, изоляции и трудностей, но также солидарности и стремления не сдаваться.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/mondo/2026/12/14/uscita-il-14-dicembre-manca-foto-copertina-libano-tra-villaggi-isolati-e-solidarieta-il-natale-della-speranza-dei-cristiani-al-confine-con-israele/",
-      "publishedAt": "2026-12-14T08:40:18.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/chiesa/2026/12/14/kazakhstan-una-preghiera-permanente-per-sostenere-il-paese/",
-      "title": "Казахстан: постоянная молитва в поддержку страны",
-      "summary": "В соборе Непорочного Зачатия в Астане с 2002 года непрерывно совершается вечное поклонение перед Пресвятыми Дарами, несмотря на зимние морозы, как молитвенная поддержка страны.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/chiesa/2026/12/14/kazakhstan-una-preghiera-permanente-per-sostenere-il-paese/",
-      "publishedAt": "2026-12-14T08:35:47.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://cathmos.ru/video-200-letie-osvyashheniya-hrama-sv-ioanna-krestitelya-czarskom-sele/",
-      "title": "Видео: 200-летие освящения храма св. Иоанна Крестителя в Царском Селе",
-      "summary": "Архиепархия Божией Матери в Москве опубликовала видео, посвященное 200-летию освящения храма святого Иоанна Крестителя в Царском Селе.",
-      "category": "Россия",
-      "source": "Архиепархия Божией Матери в Москве",
-      "url": "https://cathmos.ru/video-200-letie-osvyashheniya-hrama-sv-ioanna-krestitelya-czarskom-sele/",
-      "publishedAt": "2026-12-14T07:58:42.000Z",
-      "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://sib-catholic.ru/14-dekabrya-svyatoy-ioann-kresta-ieromonah-i-uchitel-tserkvi-pamyat/",
-      "title": "14 декабря. Святой Иоанн Креста, иеромонах и Учитель Церкви. Память",
-      "summary": "Святой Иоанн Креста (1542–1591) — великий испанский мистик, поэт и богослов, сооснователь ордена босоногих кармелитов вместе со святой Терезой Авильской. Его поэзия и богословские труды считаются вершиной испанской мистической литературы.",
-      "category": "Россия",
-      "source": "Сибирская католическая газета",
-      "url": "https://sib-catholic.ru/14-dekabrya-svyatoy-ioann-kresta-ieromonah-i-uchitel-tserkvi-pamyat/",
-      "publishedAt": "2026-12-14T01:00:54.000Z",
-      "importance": 6,
       "aiProcessed": true
     }
   ]

@@ -1,6 +1,94 @@
 {
-  "updatedAt": "2026-12-27T05:49:22.516Z",
+  "updatedAt": "2026-12-27T13:22:02.495Z",
   "news": [
+    {
+      "id": "https://sib-catholic.ru/semya-i-vstrecha-pokoleniy-otkryivayut-miru-spasitelya-slovo-papyi-pered-molitvoy-angelus-27-dekabrya-2026-goda-vatikan-ploshhad-sv-petra/",
+      "title": "Папа Лев XIV о семье и встрече поколений в молитве Angelus 27 декабря 2026 года",
+      "summary": "В праздник Святого Семейства Папа Лев XIV подчеркнул важность встречи поколений для спасения, призвал семьи к совместной молитве и заботе, а взрослых — к ответственности за передачу молодежи евангельских ориентиров.",
+      "category": "Ватикан",
+      "source": "Сибирская католическая газета",
+      "url": "https://sib-catholic.ru/semya-i-vstrecha-pokoleniy-otkryivayut-miru-spasitelya-slovo-papyi-pered-molitvoy-angelus-27-dekabrya-2026-goda-vatikan-ploshhad-sv-petra/",
+      "publishedAt": "2026-12-27T12:37:45.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-to-taize-youth-may-european-meeting-foster-peace.html",
+      "title": "Папа призывает молодежь Таизе быть свидетелями надежды и мира",
+      "summary": "Перед 49-й Европейской молодежной встречей в Лодзи Папа Лев XIV призвал верующих молиться за участников и вдохновил молодежь свидетельствовать о Христе в повседневной жизни.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-to-taize-youth-may-european-meeting-foster-peace.html",
+      "publishedAt": "2026-12-27T12:02:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/europe/how-far-did-the-holy-family-travel-to-escape-herod-an-expert-traces-their-journey",
+      "title": "Как далеко Святое Семейство бежало от Ирода? Эксперт прослеживает их путь",
+      "summary": "Коптские христиане выделили около 25 мест в Египте, где, по их мнению, пребывали Мария, Иосиф и Иисус во время бегства от Ирода, отмечает эксперт.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/europe/how-far-did-the-holy-family-travel-to-escape-herod-an-expert-traces-their-journey",
+      "publishedAt": "2026-12-27T12:00:00.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-at-angelus-our-homes-are-privileged-places-gods-presence.html",
+      "title": "Папа Лев XIV: «Наши дома — привилегированные места присутствия Бога»",
+      "summary": "В праздник Святого Семейства Папа призвал задуматься о важности жизни веры в семье и ответственности каждого за это, подчеркнув особое значение домашнего очага для духовной жизни.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-at-angelus-our-homes-are-privileged-places-gods-presence.html",
+      "publishedAt": "2026-12-27T11:10:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/asia-pacific/carmelites-in-singapore-close-double-jubilee-for-st-john-of-the-cross",
+      "title": "Кармелиты в Сингапуре отметили двойной юбилей Святого Иоанна Креста",
+      "summary": "Священник из кармелитской общины Сингапура подчеркнул урок испанского святого-мистика: богатство не должно захватывать сердце верующего, что актуально для католиков в Сингапуре и Азии.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/asia-pacific/carmelites-in-singapore-close-double-jubilee-for-st-john-of-the-cross",
+      "publishedAt": "2026-12-27T11:00:00.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://cathmos.ru/propoved-episkopa-nkolaya-dubinina-v-prazdnik-svyatogo-semejstva/",
+      "title": "Епископ Николай Дубинин о семье как знаке надежды в праздник Святого Семейства",
+      "summary": "В проповеди в праздник Святого Семейства епископ Николай Дубинин отметил радость Рождества и подчеркнул значение крепких и любящих семей как источника надежды для всего мира.",
+      "category": "Россия",
+      "source": "Архиепархия Божией Матери в Москве",
+      "url": "https://cathmos.ru/propoved-episkopa-nkolaya-dubinina-v-prazdnik-svyatogo-semejstva/",
+      "publishedAt": "2026-12-27T10:50:43.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/europa/2026/12/27/nella-parrocchia-cattolica-piu-a-nord-del-paese-dove-la-notte-artica-non-spegne-la-luce-del-natale/",
+      "title": "Самый северный католический приход Финляндии, где арктическая ночь не гасит свет Рождества",
+      "summary": "Католическая церковь Святое Семейство в Оулу — самый северный приход страны, охватывающий всю Лаппонию, где рождественский свет горит даже в темноте арктической ночи.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/europa/2026/12/27/nella-parrocchia-cattolica-piu-a-nord-del-paese-dove-la-notte-artica-non-spegne-la-luce-del-natale/",
+      "publishedAt": "2026-12-27T08:47:00.000Z",
+      "importance": 4,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/chiesa/2026/12/27/la-lezione-di-nazareth-una-casa-che-parla-alla-chiesa-alle-famiglie-e-alla-societa/",
+      "title": "Уроки Назарета: дом, говорящий Церкви, семьям и обществу",
+      "summary": "Послание Святого Семейства не ограничивается ночью в Вифлееме, а раскрывается в тридцатилетней повседневной жизни в Назарете, наполненной простыми делами, трудом и молитвой, важными для Церкви и общества.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/chiesa/2026/12/27/la-lezione-di-nazareth-una-casa-che-parla-alla-chiesa-alle-famiglie-e-alla-societa/",
+      "publishedAt": "2026-12-27T08:46:00.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
     {
       "id": "https://www.ewtnnews.com/world/asia-pacific/maldives-says-christmas-ban-was-issued-without-required-approval",
       "title": "Мальдивы заявили, что запрет на Рождество был издан без необходимого одобрения",
@@ -219,6 +307,28 @@
       "url": "https://www.vaticannews.va/en/church/news/2026-12/gospel-reflection-holy-family-sunday.html",
       "publishedAt": "2026-12-26T09:00:00.000Z",
       "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/26/261226b.html",
+      "title": "Телеграмма Папы по случаю смерти кардинала Джастина Ригали",
+      "summary": "Папа Лев XIV направил телеграмму соболезнования архиепископу Филадельфии в связи со смертью кардинала Джастина Ригали, выражая скорбь и молитвенную поддержку.",
+      "category": "Ватикан",
+      "source": "Пресс-служба Святого Престола",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/26/261226b.html",
+      "publishedAt": "2026-12-26T07:48:58.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/26/261226a.html",
+      "title": "Слова Папы на молитве Ангел Господень в праздник Святого Стефана",
+      "summary": "В полдень, в праздник Святого Стефана, Папа Лев XIV вышел к верующим на площади Святого Петра, чтобы вместе с ними помолиться Ангел Господень, приветствуя всех с Рождеством и напоминая о радости, которая длится восемь дней.",
+      "category": "Ватикан",
+      "source": "Пресс-служба Святого Престола",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/26/261226a.html",
+      "publishedAt": "2026-12-26T07:45:24.000Z",
+      "importance": 8,
       "aiProcessed": true
     },
     {
@@ -5389,116 +5499,6 @@
       "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-artisans-silence-christmas-concert.html",
       "publishedAt": "2026-12-14T18:03:29.000Z",
       "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/benedict-xvi-on-ecumenism-without-the-papacy-christian-unity-is-impossible",
-      "title": "Сборник трудов Бенедикта XVI о христианском единстве и папстве представлен в Риме",
-      "summary": "10 декабря в Риме была представлена подборка трудов немецкого Папы Бенедикта XVI, посвященных вопросам экуменизма, христианского единства и роли папства.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/benedict-xvi-on-ecumenism-without-the-papacy-christian-unity-is-impossible",
-      "publishedAt": "2026-12-14T17:46:00.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/americas/pope-leo-xiv-scheinbaum-discuss-upcoming-mexico-visit-on-guadalupe-feast-day",
-      "title": "Папа Лев XIV и Шейнбаум обсудили предстоящий визит в Мексику в день праздника Гваделупской Богоматери",
-      "summary": "Во время разговора с Папой Римским в день праздника Девы Марии Гваделупской президент Клаудия Шейнбаум вновь пригласила Льва XIV посетить Мексику.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/americas/pope-leo-xiv-scheinbaum-discuss-upcoming-mexico-visit-on-guadalupe-feast-day",
-      "publishedAt": "2026-12-14T17:06:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/europa/2026/12/14/asse-cattolico-franco-tedesco-per-leuropa-un-segnale-da-parigi/",
-      "title": "Католический франко-германский союз для Европы: сигнал из Парижа",
-      "summary": "Две женщины, включая Изабель де Гольмин, подчеркнули важность дружбы, солидарности, мира и защиты достоинства человека в Европе и в рамках ООН.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/europa/2026/12/14/asse-cattolico-franco-tedesco-per-leuropa-un-segnale-da-parigi/",
-      "publishedAt": "2026-12-14T17:02:40.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/what-the-black-sheep-in-the-vatican-nativity-scene-really-means",
-      "title": "Смысл черной овцы в ватиканском вертепе этого года",
-      "summary": "В этом году в ватиканском изображении Рождества присутствуют вол и осел, а также черная овца — раскрывается скрытый смысл этого символа в рождественской сцене.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/what-the-black-sheep-in-the-vatican-nativity-scene-really-means",
-      "publishedAt": "2026-12-14T16:26:00.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-silence-has-become-a-rare-commodity-in-a-noisy-digital-age",
-      "title": "Папа Лев: «Тишина стала редкостью» в шумную цифровую эпоху",
-      "summary": "Понтифик отметил, что увеличение количества сообщений и неспособность слушать затрудняют взаимопонимание в современном мире.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-silence-has-become-a-rare-commodity-in-a-noisy-digital-age",
-      "publishedAt": "2026-12-14T15:46:26.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/italia/2026/12/14/adolescenti-pollo-aiutare-i-nostri-giovani-a-riscoprire-la-propria-umanita/",
-      "title": "Подростки. Полло: «Помогать молодежи заново открыть свою человечность»",
-      "summary": "После двух серьезных ножевых нападений в Милане и Урбании обсуждается проблема насилия среди подростков, подтвержденная данными отчета Save the Children.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/italia/2026/12/14/adolescenti-pollo-aiutare-i-nostri-giovani-a-riscoprire-la-propria-umanita/",
-      "publishedAt": "2026-12-14T14:50:10.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/church/news/2026-12/lebanon-greek-melkite-bishop-tarsus-appeal-prayer-peace.html",
-      "title": "Ливан: Епископ Шами призывает к посту и молитве за мир",
-      "summary": "На фоне обострения насилия и страданий на Ближнем Востоке вспомогательный епископ Патриархата Антиохии призывает к молитве, посту и поклонению, особенно 2 февраля 2027 года, в праздник Сретения Господня.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/church/news/2026-12/lebanon-greek-melkite-bishop-tarsus-appeal-prayer-peace.html",
-      "publishedAt": "2026-12-14T14:08:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/14/261214d.html",
-      "title": "Аудитория у участников встречи «Мастера тишины» в Ватикане",
-      "summary": "Папа Лев XIV принял участников встречи «Мастера и ремесленники тишины», организованной Дикастерией по культуре и образованию. В обращении Святой Отец подчеркнул важность тишины в современном мире.",
-      "category": "Ватикан",
-      "source": "Пресс-служба Святого Престола",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/14/261214d.html",
-      "publishedAt": "2026-12-14T14:03:54.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/new-rector-appointed-to-the-venerable-english-college",
-      "title": "Назначен новый ректор Почетного английского колледжа в Риме",
-      "summary": "Отец Пол Кин, капеллан Кембриджского университета, возвращается в Рим для руководства духовным формированием священников Англии и Уэльса в Почетном английском колледже.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/new-rector-appointed-to-the-venerable-english-college",
-      "publishedAt": "2026-12-14T14:00:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://sib-catholic.ru/o-frantsiskanskih-chteniyah-v-sibiri-foto/",
-      "title": "Во Францисканских чтениях в Новосибирске отметили 800-летие кончины святого Франциска Ассизского",
-      "summary": "5 декабря 2026 года в Новосибирске прошла встреча, посвященная 800-летию со дня кончины святого Франциска Ассизского. Мероприятие организовал центр духовного развития «Иниго» при участии общины францисканцев из Ордена братьев меньших (OFM).",
-      "category": "Россия",
-      "source": "Сибирская католическая газета",
-      "url": "https://sib-catholic.ru/o-frantsiskanskih-chteniyah-v-sibiri-foto/",
-      "publishedAt": "2026-12-14T13:43:23.000Z",
-      "importance": 5,
       "aiProcessed": true
     }
   ]

@@ -1,6 +1,83 @@
 {
-  "updatedAt": "2026-12-27T13:22:02.495Z",
+  "updatedAt": "2026-12-27T19:49:33.102Z",
   "news": [
+    {
+      "id": "https://cruxnow.com/church-in-the-usa/2026/12/franciscan-friars-christmas-party-brings-hope-and-dignity-to-philadelphias-poor-and-homeless/",
+      "title": "Рождественская вечеринка францисканских монахов приносит надежду и достоинство бедным Филадельфии",
+      "summary": "Францисканцы из приюта Святого Франциска в районе Кенсингтон уже более 45 лет кормят самых бедных жителей города в своей столовой в формате ресторана.",
+      "category": "Мир",
+      "source": "Crux",
+      "url": "https://cruxnow.com/church-in-the-usa/2026/12/franciscan-friars-christmas-party-brings-hope-and-dignity-to-philadelphias-poor-and-homeless/",
+      "publishedAt": "2026-12-27T16:07:10.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://cruxnow.com/news-analysis/2026/12/academies-merger-a-practical-matter/",
+      "title": "Объединение академий — практическое решение",
+      "summary": "Папа Лев XIV решил объединить Папскую академию наук и Папскую академию социальных наук, назначив совместное руководство для нового объединенного учреждения.",
+      "category": "Мир",
+      "source": "Crux",
+      "url": "https://cruxnow.com/news-analysis/2026/12/academies-merger-a-practical-matter/",
+      "publishedAt": "2026-12-27T15:42:48.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-urges-families-to-live-out-their-faith",
+      "title": "Папа Лев XIV призывает семьи жить своей верой",
+      "summary": "Папа отметил, что наши дома — это особые места присутствия Бога, сказав это в своем последнем в этом году молитвенном обращении «Ангел Господень».",
+      "category": "Ватикан",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-urges-families-to-live-out-their-faith",
+      "publishedAt": "2026-12-27T15:21:20.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/12/27/new-married-love-songs-celebrate-real-life/",
+      "title": "Новые песни о супружеской любви отражают реальную жизнь",
+      "summary": "Автор делится любимыми строками из новых песен о супружеской любви, отмечая их искренность и позитивное отражение преданной любви, без оценки личных взглядов исполнителей.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/12/27/new-married-love-songs-celebrate-real-life/",
+      "publishedAt": "2026-12-27T13:26:42.000Z",
+      "importance": 3,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/12/27/the-extraordinary-cathedral-built-from-178-trees/",
+      "title": "Необычный собор, построенный из 178 деревьев",
+      "summary": "В отличие от традиционных соборов, строительство которых длилось веками, голландский художник Маринус Безем создал собор из 178 деревьев, используя необычный природный материал.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/12/27/the-extraordinary-cathedral-built-from-178-trees/",
+      "publishedAt": "2026-12-27T13:16:06.000Z",
+      "importance": 4,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/12/27/survival-a-christmas-of-distress-in-cuba/",
+      "title": "Выживание: тяжелое Рождество на Кубе",
+      "summary": "На Кубе Рождество прошло в условиях отсутствия электричества, пустых столов и общего уныния на фоне обострения отношений с США. Миссионерам приходится восстанавливать надежду у людей, сосредоточенных лишь на выживании.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/12/27/survival-a-christmas-of-distress-in-cuba/",
+      "publishedAt": "2026-12-27T13:09:04.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/12/27/our-homes-are-places-of-gods-presence-pope-leo/",
+      "title": "Папа Лев: Наши дома — места присутствия Бога",
+      "summary": "Папа Лев в проповеди на праздник Святого Семейства в Ватикане призвал верующих видеть в повседневной семейной жизни проявление Божьего присутствия, отмечая, что через обычные сцены раскрывается истинная идентичность Иисуса.",
+      "category": "Ватикан",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/12/27/our-homes-are-places-of-gods-presence-pope-leo/",
+      "publishedAt": "2026-12-27T12:59:02.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
     {
       "id": "https://sib-catholic.ru/semya-i-vstrecha-pokoleniy-otkryivayut-miru-spasitelya-slovo-papyi-pered-molitvoy-angelus-27-dekabrya-2026-goda-vatikan-ploshhad-sv-petra/",
       "title": "Папа Лев XIV о семье и встрече поколений в молитве Angelus 27 декабря 2026 года",
@@ -5422,83 +5499,6 @@
       "url": "https://sib-catholic.ru/vremya-ozhidaniya-hrista-advent/",
       "publishedAt": "2026-12-14T23:00:35.000Z",
       "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/americas/cuba-is-sick-bishops-call-for-urgent-changes-in-their-2026-christmas-message",
-      "title": "Епископы Кубы в рождественском послании 2026 года призывают к срочным переменам из-за кризиса",
-      "summary": "Епископы предупредили о серьезном кризисе на острове и призвали к неотложным изменениям, одновременно поддерживая надежду кубинцев в трудные времена.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/americas/cuba-is-sick-bishops-call-for-urgent-changes-in-their-2026-christmas-message",
-      "publishedAt": "2026-12-14T21:55:47.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/us/u-s-catholic-bishops-express-prayerful-solidarity-with-muslims-after-gunman-attacks-mosque",
-      "title": "Католические епископы США выразили молитвенную солидарность после атаки на мечеть в Милуоки",
-      "summary": "Архиепископ Милуоки Джеффри Гроб заявил, что насилие и ненависть не имеют места в обществе, выразив поддержку пострадавшим после нападения на мечеть.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/us/u-s-catholic-bishops-express-prayerful-solidarity-with-muslims-after-gunman-attacks-mosque",
-      "publishedAt": "2026-12-14T20:55:49.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/in-call-with-iran-s-president-vatican-secretary-of-state-conveys-solidarity-with-the-iranian",
-      "title": "Государственный секретарь Ватикана продолжает прямой диалог с президентом Ирана",
-      "summary": "Кардинал Пьетро Паролин в ходе разговора с президентом Ирана подтвердил, что только диалог и переговоры могут привести к справедливому и прочному миру.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/in-call-with-iran-s-president-vatican-secretary-of-state-conveys-solidarity-with-the-iranian",
-      "publishedAt": "2026-12-14T20:05:39.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/us/supreme-court-declines-to-review-challenges-to-ten-commandments-displays-in-public-schools",
-      "title": "Верховный суд США отказался рассматривать иски против размещения Десяти Заповедей в школах",
-      "summary": "Юридический аналитик отметил, что Первая поправка не требует исключения религии из общественной жизни или стирания ее влияния на историю и право США.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/us/supreme-court-declines-to-review-challenges-to-ten-commandments-displays-in-public-schools",
-      "publishedAt": "2026-12-14T19:06:00.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/middle-east/faith-amid-the-ashes-first-divine-liturgy-since-taybeh-church-attack",
-      "title": "Вера среди пепла: первая Божественная литургия после нападения на церковь в Тайбе",
-      "summary": "Верующие молились среди видимых следов пожара, который повредил церковь в Тайбе. Это была первая Божественная литургия после нападения на храм.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/middle-east/faith-amid-the-ashes-first-divine-liturgy-since-taybeh-church-attack",
-      "publishedAt": "2026-12-14T18:26:00.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/vatican-city/news/2026-12/cardinal-parolin-telephone-call-iran-president-pezeshkin.html",
-      "title": "Кардинал Паролин по телефону обсудил с президентом Ирана необходимость диалога для мира на Ближнем Востоке",
-      "summary": "В телефонном разговоре с президентом Ирана Масудом Пезешкианом кардинал Пьетро Паролин передал близость Папы Льва XIV к иранскому народу и подчеркнул важность диалога для достижения справедливого и долгосрочного мира.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/cardinal-parolin-telephone-call-iran-president-pezeshkin.html",
-      "publishedAt": "2026-12-14T18:13:55.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-artisans-silence-christmas-concert.html",
-      "title": "Папа на рождественском концерте: Перекройте тишину, чтобы услышать песнь мира",
-      "summary": "По окончании рождественского концерта в его честь Папа Лев XIV призвал всех заново открыть ценность тишины в мире, оглушенном шумом голосов и конфликтов, и прислушаться к песне мира, провозглашаемой на Рождество.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-artisans-silence-christmas-concert.html",
-      "publishedAt": "2026-12-14T18:03:29.000Z",
-      "importance": 7,
       "aiProcessed": true
     }
   ]

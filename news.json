@@ -1,6 +1,127 @@
 {
-  "updatedAt": "2026-12-28T01:08:35.070Z",
+  "updatedAt": "2026-12-28T11:35:41.013Z",
   "news": [
+    {
+      "id": "https://cruxnow.com/church-in-uk-and-ireland/2026/12/irish-archbishop-criticizes-christian-brothers-approach-to-sexual-abuse-cases/",
+      "title": "Архиепископ Ирландии критикует подход Братьев-христиан к делам о сексуальных злоупотреблениях",
+      "summary": "Менее чем через неделю после призыва Папы Льва XIV Римской курии бороться с сексуальными злоупотреблениями, старший католический иерарх Ирландии заявил, что юридический подход Братьев-христиан к историческим случаям насилия повторно травмировал жертв.",
+      "category": "Мир",
+      "source": "Crux",
+      "url": "https://cruxnow.com/church-in-uk-and-ireland/2026/12/irish-archbishop-criticizes-christian-brothers-approach-to-sexual-abuse-cases/",
+      "publishedAt": "2026-12-28T11:31:57.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/africa/news/2026-12/zimbabwe-families-in-binga-reflect-on-how-to-deal-with-drugs-an.html",
+      "title": "Зимбабве: семьи в Бинге обсуждают проблему наркотиков и злоупотребления среди молодежи",
+      "summary": "В день праздника Святого Семейства в епархии Хванге, Зимбабве, семьи после Святой Мессы обсудили проблему наркотиков и злоупотребления веществами среди молодежи.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/africa/news/2026-12/zimbabwe-families-in-binga-reflect-on-how-to-deal-with-drugs-an.html",
+      "publishedAt": "2026-12-28T11:14:00.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/us/nashville-catholic-school-spearheads-student-farm-in-the-spirit-of-laudato-si",
+      "title": "Католическая школа в Нэшвилле организовала студенческую ферму в духе Laudato Si’",
+      "summary": "Школа в Нэшвилле создала ферму, чтобы учить заботе о живом и друг о друге, не только ради себя, но и ради будущих поколений, воплощая идеи энциклики Laudato Si’.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/us/nashville-catholic-school-spearheads-student-farm-in-the-spirit-of-laudato-si",
+      "publishedAt": "2026-12-28T11:00:00.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://aleteia.org/2026/12/28/the-story-of-the-maltese-pilgrimages-to-lourdes/",
+      "title": "История мальтийских паломничеств в Лурд",
+      "summary": "Мальтийцы, известные своей глубокой католической верой и многовековой преданностью Пресвятой Деве, с древних времен искали ее заступничества. История Мальты помогает лучше понять ее культуру и укрепить веру.",
+      "category": "Мир",
+      "source": "Aleteia",
+      "url": "https://aleteia.org/2026/12/28/the-story-of-the-maltese-pilgrimages-to-lourdes/",
+      "publishedAt": "2026-12-28T10:30:38.000Z",
+      "importance": 4,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/church/news/2026-12/sisters-project-202-lesotho-beekeeping-hope-livelihoods.html",
+      "title": "Лесото: сестра превращает пчеловодство в источник надежды и средств к существованию",
+      "summary": "Сестра Юлия «Масина Мафикэ» из конгрегации Служительниц Христа Священника поддерживает женщин и молодежь в Лесото, развивая пчеловодство как способ заработка и заботы о природе.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/church/news/2026-12/sisters-project-202-lesotho-beekeeping-hope-livelihoods.html",
+      "publishedAt": "2026-12-28T09:41:00.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.vaticannews.va/en/church/news/2026-12/taize-european-youth-meeting-starts-lodz-poland-peace.html",
+      "title": "В Лодзи началась Европейская молодежная встреча Тезе с акцентом на мир",
+      "summary": "Около 9 тысяч молодых людей со всей Европы собрались в польском городе Лодзь на 49-ю Европейскую молодежную встречу Тезе, посвященную молитве, диалогу и миру.",
+      "category": "Ватикан",
+      "source": "Vatican News (английский)",
+      "url": "https://www.vaticannews.va/en/church/news/2026-12/taize-european-youth-meeting-starts-lodz-poland-peace.html",
+      "publishedAt": "2026-12-28T09:29:00.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/us/holy-innocents-feast-day-baby-jesus",
+      "title": "Святые Невинные: «младенцы-мученики», умершие за младенца Иисуса",
+      "summary": "28 декабря отмечается праздник Святых Невинных — младенцев, которые, не зная Иисуса, умерли вместо него и признаны первыми мучениками и покровителями жизни.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/us/holy-innocents-feast-day-baby-jesus",
+      "publishedAt": "2026-12-28T09:00:00.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/chiesa/2026/12/28/santi-da-bambini-storie-di-fede-oltre-il-tempo/",
+      "title": "Святые дети: истории веры вне времени",
+      "summary": "28 декабря Церковь чтит Святых Невинных — детей, убитых в Вифлееме по приказу Ирода, чтобы уничтожить новорожденного Иисуса. Этот день напоминает о страданиях детей-жертв войн и насилия.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/chiesa/2026/12/28/santi-da-bambini-storie-di-fede-oltre-il-tempo/",
+      "publishedAt": "2026-12-28T08:38:15.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/italia/2026/12/28/una-vita-intensa-anche-se-solo-per-poche-ore/",
+      "title": "Жизнь, наполненная смыслом, даже если всего на несколько часов",
+      "summary": "Сегодня среди нашего народа, к сожалению, продолжают звучать плач и стенания многих матерей и семей из-за смерти их невинных детей. Этот стон трогает душу и остается слышимым и сегодня.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/italia/2026/12/28/una-vita-intensa-anche-se-solo-per-poche-ore/",
+      "publishedAt": "2026-12-28T08:38:05.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/italia/2026/12/28/santi-innocenti-belletti-il-bambino-costringe-alla-gratuita-ma-oggi-e-sempre-piu-difficile-dedicarsi-agli-altri/",
+      "title": "Святые Невинные. Беллетти: «Ребенок требует бескорыстия, но сегодня все труднее посвящать себя другим»",
+      "summary": "Дети, погибающие под бомбами, остающиеся инвалидами или одни, умирающие в море в поисках надежды, живущие в бедности или рождающиеся в неблагополучных районах — все они напоминают о необходимости бескорыстной любви, которая сегодня становится все более редкой.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/italia/2026/12/28/santi-innocenti-belletti-il-bambino-costringe-alla-gratuita-ma-oggi-e-sempre-piu-difficile-dedicarsi-agli-altri/",
+      "publishedAt": "2026-12-28T08:37:55.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://sib-catholic.ru/propoved-o-vitaliya-kostyuka-ofm-na-sv-messe-blagodareniya-za-bolee-chem-tridtsat-let-sluzheniya-v-rossii-svyashhennika-frantsiskantsa-korrado-trabukki/",
+      "title": "Проповедь о. Виталия Костюка OFM на Святой Мессе благодарения за более 30 лет служения священника-францисканца Коррадо Трабукки OFM в России",
+      "summary": "Отец Виталий Костюк OFM произнес проповедь на Святой Мессе благодарения, посвященной более чем 30-летнему служению священника-францисканца Коррадо Трабукки OFM в России.",
+      "category": "Россия",
+      "source": "Сибирская католическая газета",
+      "url": "https://sib-catholic.ru/propoved-o-vitaliya-kostyuka-ofm-na-sv-messe-blagodareniya-za-bolee-chem-tridtsat-let-sluzheniya-v-rossii-svyashhennika-frantsiskantsa-korrado-trabukki/",
+      "publishedAt": "2026-12-28T08:22:17.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
     {
       "id": "https://www.ewtnnews.com/world/asia-pacific/vietnam-invites-pope-leo-while-bringing-online-worship-under-state-control",
       "title": "Вьетнам приглашает Папу Льва и вводит государственный контроль над онлайн-службами",
@@ -164,6 +285,17 @@
       "url": "https://www.ewtnnews.com/world/europe/how-far-did-the-holy-family-travel-to-escape-herod-an-expert-traces-their-journey",
       "publishedAt": "2026-12-27T12:00:00.000Z",
       "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/27/261227a.html",
+      "title": "Слова Папы на молитве Ангел Господень в праздник Святого Семейства",
+      "summary": "Папа Лев XIV в праздник Святого Семейства обратился к верующим с окна ватиканского дворца, возглавив молитву Ангел Господень и напомнив о значении праздника.",
+      "category": "Ватикан",
+      "source": "Пресс-служба Святого Престола",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/27/261227a.html",
+      "publishedAt": "2026-12-27T11:23:13.000Z",
+      "importance": 8,
       "aiProcessed": true
     },
     {
@@ -5367,138 +5499,6 @@
       "url": "https://www.agensir.it/chiesa/2026/12/15/leone-xiv-non-scelte-di-morte-ma-scelte-di-vita/",
       "publishedAt": "2026-12-15T11:04:07.000Z",
       "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/chiesa/2026/12/15/leo-xiv-not-choices-for-death-but-choices-for-life/",
-      "title": "Папа Лев XIV: «Не выборы смерти, а выборы жизни»",
-      "summary": "Папа Лев XIV в послании к 60-му Всемирному дню мира 1 января 2027 года призывает к осторожности в военном использовании искусственного интеллекта из-за возможных последствий для мира и международной безопасности. Тема дня — «Разоружение технологий, служение миру: политика как превентивная ответствен",
-      "category": "Ватикан",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/chiesa/2026/12/15/leo-xiv-not-choices-for-death-but-choices-for-life/",
-      "publishedAt": "2026-12-15T11:04:06.000Z",
-      "importance": 8,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/pope/news/2026-12/peace-message-politics-must-disarm-technology-to-serve-peace.html",
-      "title": "Послание Папы к Всемирному дню мира: политика должна разоружить технологии ради мира",
-      "summary": "Папа Лев XIV предупреждает о рисках военного применения искусственного интеллекта и призывает государства и общество направлять развитие технологий во благо справедливости и братства.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/pope/news/2026-12/peace-message-politics-must-disarm-technology-to-serve-peace.html",
-      "publishedAt": "2026-12-15T11:01:00.000Z",
-      "importance": 9,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/us/as-it-s-a-wonderful-life-turns-80-hallow-reflects-on-what-makes-a-life-wonderful",
-      "title": "Восьмидесятилетие «Это прекрасная жизнь»: размышления о смысле жизни",
-      "summary": "В честь 80-летия фильма «Это прекрасная жизнь» инициатива Hallow в рамках адвентского вызова Pray25 приглашает участников открыть, как вера, благодарность и присутствие Бога придают жизни смысл.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/us/as-it-s-a-wonderful-life-turns-80-hallow-reflects-on-what-makes-a-life-wonderful",
-      "publishedAt": "2026-12-15T11:00:00.000Z",
-      "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/church/news/2026-12/mozambique-bishops-appeal-cabo-delgado-violence.html",
-      "title": "Епископы Мозамбика требуют прекращения конфликта в Кабо-Делгадо",
-      "summary": "Католические епископы провинции Нампула осуждают массовые убийства мирных жителей в Кабо-Делгадо и призывают к немедленному прекращению вооруженного конфликта, продолжающегося с 2017 года.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/church/news/2026-12/mozambique-bishops-appeal-cabo-delgado-violence.html",
-      "publishedAt": "2026-12-15T10:45:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/12/15/addicted-to-control-an-advent-invitation-to-surrender/",
-      "title": "Зависимость от контроля? Адвентское приглашение к отпущению",
-      "summary": "История доктора Анны Лембке, профессора Стэнфорда и автора бестселлера «Нация допамина», рассказывает о трансформации жизни через отказ от контроля. В книге «Радикальное отпущение» она делится опытом преодоления потерь и внутреннего обновления.",
-      "category": "Мир",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/12/15/addicted-to-control-an-advent-invitation-to-surrender/",
-      "publishedAt": "2026-12-15T10:07:59.000Z",
-      "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://aleteia.org/2026/12/15/meet-the-seven-new-cardinals-named-by-pope-leo-xiv/",
-      "title": "Папа Лев XIV назначил семерых новых кардиналов",
-      "summary": "После молитвы Ангелуса 13 декабря 2026 года Папа Лев XIV объявил о создании семи новых кардиналов на консистории 22 февраля 2027 года. Все они моложе 80 лет и смогут участвовать в конклаве. Среди них — архиепископы из Италии, США, Анголы и Великобритании.",
-      "category": "Ватикан",
-      "source": "Aleteia",
-      "url": "https://aleteia.org/2026/12/15/meet-the-seven-new-cardinals-named-by-pope-leo-xiv/",
-      "publishedAt": "2026-12-15T09:57:16.000Z",
-      "importance": 8,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://sib-catholic.ru/papa-kultura-tishinyi-otvet-na-shum-sovremennogo-mira-foto/",
-      "title": "Папа Лев XIV: культура тишины — ответ на шум современного мира",
-      "summary": "14 декабря Папа Лев XIV принял участников международной встречи «Ремесленники и мастера культуры тишины», подчеркнув значение тишины для духовного развития и поблагодарив за усилия по ее сохранению в искусстве и религии.",
-      "category": "Ватикан",
-      "source": "Сибирская католическая газета",
-      "url": "https://sib-catholic.ru/papa-kultura-tishinyi-otvet-na-shum-sovremennogo-mira-foto/",
-      "publishedAt": "2026-12-15T09:54:18.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/italia/2026/12/15/su-netflix-campioni-gassmann-commedia-gentile-contro-barriere-bullismo/",
-      "title": "На Netflix вышла комедия «Чемпионы» с Гассманом против барьеров и буллинга",
-      "summary": "С 15 декабря на Netflix доступна новая комедия «Чемпионы», посвященная людям с инвалидностью и спорту. Фильм является ремейком испанской ленты «Чемпионы» (2019) и поднимает темы преодоления барьеров и борьбы с буллингом.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/italia/2026/12/15/su-netflix-campioni-gassmann-commedia-gentile-contro-barriere-bullismo/",
-      "publishedAt": "2026-12-15T09:50:39.000Z",
-      "importance": 3,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/chiesa/2026/12/15/leo-xiv-in-pucallpa-one-month-on-father-cipriano-to-harm-the-amazon-is-to-wound-the-people-of-god/",
-      "title": "Папа Лев XIV в Пукакальпе спустя месяц. Отец Чиприано: «Вредить Амазонии — значит ранить Народ Божий»",
-      "summary": "Месяц после визита Папы Льва XIV в Пукакальпу, сердце перуанской Амазонии. Отец Чиприано вспоминает молитву перед Пресвятыми Дарами, заботу о лесах и людей, подчеркивая, что разрушение Амазонии — рана для всего народа Божьего.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/chiesa/2026/12/15/leo-xiv-in-pucallpa-one-month-on-father-cipriano-to-harm-the-amazon-is-to-wound-the-people-of-god/",
-      "publishedAt": "2026-12-15T09:26:24.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/chiesa/2026/12/15/leone-xiv-a-pucallpa-un-mese-dopo-padre-cipriano-danneggiare-lamazzonia-e-ferire-il-popolo-di-dio/",
-      "title": "Папа Лев XIV в Пукакальпе спустя месяц. Отец Чиприано: «Вредить Амазонии — значит ранить Народ Божий»",
-      "summary": "Месяц после визита Папы Льва XIV в Пукакальпу. Апостольский викарий монсеньор Аугусто Мартин Кихано Родригес вспоминает тихое поклонение, детей и стариков, а также приоритеты амазонской Церкви — охрану леса, достоинство людей и будущее молодежи.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/chiesa/2026/12/15/leone-xiv-a-pucallpa-un-mese-dopo-padre-cipriano-danneggiare-lamazzonia-e-ferire-il-popolo-di-dio/",
-      "publishedAt": "2026-12-15T09:26:24.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/chiesa/2026/12/15/natale-in-emigrazione-a-londra-diventa-un-miracolo-di-solidarieta-italiani-protagonisti-dellaiuto-ai-poveri/",
-      "title": "Рождество в эмиграции: в Лондоне рождается чудо солидарности, итальянцы — главные организаторы помощи бедным",
-      "summary": "В Лондоне католическая миссия итальянцев в Энфилде уже более 15 лет объединяет католиков, протестантов, мусульман, школы и организации для помощи бедным в рождественский период, создавая сеть взаимопомощи и преодолевая границы и принадлежности.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/chiesa/2026/12/15/natale-in-emigrazione-a-londra-diventa-un-miracolo-di-solidarieta-italiani-protagonisti-dellaiuto-ai-poveri/",
-      "publishedAt": "2026-12-15T09:25:37.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.agensir.it/chiesa/2026/12/15/intelligenza-artificiale-p-farrell-puo-unire-le-persone-ma-anche-creare-nuove-divisioni/",
-      "title": "Искусственный интеллект: отец Фаррелл — «Он может объединять людей, но и создавать новые разделения»",
-      "summary": "Отец Джо Фаррелл, приор августинцев, отметил, что Папа Лев XIV всегда стремился к единству, тогда как искусственный интеллект может привести к новым разделениям. Его слова прозвучали на презентации энциклики «Magnifica humanitas» в аббатстве Санта-Сколастика.",
-      "category": "Мир",
-      "source": "Agenzia SIR",
-      "url": "https://www.agensir.it/chiesa/2026/12/15/intelligenza-artificiale-p-farrell-puo-unire-le-persone-ma-anche-creare-nuove-divisioni/",
-      "publishedAt": "2026-12-15T09:25:24.000Z",
-      "importance": 5,
       "aiProcessed": true
     }
   ]

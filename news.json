@@ -1,6 +1,116 @@
 {
-  "updatedAt": "2026-12-30T17:01:54.635Z",
+  "updatedAt": "2026-12-30T23:39:38.491Z",
   "news": [
+    {
+      "id": "https://www.ewtnnews.com/world/europe/leave-the-church-open-in-new-handbook-polish-bishops-prepare-parishes-for-war",
+      "title": "«Оставьте церковь открытой»: польские епископы готовят приходы к военному времени",
+      "summary": "В новом руководстве для приходов священникам советуют, как действовать при чрезвычайных ситуациях во время мессы, а подвалы церквей могут использоваться как временные убежища для гражданских.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/europe/leave-the-church-open-in-new-handbook-polish-bishops-prepare-parishes-for-war",
+      "publishedAt": "2026-12-30T22:46:33.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/europe/lyon-france-church-fire-2-suspects-sought-after-blaze-damages-catholic-parish",
+      "title": "Пожар в церкви в Лионе, Франция: разыскиваются двое подозреваемых",
+      "summary": "После пожара, повредившего католический приход, прихожане собрались на мессу с вопросами о случившемся, а их священник получил множество сообщений поддержки.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/europe/lyon-france-church-fire-2-suspects-sought-after-blaze-damages-catholic-parish",
+      "publishedAt": "2026-12-30T21:50:13.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/us/in-philadelphia-cardinal-rigali-is-laid-to-rest",
+      "title": "Кардинала Ригали похоронили в Филадельфии, его назвали «истинным служителем Церкви», полностью преданным Христу",
+      "summary": "На похоронной мессе 30 декабря кардинал Тимоти Долан отметил, что покойный кардинал теперь полностью участвует в пасхальной тайне Иисуса.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/us/in-philadelphia-cardinal-rigali-is-laid-to-rest",
+      "publishedAt": "2026-12-30T20:42:35.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://cruxnow.com/vatican/2026/12/pope-calls-for-urgent-us-cuba-talks-and-respect-for-cuban-sovereignty/",
+      "title": "Папа призвал к срочным переговорам между США и Кубой и уважению суверенитета Кубы",
+      "summary": "Папа Лев XIV призвал к незамедлительным переговорам между США и Кубой после военных ударов США по острову, подчеркнув необходимость учитывать благо кубинского народа и уважать национальный суверенитет Кубы.",
+      "category": "Ватикан",
+      "source": "Crux",
+      "url": "https://cruxnow.com/vatican/2026/12/pope-calls-for-urgent-us-cuba-talks-and-respect-for-cuban-sovereignty/",
+      "publishedAt": "2026-12-30T20:15:27.000Z",
+      "importance": 8,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://cruxnow.com/church-in-the-usa/2026/12/at-miamis-our-lady-of-charity-shrine-cheers-for-us-strikes-mix-with-fears-for-relatives-in-cuba/",
+      "title": "В святыне Божией Матери Милосердия в Майами смешались радость из-за ударов США и тревога за родственников на Кубе",
+      "summary": "Католики собрались в главном санктуарии кубинских американцев в Майами, поддерживая удары США по военно-морской базе в Гаване, но с тревогой думая о близких на коммунистическом острове.",
+      "category": "Мир",
+      "source": "Crux",
+      "url": "https://cruxnow.com/church-in-the-usa/2026/12/at-miamis-our-lady-of-charity-shrine-cheers-for-us-strikes-mix-with-fears-for-relatives-in-cuba/",
+      "publishedAt": "2026-12-30T20:03:19.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/americas/mexican-cardinal-felipe-arizmendi-esquivel-defender-of-indigenous-peoples-dies",
+      "title": "Скончался мексиканский кардинал Фелипе Арисменди в возрасте 86 лет",
+      "summary": "Кардинал Фелипе Арисменди, епископ-эмерит Сан-Кристобаль-де-лас-Касас, умер после нескольких недель госпитализации.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/americas/mexican-cardinal-felipe-arizmendi-esquivel-defender-of-indigenous-peoples-dies",
+      "publishedAt": "2026-12-30T20:01:04.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-praises-cardinal-herranz-s-service-away-from-the-limelight",
+      "title": "Папа Лев XIV отметил служение кардинала Херранца «вдали от внимания общественности»",
+      "summary": "На отпевании испанского кардинала Лев XIV вспомнил его преданность служению семи папам, начиная со святого Иоанна XXIII.",
+      "category": "Ватикан",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-praises-cardinal-herranz-s-service-away-from-the-limelight",
+      "publishedAt": "2026-12-30T19:20:00.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/africa/archbishop-of-mozambique-christians-have-been-an-explicit-target-of-attacks",
+      "title": "Архиепископ Мозамбика: «Христиане становятся явной целью нападений»",
+      "summary": "Архиепископ Инасиу Сауре осудил джихадистские атаки на христиан в северных регионах Мозамбика.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/africa/archbishop-of-mozambique-christians-have-been-an-explicit-target-of-attacks",
+      "publishedAt": "2026-12-30T18:40:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/us/state-department-condemns-devastating-murder-of-more-than-30-christians-in-mozambique",
+      "title": "Госдепартамент осудил «жестокое убийство» более 30 христиан в Мозамбике",
+      "summary": "Жестокое нападение произошло 20 декабря в провинции Ниасса на севере страны.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/us/state-department-condemns-devastating-murder-of-more-than-30-christians-in-mozambique",
+      "publishedAt": "2026-12-30T18:00:00.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/vatican/leopards-parrots-and-elephants-the-surprising-history-of-papal-animals",
+      "title": "Леопарды, попугаи и слоны: удивительная история папских животных",
+      "summary": "Итальянский историк Агостино Паравичини Бальяни рассказал о роли животных в истории папства — от символов власти до источников компании и поддержки.",
+      "category": "Ватикан",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/vatican/leopards-parrots-and-elephants-the-surprising-history-of-papal-animals",
+      "publishedAt": "2026-12-30T17:20:00.000Z",
+      "importance": 4,
+      "aiProcessed": true
+    },
     {
       "id": "https://www.ewtnnews.com/vatican/how-to-obtain-a-plenary-indulgence-for-the-end-of-2026-and-the-beginning-of-2027",
       "title": "Как получить полное отпущение грехов в конце 2026 и начале 2027 года",
@@ -5388,116 +5498,6 @@
       "source": "Catholic News Agency",
       "url": "https://www.ewtnnews.com/world/us/u-s-bishops-urge-solidarity-with-nigerian-christians-as-white-house-condemns-slaughter-of-134",
       "publishedAt": "2026-12-17T22:29:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/texas-sen-elect-james-talarico-meets-with-pope-leo-days-after-saying-ice-would-detain-holy",
-      "title": "Избранный сенатор Техаса Джеймс Таларико встретился с Папой Львом после заявления о задержании Святого Семейства",
-      "summary": "Демократический политик пригласил Папу в Техас после своих слов о том, что если бы Святого Семейство задержали в США сегодня, их бы поместили под стражу иммиграционные службы.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/texas-sen-elect-james-talarico-meets-with-pope-leo-days-after-saying-ice-would-detain-holy",
-      "publishedAt": "2026-12-17T21:49:29.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/us/the-rivalry-melts-away-inside-the-halftime-rosary-that-unites-the-army-and-navy",
-      "title": "Розарий в перерыве: как молитва объединяет кадетов Армии и ВМС",
-      "summary": "Во время перерыва 127-й игры Армия — ВМС 12 декабря около 200 кадетов, мичманов и зрителей отложили счет и вместе помолились розарием, укрепляя единство вне соперничества.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/us/the-rivalry-melts-away-inside-the-halftime-rosary-that-unites-the-army-and-navy",
-      "publishedAt": "2026-12-17T19:13:00.000Z",
-      "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/middle-east/cardinal-pizzaballa-arrives-in-gaza-to-accompany-christians-before-christmas",
-      "title": "Кардинал Пиццабалла прибыл в Газу для поддержки христиан перед Рождеством",
-      "summary": "В воскресенье кардинал проведет рождественскую мессу, на которой несколько детей впервые примут причастие и будут миропомазаны.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/middle-east/cardinal-pizzaballa-arrives-in-gaza-to-accompany-christians-before-christmas",
-      "publishedAt": "2026-12-17T18:33:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://cruxnow.com/church-in-asia/2026/12/philippinevp-duterte-ousted-after-clergy-backed-impeachment-trial/",
-      "title": "Вице-президент Филиппин Дутерте отстранена после импичмента, поддержанного духовенством",
-      "summary": "После процедуры импичмента Дутерте лишена права баллотироваться в президенты в 2028 году, несмотря на лидерство в опросах общественного мнения.",
-      "category": "Мир",
-      "source": "Crux",
-      "url": "https://cruxnow.com/church-in-asia/2026/12/philippinevp-duterte-ousted-after-clergy-backed-impeachment-trial/",
-      "publishedAt": "2026-12-17T18:16:12.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/europe/king-charles-iii-repeals-ban-that-affected-catholic-prime-ministers",
-      "title": "Король Чарльз III отменил запрет, касавшийся католических премьер-министров",
-      "summary": "Отмена закона позволит премьер-министрами любого вероисповедания советовать монарху по вопросам церковных назначений.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/europe/king-charles-iii-repeals-ban-that-affected-catholic-prime-ministers",
-      "publishedAt": "2026-12-17T17:53:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-urges-polish-bishops-to-build-bridges-amid-divisions-in-the-country",
-      "title": "Папа Лев XIV призывает польских епископов «строить мосты» на фоне разделений в стране",
-      "summary": "Понтифик обсудил с иерархами политическую и социальную ситуацию в Польше и получил обновленное приглашение посетить страну.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-urges-polish-bishops-to-build-bridges-amid-divisions-in-the-country",
-      "publishedAt": "2026-12-17T17:13:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/us/diocese-of-paterson-new-jersey-will-pay-usd77-million-to-abuse-victims-while-avoiding-bankruptcy",
-      "title": "Епархия Патерсона выплатит 77 миллионов долларов жертвам насилия, избегая банкротства",
-      "summary": "Епархия Патерсона в Нью-Джерси выделит 56 миллионов долларов на урегулирование претензий жертв насилия, дополнительно 20,5 миллиона предоставят страховые компании епархии.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/us/diocese-of-paterson-new-jersey-will-pay-usd77-million-to-abuse-victims-while-avoiding-bankruptcy",
-      "publishedAt": "2026-12-17T16:33:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/europe/german-parliament-to-debate-afd-party-motion-backing-vatican-peace-diplomacy-in-ukraine",
-      "title": "Немецкий парламент обсудит инициативу партии AfD в поддержку ватиканской мирной дипломатии по Украине",
-      "summary": "Епископы выразили серьезную озабоченность в связи с первым правительством федеральной земли, возглавляемым партией AfD, на фоне обсуждения парламентом инициативы поддержки мирной дипломатии Ватикана в Украине.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/europe/german-parliament-to-debate-afd-party-motion-backing-vatican-peace-diplomacy-in-ukraine",
-      "publishedAt": "2026-12-17T15:53:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://cruxnow.com/vatican/2026/12/italian-christmas-is-unique/",
-      "title": "От Рождества до Дня трех королей: итальянцы отмечают праздники по-разному",
-      "summary": "Итальянцы, католики или нет, придают большое значение рождественскому сезону и сохраняют традиции празднования, распространяя их по всему миру.",
-      "category": "Ватикан",
-      "source": "Crux",
-      "url": "https://cruxnow.com/vatican/2026/12/italian-christmas-is-unique/",
-      "publishedAt": "2026-12-17T15:20:23.000Z",
-      "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.vaticannews.va/en/church/news/2026-12/patriarch-pizzaballa-makes-christmas-visit-to-holy-family-parish.html",
-      "title": "Патриарх Пиццабалла совершает рождественский визит в приход Святого Семейства",
-      "summary": "Латинский патриарх Иерусалима посетил сектор Газа с генеральной настоятельницей Миссионерок Милосердия, встретился с прихожанами и возглавит мессу с первым причастием и конфирмацией детей.",
-      "category": "Ватикан",
-      "source": "Vatican News (английский)",
-      "url": "https://www.vaticannews.va/en/church/news/2026-12/patriarch-pizzaballa-makes-christmas-visit-to-holy-family-parish.html",
-      "publishedAt": "2026-12-17T15:18:00.000Z",
       "importance": 7,
       "aiProcessed": true
     }

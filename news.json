@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-29T23:41:33.393Z",
+  "updatedAt": "2026-12-30T06:33:46.311Z",
   "news": [
+    {
+      "id": "https://www.ewtnnews.com/world/us/bishops-in-florida-catholic-groups-urge-prayers-amid-u-s-airstrikes-on-cuba",
+      "title": "Епископы Флориды и католические организации призывают к молитвам за Кубу",
+      "summary": "Архиепископ Майами Томас Венски призвал возложить судьбу Кубы под покровительство Пресвятой Девы Марии, Покровительницы и Царицы Мира, и призвал к молитвам за страну.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/us/bishops-in-florida-catholic-groups-urge-prayers-amid-u-s-airstrikes-on-cuba",
+      "publishedAt": "2026-12-29T23:20:36.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
     {
       "id": "https://www.ewtnnews.com/world/europe/funeral-workers-drive-off-intruders-desecrating-catholic-church-in-france",
       "title": "Работники похоронного бюро отогнали нарушителей, осквернявших католическую церковь во Франции",
@@ -5488,17 +5499,6 @@
       "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-phone-call-israel-president-herzog.html",
       "publishedAt": "2026-12-16T16:10:00.000Z",
       "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/blood-of-st-januarius-remains-solid-in-naples-on-december-feast",
-      "title": "Кровь святого Януария осталась твердой в Неаполе в день его праздника 16 декабря",
-      "summary": "В традиционный день празднования святого Януария 16 декабря в Неаполе не произошло чуда обращения его крови в жидкое состояние, что считается плохой приметой для города.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/blood-of-st-januarius-remains-solid-in-naples-on-december-feast",
-      "publishedAt": "2026-12-16T15:52:07.000Z",
-      "importance": 5,
       "aiProcessed": true
     }
   ]

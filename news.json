@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-30T23:39:38.491Z",
+  "updatedAt": "2026-12-31T06:26:29.668Z",
   "news": [
+    {
+      "id": "https://sib-catholic.ru/pozdravlyaem-vladyiku-shtefana-s-dnem-rozhdeniya/",
+      "title": "Поздравляем епископа Штефана с днем рождения",
+      "summary": "Вспомогательный епископ Преображенской епархии в Новосибирске Штефан Липке SJ отмечает 51-й день рождения. Редакция «Сибирской католической газеты» присоединяется к поздравлениям и желает ему благословения, здоровья и радости.",
+      "category": "Россия",
+      "source": "Сибирская католическая газета",
+      "url": "https://sib-catholic.ru/pozdravlyaem-vladyiku-shtefana-s-dnem-rozhdeniya/",
+      "publishedAt": "2026-12-31T00:00:02.000Z",
+      "importance": 4,
+      "aiProcessed": true
+    },
     {
       "id": "https://www.ewtnnews.com/world/europe/leave-the-church-open-in-new-handbook-polish-bishops-prepare-parishes-for-war",
       "title": "«Оставьте церковь открытой»: польские епископы готовят приходы к военному времени",
@@ -5488,17 +5499,6 @@
       "url": "https://sib-catholic.ru/novenna-k-rozhdestvu-2/",
       "publishedAt": "2026-12-18T04:00:03.000Z",
       "importance": 4,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/us/u-s-bishops-urge-solidarity-with-nigerian-christians-as-white-house-condemns-slaughter-of-134",
-      "title": "Епископы США призывают к солидарности с нигерийскими христианами на фоне массовых убийств",
-      "summary": "Комитет епископов США по международной справедливости и миру призвал к поддержке нигерийских христиан, в то время как Белый дом осудил убийства 134 человек и сотрудничает с Нигерией для решения проблемы.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/us/u-s-bishops-urge-solidarity-with-nigerian-christians-as-white-house-condemns-slaughter-of-134",
-      "publishedAt": "2026-12-17T22:29:00.000Z",
-      "importance": 7,
       "aiProcessed": true
     }
   ]

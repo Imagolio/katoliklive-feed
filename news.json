@@ -1,6 +1,72 @@
 {
-  "updatedAt": "2026-12-31T17:14:50.986Z",
+  "updatedAt": "2026-12-31T23:38:21.994Z",
   "news": [
+    {
+      "id": "https://www.ewtnnews.com/world/africa/21-missionaries-and-pastoral-agents-were-murdered-in-2026-6-of-them-in-the-americas",
+      "title": "В 2026 году в мире убито 21 миссионер и пастырский работник",
+      "summary": "Африка стала континентом с наибольшим числом убийств миссионеров и пастырских работников в 2026 году.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/africa/21-missionaries-and-pastoral-agents-were-murdered-in-2026-6-of-them-in-the-americas",
+      "publishedAt": "2026-12-31T23:00:03.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/world/africa/mozambique-ministry-of-national-defense-condemns-religious-persecution-after-34-catholics",
+      "title": "Министерство обороны Мозамбика осудило «религиозные преследования» после обезглавливания 34 католиков",
+      "summary": "Мозамбик, США и ООН осудили террористическую атаку. Защитники религиозной свободы предупреждают о росте исламского мятежа на севере страны.",
+      "category": "Мир",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/world/africa/mozambique-ministry-of-national-defense-condemns-religious-persecution-after-34-catholics",
+      "publishedAt": "2026-12-31T22:14:47.000Z",
+      "importance": 8,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/italia/2026/12/31/messaggio-di-fine-anno-2026-mattarella-la-nostra-umanita-e-la-fonte-principale-della-speranza/",
+      "title": "Новогоднее послание 2026 года. Маттарелла: «Наша человечность — главный источник надежды»",
+      "summary": "Президент Италии поблагодарил Папу Льва XIV, отметил важность человечности перед вызовами ИИ, отверг доминирование сильных стран и призвал к солидарности и соблюдению Конституции.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/italia/2026/12/31/messaggio-di-fine-anno-2026-mattarella-la-nostra-umanita-e-la-fonte-principale-della-speranza/",
+      "publishedAt": "2026-12-31T20:15:43.000Z",
+      "importance": 6,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.ewtnnews.com/vatican/pope-leo-xiv-on-new-year-s-eve-mary-teaches-us-an-attitude-of-grateful-remembrance",
+      "title": "Папа Лев XIV на канун Нового года: Мария учит нас «становиться благодарными в памяти»",
+      "summary": "Папа Лев XIV возглавил первые вечерни в Ватикане в ожидании торжества 1 января в честь Марии, Матери Божией.",
+      "category": "Ватикан",
+      "source": "Catholic News Agency",
+      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-on-new-year-s-eve-mary-teaches-us-an-attitude-of-grateful-remembrance",
+      "publishedAt": "2026-12-31T19:24:59.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://cruxnow.com/news-analysis/2026/12/abuse-crisis-will-sign-2027-for-the-church/",
+      "title": "Кризис с насилием в Церкви определит 2027 год",
+      "summary": "Ватикану предстоит долгий путь для выполнения обещаний по реформам в ответ на кризис с насилием, и время поджимает.",
+      "category": "Мир",
+      "source": "Crux",
+      "url": "https://cruxnow.com/news-analysis/2026/12/abuse-crisis-will-sign-2027-for-the-church/",
+      "publishedAt": "2026-12-31T18:08:15.000Z",
+      "importance": 7,
+      "aiProcessed": true
+    },
+    {
+      "id": "https://www.agensir.it/chiesa/2026/12/31/leone-xiv-diventare-tessitori-di-speranza/",
+      "title": "Леон XIV: «Стать ткачами надежды»",
+      "summary": "Леон XIV призывает Церковь менять мышление и суждения, ориентируясь не на мирские критерии силы и богатства, а на логику Бога, который одевает нас. Это приглашение стать ткачами надежды в современном мире.",
+      "category": "Мир",
+      "source": "Agenzia SIR",
+      "url": "https://www.agensir.it/chiesa/2026/12/31/leone-xiv-diventare-tessitori-di-speranza/",
+      "publishedAt": "2026-12-31T17:21:29.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
     {
       "id": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-first-vespers-te-deum-virgin-mary-education-thanks.html",
       "title": "Папа Лео XIV призывает обновить обязательство по образованию молодежи",
@@ -5432,72 +5498,6 @@
       "source": "Catholic News Agency",
       "url": "https://www.ewtnnews.com/world/africa/democratic-republic-of-congo-s-cardinal-ambongo-bans-devotion-at-alleged-marian-apparition-site",
       "publishedAt": "2026-12-18T20:47:00.000Z",
-      "importance": 6,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/how-do-pope-leo-s-picks-for-the-next-consistory-change-the-college-of-cardinals",
-      "title": "Как выборы Папы Льва меняют состав Коллегии кардиналов?",
-      "summary": "На следующем консистории 22 февраля 2027 года число кардиналов-избирателей сократится до 122 по сравнению с 135 на последнем конклаве 2025 года. Представлен новый географический расклад состава Коллегии кардиналов.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/how-do-pope-leo-s-picks-for-the-next-consistory-change-the-college-of-cardinals",
-      "publishedAt": "2026-12-18T20:07:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/us/doj-report-people-groups-lost-bank-accounts-for-political-religious-views",
-      "title": "В США выявлены про-жизненные христианские организации в расследовании по отключению банковских услуг",
-      "summary": "Отчет прокурора США документирует случаи отключения банковских услуг про-жизненным и христианским организациям в период администрации Байдена.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/us/doj-report-people-groups-lost-bank-accounts-for-political-religious-views",
-      "publishedAt": "2026-12-18T19:27:00.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/americas/cuban-opposition-group-calls-on-european-union-to-reconsider-its-policy-toward-cuba",
-      "title": "Кубинская оппозиция призывает ЕС пересмотреть политику в отношении Кубы",
-      "summary": "Христианское движение освобождения заявило, что усиление репрессий должно побудить ЕС приостановить соглашение 2016 года с коммунистическим режимом Кубы.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/americas/cuban-opposition-group-calls-on-european-union-to-reconsider-its-policy-toward-cuba",
-      "publishedAt": "2026-12-18T18:47:00.000Z",
-      "importance": 7,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/world/asia-pacific/sunday-is-their-only-day-off-how-singapore-s-migrant-catholics-keep-the-faith",
-      "title": "Воскресенье — их единственный выходной: как католики-мигранты в Сингапуре сохраняют веру",
-      "summary": "Для домашних работников и строителей, поддерживающих жизнь одного из самых богатых городов мира, католическая церковь становится местом, где воскресенье превращается в дом.",
-      "category": "Мир",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/world/asia-pacific/sunday-is-their-only-day-off-how-singapore-s-migrant-catholics-keep-the-faith",
-      "publishedAt": "2026-12-18T18:07:00.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/commemorative-plaque-marks-pope-francis-room-at-santa-marta-in-vatican",
-      "title": "В Ватикане открыли памятную табличку в комнате Папы Франциска в Санта-Марте",
-      "summary": "В частной церемонии открытия памятной таблички в комнате Папы Франциска в резиденции Санта-Марта приняли участие жители резиденции и представители Римской курии.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/commemorative-plaque-marks-pope-francis-room-at-santa-marta-in-vatican",
-      "publishedAt": "2026-12-18T17:27:00.000Z",
-      "importance": 5,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://www.ewtnnews.com/vatican/papal-preacher-advent-meditation-god-gives-us-the-courage-to-face-dangers",
-      "title": "Папский проповедник: «Бог дает нам мужество противостоять опасностям»",
-      "summary": "Отец Роберто Пасолини в третьей адвентской медитации отметил, что Бог не всегда устраняет опасности, а часто дает нам мужество их встретить и преодолеть.",
-      "category": "Ватикан",
-      "source": "Catholic News Agency",
-      "url": "https://www.ewtnnews.com/vatican/papal-preacher-advent-meditation-god-gives-us-the-courage-to-face-dangers",
-      "publishedAt": "2026-12-18T16:47:00.000Z",
       "importance": 6,
       "aiProcessed": true
     }

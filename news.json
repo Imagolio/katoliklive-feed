@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2027-01-01T23:41:14.875Z",
+  "updatedAt": "2027-01-02T06:23:29.554Z",
   "news": [
+    {
+      "id": "https://sib-catholic.ru/2-yanvarya-svyatyie-vasiliy-velikiy-i-grigoriy-nazianzin-bogoslov-episkopyi-i-uchitelya-tserkvi-pamyat/",
+      "title": "2 января. Память святых Василия Великого и Григория Назианзина, епископов и Учителей Церкви",
+      "summary": "Святые Василий Великий и Григорий Назианзин, известные как Отцы-Каппадокийцы, родом из Каппадокии. Они сыграли ключевую роль в формулировании догмата о Святой Троице, укрепив богословское учение Церкви.",
+      "category": "Россия",
+      "source": "Сибирская католическая газета",
+      "url": "https://sib-catholic.ru/2-yanvarya-svyatyie-vasiliy-velikiy-i-grigoriy-nazianzin-bogoslov-episkopyi-i-uchitelya-tserkvi-pamyat/",
+      "publishedAt": "2027-01-02T01:00:20.000Z",
+      "importance": 5,
+      "aiProcessed": true
+    },
     {
       "id": "https://cruxnow.com/vatican/2027/01/pope-condemns-abduction-and-murder-of-christians-by-islamic-insurgents-in-mozambique/",
       "title": "Папа осуждает похищение и убийство христиан исламскими повстанцами в Мозамбике",
@@ -5488,17 +5499,6 @@
       "url": "https://www.vaticannews.va/en/church/news/2026-12/lampedusa-migrant-boat-sinking-cardinal-zuppi-appeal.html",
       "publishedAt": "2026-12-19T12:23:00.000Z",
       "importance": 8,
-      "aiProcessed": true
-    },
-    {
-      "id": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/19/261219d.html",
-      "title": "Обращение Святейшего Отца на церемонии вручения премии Рацингера",
-      "summary": "Папа Лев XIV в Апостольском дворце Ватикана вручил премию Рацингера 2026 года профессору Джону Кавадини из Университета Нотр-Дам. В обращении он приветствовал кардиналов, епископов, священников и гостей церемонии.",
-      "category": "Ватикан",
-      "source": "Пресс-служба Святого Престола",
-      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12/19/261219d.html",
-      "publishedAt": "2026-12-19T12:06:01.000Z",
-      "importance": 7,
       "aiProcessed": true
     }
   ]
